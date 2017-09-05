@@ -6,5 +6,5 @@ Previously, the Bessel function was verified by using
 * Leibniz Criterion (Yamamoto-Matsuda,2005)
 * Numerical Integration (kv library)
 * Asymptotic Expansion (Oishi,2008)
-* Hypergeometric Function (Johansson, 2015)
+* Hypergeometric Function (Johansson, 2015)<br>
 Computation of the q-Bessel function came from these ideas.
