@@ -9,7 +9,7 @@ Previously, the Bessel function was verified by using
 * Hypergeometric Function [(Johansson, 2015)](https://arxiv.org/abs/1606.06977)<br>
 <br>
 Computation of the q-Bessel function came from these ideas.
-# Tools
+#Tools
 The second Jackson q-Bessel functions has the following integral representation.
 :<math>
 J_{\nu}^{(2)}(x;q)=\frac{(q^{2\nu};q)_{\infty}}{2\pi(q^{\nu};q)_{\infty}}(x/2)^{\nu} 
