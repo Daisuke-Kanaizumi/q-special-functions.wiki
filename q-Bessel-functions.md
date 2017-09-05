@@ -7,4 +7,5 @@ Previously, the Bessel function was verified by using
 * Numerical Integration (kv library)
 * Asymptotic Expansion (Oishi,2008)
 * Hypergeometric Function (Johansson, 2015)<br>
+<br>
 Computation of the q-Bessel function came from these ideas.
