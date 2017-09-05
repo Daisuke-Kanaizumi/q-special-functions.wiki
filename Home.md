@@ -16,4 +16,4 @@ Computation of q-functions will be a powerful tool to eliminate ****fake**** for
 
 # DE formula
 
-DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation. This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions. For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
+DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation, and it works to compute infinite interval integration. This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions. For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
