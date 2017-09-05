@@ -3,9 +3,9 @@ For details about the q-Bessel functions, see the following pages.<br>
 [Hahn-Exton q-Bessel function](https://en.wikipedia.org/wiki/Hahn%E2%80%93Exton_q-Bessel_function)<br>
 # Previous Research
 Previously, the Bessel function was verified by using
-* Leibniz Criterion (Yamamoto-Matsuda,2005)
-* Numerical Integration (kv library)
+* [Leibniz Criterion](http://mathworld.wolfram.com/LeibnizCriterion.html) (Yamamoto-Matsuda,2005)
+* Numerical Integration ([kv library](http://verifiedby.me/kv/index-e.html))
 * Asymptotic Expansion (Oishi,2008)
-* Hypergeometric Function (Johansson, 2015)<br>
+* Hypergeometric Function [(Johansson, 2015)](https://arxiv.org/abs/1606.06977)<br>
 <br>
 Computation of the q-Bessel function came from these ideas.
