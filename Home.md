@@ -8,7 +8,7 @@ Previously, the Bessel function was verified by using
 * Asymptotic Expansion (Oishi,2008)
 * Hypergeometric Function [(Johansson, 2015)](https://arxiv.org/abs/1606.06977)<br>
 <br>
-Computation of the q-Bessel function came from these ideas. [(Johansson, 2015)](https://arxiv.org/abs/1606.06977) and [kv library](http://verifiedby.me/kv/index-e.html) also verified the Airy function.<br>
+Computation of the q-Bessel function came from these ideas. (Johansson, 2015) and kv library also verified the Airy function.<br>
 
 # Importance of Computing q-Functions
 
