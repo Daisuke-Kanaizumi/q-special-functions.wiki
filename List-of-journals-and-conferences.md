@@ -8,7 +8,7 @@
 International Symposium on Scientific Computing, Computer Arithmetic, and Verified Numerical Computations (SCAN)<br>
 SIAM Conference on Parallel Processing for Scientific Computing<br>
 The International Workshop on Numerical Verification and its Applications (INVA)<br>
-Mathematical Aspects of Computer and Information Sciences<br>
+Mathematical Aspects of Computer and Information Sciences (MACIS)<br>
 
 # Other Journals
 
