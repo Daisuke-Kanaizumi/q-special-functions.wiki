@@ -1,0 +1,10 @@
+# List of Journals about Numerical Analysis
+[Numerische Mathematik](https://link.springer.com/journal/211)<br>
+[Numerical Algorithms](https://link.springer.com/journal/11075)<br>
+[Mathematics of Computation](http://www.ams.org/publications/journals/journalsframework/mcom)<br>
+[SIAM Journal on Numerical Analysis](https://www.siam.org/journals/sinum.php)<br>
+
+# List of Conferences about Numerical Analysis
+International Symposium on Scientific Computing, Computer Arithmetic, and Verified Numerical Computations<br>
+SIAM Conference on Parallel Processing for Scientific Computing<br>
+The International Workshop on Numerical Verification and its Applications<br>
