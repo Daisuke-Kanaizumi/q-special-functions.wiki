@@ -3,7 +3,7 @@
 [Numerical Algorithms](https://link.springer.com/journal/11075)<br>
 [Mathematics of Computation](http://www.ams.org/publications/journals/journalsframework/mcom)<br>
 [SIAM Journal on Numerical Analysis](https://www.siam.org/journals/sinum.php)<br>
-
+[Journal of Computational and Applied Mathematics](https://www.journals.elsevier.com/journal-of-computational-and-applied-mathematics/)
 # List of Conferences about Numerical Analysis
 International Symposium on Scientific Computing, Computer Arithmetic, and Verified Numerical Computations (SCAN)<br>
 SIAM Conference on Parallel Processing for Scientific Computing<br>
