@@ -8,3 +8,10 @@
 International Symposium on Scientific Computing, Computer Arithmetic, and Verified Numerical Computations (SCAN)<br>
 SIAM Conference on Parallel Processing for Scientific Computing<br>
 The International Workshop on Numerical Verification and its Applications (INVA)<br>
+Mathematical Aspects of Computer and Information Sciences<br>
+
+# Other Journals
+
+Articles about q-special functions sometimes appear in the following journals.<br>
+[Advances in Mathematics](https://www.journals.elsevier.com/advances-in-mathematics/) <br>
+[Journal of Mathematical Analysis and Applications](https://www.journals.elsevier.com/journal-of-mathematical-analysis-and-applications/)
