@@ -13,6 +13,9 @@ Computation of the q-Bessel function came from these ideas. Johansson (2015) and
 # Importance of Computing q-Functions
 
 Computation of q-functions will be a powerful tool to eliminate ****fake**** formulas from scientific publications. For example, [one paper](http://www.tandfonline.com/doi/abs/10.2991/jnmp.2006.13.4.2) claimed that a q-analog of the Gaussian multiplication formula for the gamma function was found. However, computation results of the left-hand side and right-hand side did not match. Verified computation should have easily prevented the appearance of this mistake. The mentioned paper is also blamed by [Koepf-Marinkovic-Rajkovic (2016)](http://www.tandfonline.com/doi/abs/10.1080/14029251.2016.1199496).<br>
+## Other Motivations
+
+Computation of (q-) special functions may be applied to digital signal processing. Refer Oaku-Shiraki-Takayama (2003) for details.<br>
 
 # DE formula
 
