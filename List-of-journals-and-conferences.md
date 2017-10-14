@@ -5,6 +5,6 @@
 [SIAM Journal on Numerical Analysis](https://www.siam.org/journals/sinum.php)<br>
 
 # List of Conferences about Numerical Analysis
-International Symposium on Scientific Computing, Computer Arithmetic, and Verified Numerical Computations<br>
+International Symposium on Scientific Computing, Computer Arithmetic, and Verified Numerical Computations (SCAN)<br>
 SIAM Conference on Parallel Processing for Scientific Computing<br>
-The International Workshop on Numerical Verification and its Applications<br>
+The International Workshop on Numerical Verification and its Applications (INVA)<br>
