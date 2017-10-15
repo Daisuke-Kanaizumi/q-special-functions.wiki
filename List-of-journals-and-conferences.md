@@ -15,4 +15,5 @@ Mathematical Aspects of Computer and Information Sciences (MACIS)<br>
 Articles about q-special functions sometimes appear in the following journals.<br>
 [Advances in Mathematics](https://www.journals.elsevier.com/advances-in-mathematics/) <br>
 [Journal of Mathematical Analysis and Applications](https://www.journals.elsevier.com/journal-of-mathematical-analysis-and-applications/)<br>
-[International Mathematics Research Notices](https://academic.oup.com/imrn)
+[International Mathematics Research Notices](https://academic.oup.com/imrn)<br>
+[Pacific Journal of Mathematics](https://projecteuclid.org/euclid.pjm)
