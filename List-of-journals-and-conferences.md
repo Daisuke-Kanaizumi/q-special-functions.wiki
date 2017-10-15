@@ -6,6 +6,7 @@
 [Journal of Computational and Applied Mathematics](https://www.journals.elsevier.com/journal-of-computational-and-applied-mathematics/)<br>
 [Acta Numerica](https://www.cambridge.org/core/journals/acta-numerica)<br>
 [International Journal for Numerical Methods in Engineering](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1097-0207)<br>
+[Advances in Applied Mathematics](https://www.journals.elsevier.com/advances-in-applied-mathematics/) <br>
 ## List of Technical Reports about Numerical Analysis
 [Mathematical Engineering Technical Reports (University of Tokyo)](http://www.keisu.t.u-tokyo.ac.jp/research/techrep/) <br>
 # List of Conferences about Numerical Analysis
