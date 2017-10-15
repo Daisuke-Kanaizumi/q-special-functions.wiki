@@ -14,6 +14,7 @@ SIAM Conference on Parallel Processing for Scientific Computing<br>
 The International Workshop on Numerical Verification and its Applications (INVA)<br>
 Mathematical Aspects of Computer and Information Sciences (MACIS)<br>
 [International Congress on Mathematical Software (ICMS)](http://icms-conference.org/)<br>
+[IEEE Symposium on Computer Arithmetic](http://www.arithsymposium.org/)<br>
 # Other Journals
 
 Articles about q-special functions sometimes appear in the following journals.<br>
