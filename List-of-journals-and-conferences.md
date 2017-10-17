@@ -16,6 +16,7 @@ The International Workshop on Numerical Verification and its Applications (INVA)
 Mathematical Aspects of Computer and Information Sciences (MACIS)<br>
 [International Congress on Mathematical Software (ICMS)](http://icms-conference.org/)<br>
 [IEEE Symposium on Computer Arithmetic](http://www.arithsymposium.org/)<br>
+[Numerical Analysis Symposium](http://www.nas.sr3.t.u-tokyo.ac.jp/) @Japan<br>
 # Other Journals
 
 Articles about q-special functions sometimes appear in the following journals.<br>
