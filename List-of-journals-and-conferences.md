@@ -17,6 +17,8 @@ Mathematical Aspects of Computer and Information Sciences (MACIS)<br>
 [International Congress on Mathematical Software (ICMS)](http://icms-conference.org/)<br>
 [IEEE Symposium on Computer Arithmetic](http://www.arithsymposium.org/)<br>
 [Numerical Analysis Symposium](http://www.nas.sr3.t.u-tokyo.ac.jp/) (NAS)@Japan<br>
+## Seminars about Numerical Analysis
+[Numerical Analysis Seminar](http://www.infsup.jp/utnas/) @Tokyo <br>
 # Other Journals
 
 Articles about q-special functions sometimes appear in the following journals.<br>
