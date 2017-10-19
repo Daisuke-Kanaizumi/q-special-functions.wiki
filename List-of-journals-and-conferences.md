@@ -7,8 +7,12 @@
 [Acta Numerica](https://www.cambridge.org/core/journals/acta-numerica)<br>
 [International Journal for Numerical Methods in Engineering](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1097-0207)<br>
 [Advances in Applied Mathematics](https://www.journals.elsevier.com/advances-in-applied-mathematics/) <br>
+[Journal of Advanced Simulation in Science and Engineering](http://jasse.jsst.jp/)<br>
+[JSIAM Letters](https://www.jstage.jst.go.jp/browse/jsiaml/)<br>
+[Japan Journal of Industrial and Applied Mathematics](https://link.springer.com/journal/13160)<br>
 ## List of Technical Reports about Numerical Analysis
 [Mathematical Engineering Technical Reports (University of Tokyo)](http://www.keisu.t.u-tokyo.ac.jp/research/techrep/) <br>
+[RIMS Kokyuroku (Kyoto University)](http://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/kokyuroku.html)<br>
 # List of Conferences about Numerical Analysis
 International Symposium on Scientific Computing, Computer Arithmetic, and Verified Numerical Computations (SCAN)<br>
 SIAM Conference on Parallel Processing for Scientific Computing<br>
