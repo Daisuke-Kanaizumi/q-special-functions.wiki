@@ -9,4 +9,4 @@ Refdesk is a list of online encyclopedias.<br>
 # Online Library Services
 [The Internet Public Library](http://www.ipl.org/)<br>
 [Virtual Library](http://vlib.org/)<br>
-[National Science Digital Library](https://nsdl.oercommons.org/ http://dl.ndl.go.jp/)
+[National Science Digital Library](http://dl.ndl.go.jp/)
