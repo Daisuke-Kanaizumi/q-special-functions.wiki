@@ -9,5 +9,6 @@ For others, check [here](http://www.cs.utep.edu/interval-comp/).<br>
 # TeX
 [TeXclip](https://texclip.marutank.net/)<br>
 [Cloud LaTeX](https://cloudlatex.io/en)<br>
-## TeX packages
-[Physics](https://ctan.org/tex-archive/macros/latex/contrib/physics?lang=en)
+## TeX packages and templates
+[Physics](https://ctan.org/tex-archive/macros/latex/contrib/physics?lang=en)<br>
+[LaTeX Templates](http://www.latextemplates.com/)
