@@ -1,0 +1,13 @@
+# Reliable Computing
+[kv library](http://verifiedby.me/kv/index-e.html) (C++)<br>
+[INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/) (MATLAB)<br>
+For others, check [here](http://www.cs.utep.edu/interval-comp/).<br>
+# Online Calculators
+[Keisan](http://keisan.casio.com/) (by CASIO)<br>
+[Symbolab](https://www.symbolab.com/)<br>
+[Desmos](https://www.desmos.com/calculator)<br>
+# TeX
+[TeXclip](https://texclip.marutank.net/)<br>
+[Cloud LaTeX](https://cloudlatex.io/en)<br>
+## TeX packages
+[Physics](https://ctan.org/tex-archive/macros/latex/contrib/physics?lang=en)
