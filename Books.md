@@ -4,6 +4,8 @@
 [L. Ahlfors, Complex Analysis, 3rd Edition, McGraw-Hill Education, 1979.](https://www.amazon.com/Complex-Analysis-Lars-Ahlfors/dp/0070006571)<br>
 # Books about numerical analysis
 [A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)<br>
+<br>
+[W. Tucker, Validated Numerics -A Short Introduction to Rigorous Computations-, Princeton University Press, 2011.](https://press.princeton.edu/titles/9488.html)<br>
 # Books about special functions
 [G. Gasper, M. Rahman, Basic Hypergeometric Series, 2nd edition, Encyclopedia of Mathematics and its Applications 96, Cambridge University Press, 2004.](https://www.amazon.com/Basic-Hypergeometric-Encyclopedia-Mathematics-Applications/dp/0521833574)<br>
 <br>
