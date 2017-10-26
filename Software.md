@@ -6,6 +6,7 @@ For others, check [here](http://www.cs.utep.edu/interval-comp/).<br>
 [Keisan](http://keisan.casio.com/) (by CASIO)<br>
 [Symbolab](https://www.symbolab.com/)<br>
 [Desmos](https://www.desmos.com/calculator)<br>
+[Wolfram Alpha](https://www.wolframalpha.com/)<br>
 # TeX
 [TeXclip](https://texclip.marutank.net/)<br>
 [Cloud LaTeX](https://cloudlatex.io/en)<br>
