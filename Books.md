@@ -6,6 +6,9 @@
 [A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)<br>
 <br>
 [W. Tucker, Validated Numerics -A Short Introduction to Rigorous Computations-, Princeton University Press, 2011.](https://press.princeton.edu/titles/9488.html)<br>
+## Texts about MATLAB
+[C. Moler, Numerical Computing with MATLAB, Society for Industrial and Applied Mathematics, 2004.](http://epubs.siam.org/doi/book/10.1137/1.9780898717952)<br>
+G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, University of Manchester, 2002.<br>
 # Books about special functions
 [G. Gasper, M. Rahman, Basic Hypergeometric Series, 2nd edition, Encyclopedia of Mathematics and its Applications 96, Cambridge University Press, 2004.](https://www.amazon.com/Basic-Hypergeometric-Encyclopedia-Mathematics-Applications/dp/0521833574)<br>
 <br>
