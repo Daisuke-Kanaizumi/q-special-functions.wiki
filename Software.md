@@ -11,4 +11,5 @@ For others, check [here](http://www.cs.utep.edu/interval-comp/).<br>
 [Cloud LaTeX](https://cloudlatex.io/en)<br>
 ## TeX packages and templates
 [Physics](https://ctan.org/tex-archive/macros/latex/contrib/physics?lang=en)<br>
+[beamerposter](https://ctan.org/tex-archive/macros/latex/contrib/beamerposter?lang=en)<br>
 [LaTeX Templates](http://www.latextemplates.com/)
