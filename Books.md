@@ -1,0 +1,11 @@
+# Books about complex analysis
+[M. J. Ablowitz, A. S. Fokas, Complex Variables -Introduction and Applications-, 2nd Edition, Part of Cambridge Texts in Applied Mathematics, Cambridge University Press, 2003.](http://www.cambridge.org/jp/academic/subjects/mathematics/abstract-analysis/complex-variables-introduction-and-applications-2nd-edition?format=PB&isbn=9780521534291#GAE1lsOBuvgs6miC.97)<br>
+[L. Ahlfors, Complex Analysis, 3rd Edition, McGraw-Hill Education, 1979.](https://www.amazon.com/Complex-Analysis-Lars-Ahlfors/dp/0070006571)<br>
+# Books about numerical analysis
+[A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)<br>
+# Books about special functions
+[G. Gasper, M. Rahman, Basic Hypergeometric Series, 2nd edition, Encyclopedia of Mathematics and its Applications 96, Cambridge University Press, 2004.](https://www.amazon.com/Basic-Hypergeometric-Encyclopedia-Mathematics-Applications/dp/0521833574)<br>
+[G. E. Andrews, R. Askey, R. Roy, Special Functions, Encyclopedia of Mathematics and its Applications 96, Cambridge University Press, 1999.](https://www.cambridge.org/core/books/special-functions/1F1C575CEA780EE774F5518C7963BF08)<br>
+[M. E. H. Ismail, Classical and Quantum Orthogonal Polynomials in One Variable, Encyclopedia of Mathematics and its Applications 98, Cambridge University Press, 2009.](https://www.amazon.com/Orthogonal-Polynomials-Encyclopedia-Mathematics-Applications/dp/0521143470)<br>
+[G. E. Andrews, q-Series: Their Development and Application in Analysis, Number Theory, Combinatorics, Physics and Computer Algebra, Conference Board of the Mathematical Sciences, Regional Conference Series in Mathematics Number 66, American Mathematical Society, 1986.](http://bookstore.ams.org/cbms-66)
+
