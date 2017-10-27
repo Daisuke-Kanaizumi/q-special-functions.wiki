@@ -6,6 +6,8 @@
 [A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)<br>
 <br>
 [W. Tucker, Validated Numerics -A Short Introduction to Rigorous Computations-, Princeton University Press, 2011.](https://press.princeton.edu/titles/9488.html)<br>
+<br>
+[F. Stenger, Numerical Methods Based on Sinc and Analytic Functions, Springer Series in Computational Mathematics, Springer, 1993.](http://www.springer.com/gp/book/9781461276371)<br>
 ## Texts about MATLAB
 [C. Moler, Numerical Computing with MATLAB, Society for Industrial and Applied Mathematics, 2004.](http://epubs.siam.org/doi/book/10.1137/1.9780898717952)<br>
 <br>
@@ -19,5 +21,6 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 <br>
 [M. E. H. Ismail, Classical and Quantum Orthogonal Polynomials in One Variable, Encyclopedia of Mathematics and its Applications 98, Cambridge University Press, 2009.](https://www.amazon.com/Orthogonal-Polynomials-Encyclopedia-Mathematics-Applications/dp/0521143470)<br>
 <br>
-[G. E. Andrews, q-Series: Their Development and Application in Analysis, Number Theory, Combinatorics, Physics and Computer Algebra, Conference Board of the Mathematical Sciences, Regional Conference Series in Mathematics Number 66, American Mathematical Society, 1986.](http://bookstore.ams.org/cbms-66)
-
+[G. E. Andrews, q-Series: Their Development and Application in Analysis, Number Theory, Combinatorics, Physics and Computer Algebra, Conference Board of the Mathematical Sciences, Regional Conference Series in Mathematics Number 66, American Mathematical Society, 1986.](http://bookstore.ams.org/cbms-66)<br>
+<br>
+[V. Kac, P. Cheung, Quantum Calculus, Universitext, Springer, 2002.](http://www.springer.com/gp/book/9780387953410)
