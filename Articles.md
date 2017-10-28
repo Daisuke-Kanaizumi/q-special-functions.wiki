@@ -2,4 +2,5 @@
 [The illustrated guide to a Ph.D.](http://matt.might.net/articles/phd-school-in-pictures/)<br>
 [Useful inequalities cheat sheet](http://www.lkozma.net/inequalities_cheat_sheet/)<br>
 [Frameworks for Higher Education Qualifications](http://www.qaa.ac.uk/publications/information-and-guidance/publication?PubID=2718#.WfQYPGiCyM9)<br>
-[Quantifying the evolution of individual scientific impact](http://science.sciencemag.org/content/354/6312/aaf5239)
+[Quantifying the evolution of individual scientific impact](http://science.sciencemag.org/content/354/6312/aaf5239)<br>
+[How Scientists Can Thrive in the Startup World](http://blog.ycombinator.com/science-startups/)
