@@ -23,4 +23,8 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 <br>
 [G. E. Andrews, q-Series: Their Development and Application in Analysis, Number Theory, Combinatorics, Physics and Computer Algebra, Conference Board of the Mathematical Sciences, Regional Conference Series in Mathematics Number 66, American Mathematical Society, 1986.](http://bookstore.ams.org/cbms-66)<br>
 <br>
-[V. Kac, P. Cheung, Quantum Calculus, Universitext, Springer, 2002.](http://www.springer.com/gp/book/9780387953410)
+[V. Kac, P. Cheung, Quantum Calculus, Universitext, Springer, 2002.](http://www.springer.com/gp/book/9780387953410)<br>
+# Books about social innovation
+[T. Seelig, inGenius: A Crash Course on Creativity, HarperOne, 2012.](https://www.amazon.com/inGenius-Course-Creativity-Tina-Seelig/dp/0062020706)<br>
+<br>
+[F. Westley, B. Zimmerman, M. Patton, Getting to Maybe: How the World Is Changed, Vintage Canada, 2007.](https://www.amazon.com/Getting-Maybe-How-World-Changed/dp/067931444X)
