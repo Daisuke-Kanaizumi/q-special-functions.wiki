@@ -8,6 +8,14 @@
 [W. Tucker, Validated Numerics -A Short Introduction to Rigorous Computations-, Princeton University Press, 2011.](https://press.princeton.edu/titles/9488.html)<br>
 <br>
 [F. Stenger, Numerical Methods Based on Sinc and Analytic Functions, Springer Series in Computational Mathematics, Springer, 1993.](http://www.springer.com/gp/book/9781461276371)<br>
+## Books about PDE
+[S. J. Farlow, Partial Differential Equations for Scientists and Engineers, Dover Publications, 1996.](https://www.amazon.com/Differential-Equations-Scientists-Engineers-Mathematics/dp/048667620X)<br>
+## Books about analytical dynamics
+[N. Woodhouse, Introduction to Analytical Dynamics, Revised Edition, Springer Undergraduate Mathematics Series, Springer, 2009.](http://www.springer.com/gp/book/9781848828155)<br>
+<br>
+[S. F. Singer, Symmetry in Mechanics: A Gentle, Modern Introduction, Birkhauser, 2004.](http://www.springer.com/gp/book/9780817641450)<br>
+<br>
+[V. I. Arnold, Mathematical Methods of Classical Mechanics, Graduate Texts in Mathematics, Springer, 1989.](http://www.springer.com/gp/book/9780387968902)<br> 
 ## Texts about MATLAB
 [C. Moler, Numerical Computing with MATLAB, Society for Industrial and Applied Mathematics, 2004.](http://epubs.siam.org/doi/book/10.1137/1.9780898717952)<br>
 <br>
