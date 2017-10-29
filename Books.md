@@ -10,6 +10,8 @@
 [F. Stenger, Numerical Methods Based on Sinc and Analytic Functions, Springer Series in Computational Mathematics, Springer, 1993.](http://www.springer.com/gp/book/9781461276371)<br>
 ## Books about PDE
 [S. J. Farlow, Partial Differential Equations for Scientists and Engineers, Dover Publications, 1996.](https://www.amazon.com/Differential-Equations-Scientists-Engineers-Mathematics/dp/048667620X)<br>
+<br>
+[L. C. Evans, Partial Differential Equations, 2nd Edition, Graduate Studies in Mathematics, American Mathematical Society, 2010.](http://bookstore.ams.org/gsm-19-r/)<br>
 ## Books about analytical dynamics
 [N. Woodhouse, Introduction to Analytical Dynamics, Revised Edition, Springer Undergraduate Mathematics Series, Springer, 2009.](http://www.springer.com/gp/book/9781848828155)<br>
 <br>
