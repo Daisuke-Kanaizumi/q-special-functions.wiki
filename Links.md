@@ -13,6 +13,7 @@
 # Go
 [Go4Go](https://www.go4go.net/go/)<br>
 [Josekipedia](http://www.josekipedia.com/)<br>
+[Sensei's Library](https://senseis.xmp.net/)<br>
 ## Organizations
 [American Collegiate Go Association](http://www.college-go.org/)<br>
 [American Go Association](http://www.usgo.org/)<br>
