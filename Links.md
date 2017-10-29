@@ -7,6 +7,9 @@
 ## Jobs
 [MathJobs.org](https://www.mathjobs.org/jobs)<br>
 [Math-Jobs.com](http://www.all-acad.com/Jobs/Mathematics_Statistics/)<br>
+# Physics
+[ScienceWorld](http://scienceworld.wolfram.com/)<br>
+[Theoretical Physics Reference](http://www.theoretical-physics.net/dev/index.html)<br>
 # Go
 [Go4Go](https://www.go4go.net/go/)<br>
 [Josekipedia](http://www.josekipedia.com/)<br>
