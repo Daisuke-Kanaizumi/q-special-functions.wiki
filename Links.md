@@ -6,6 +6,7 @@
 [EqWorld](http://eqworld.ipmnet.ru/index.htm)<br>
 [ProofWiki](https://proofwiki.org/wiki/Main_Page)<br>
 [OEIS](https://oeis.org/)<br>
+[PlanetMath](http://planetmath.org/)<br>
 ## Jobs
 [MathJobs.org](https://www.mathjobs.org/jobs)<br>
 [Math-Jobs.com](http://www.all-acad.com/Jobs/Mathematics_Statistics/)<br>
