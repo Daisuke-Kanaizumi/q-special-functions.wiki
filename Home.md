@@ -21,7 +21,7 @@ q-special functions are q-analogs (q-extensions, q-deformations) of special func
 ### Significance of q-analogs
 q-analogs are defined for various mathematical objects (such as special functions, mathematical constants, differential equations, probability distributions etc.). Since q-derivative is defined as difference, a q-analog of an ODE, PDE is a discretization.<br>
 ## Mathematica and q-functions
-Mathematica is capable to compute q-Pochhammer symbols and the q-hypergeometric function since version 7 (2008). A visualization of the q-Pochhammer symbol by Mathematica can be seen by [here](https://www.wolfram.com/mathematica/newin7/content/NewCategoriesOfSpecialFunctions/VisualizeQPochhammer.html).<br>
+Mathematica is capable to compute [q-Pochhammer symbols](http://reference.wolfram.com/language/ref/QPochhammer.html), [q-gamma function](http://reference.wolfram.com/language/ref/QGamma.html) and the [q-hypergeometric function](http://reference.wolfram.com/language/ref/QHypergeometricPFQ.html) since version 7 (2008). A visualization of the q-Pochhammer symbol by Mathematica can be seen by [here](https://www.wolfram.com/mathematica/newin7/content/NewCategoriesOfSpecialFunctions/VisualizeQPochhammer.html).<br>
 # DE formula
 
 DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation, and it works to compute infinite interval integration. This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions. For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
