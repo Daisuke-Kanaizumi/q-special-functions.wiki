@@ -25,4 +25,7 @@
 [OGS](https://online-go.com/)<br>
 # Tools
 [Doodle](https://doodle.com/)<br>
-[Online Converter](https://www.online-convert.com/)
+[Online Converter](https://www.online-convert.com/)<br>
+# Social Innovation
+[VIA Programs](https://viaprograms.org/)<br>
+[d.school](https://dschool.stanford.edu/)
