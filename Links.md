@@ -23,3 +23,6 @@
 ## Game Servers
 [KGS Go Server](http://www.gokgs.com/)<br>
 [OGS](https://online-go.com/)<br>
+# Tools
+[Doodle](https://doodle.com/)<br>
+[Online Converter](https://www.online-convert.com/)
