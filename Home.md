@@ -17,7 +17,9 @@ Computation of q-functions will be a powerful tool to eliminate ****fake**** for
 
 Computation of (q-) special functions may be applied to digital signal processing. Refer Oaku-Shiraki-Takayama (2003) for details.<br>
 ## q-analog
-q-special functions are q-analogs of special functions. q-analogs are generalizations adding a new parameter q to the original. It reduces to the original with the continuous limit q\to 1. q-analogs are defined in a form that matches q-analysis (where q-derivatives, q-integrals, q-Pochhammer symbols appear). Modifications just using the parameter q are not regarded as q-analogs (For example, the damped Newton method is not a q-analog of the Newton method).<br> 
+q-special functions are q-analogs (q-extensions, q-deformations) of special functions. q-analogs are generalizations adding a new parameter q to the original. It reduces to the original with the continuous limit q\to 1. q-analogs are defined in a form that matches q-analysis (where q-derivatives, q-integrals, q-Pochhammer symbols appear). Modifications just using the parameter q are not regarded as q-analogs (For example, the damped Newton method is not a q-analog of the Newton method).<br> 
+### Significance of q-analogs
+q-analogs are defined for various mathematical objects (such as special functions, mathematical constants, differential equations, probability distributions etc.). Since q-derivative is defined as difference, a q-analog of an ODE, PDE is a discretization. 
 # DE formula
 
 DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation, and it works to compute infinite interval integration. This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions. For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
