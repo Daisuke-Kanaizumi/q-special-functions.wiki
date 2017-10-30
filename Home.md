@@ -19,7 +19,9 @@ Computation of (q-) special functions may be applied to digital signal processin
 ## q-analog
 q-special functions are q-analogs (q-extensions, q-deformations) of special functions. q-analogs are generalizations adding a new parameter q to the original. It reduces to the original with the continuous limit q\to 1. q-analogs are defined in a form that matches q-analysis (where q-derivatives, q-integrals, q-Pochhammer symbols appear). Modifications just using the parameter q are not regarded as q-analogs (For example, the damped Newton method is not a q-analog of the Newton method).<br> 
 ### Significance of q-analogs
-q-analogs are defined for various mathematical objects (such as special functions, mathematical constants, differential equations, probability distributions etc.). Since q-derivative is defined as difference, a q-analog of an ODE, PDE is a discretization. 
+q-analogs are defined for various mathematical objects (such as special functions, mathematical constants, differential equations, probability distributions etc.). Since q-derivative is defined as difference, a q-analog of an ODE, PDE is a discretization.<br>
+## Mathematica and q-functions
+Mathematica is capable to compute q-Pochhammer symbols and the q-hypergeometric function since version 7 (2008). A visualization of the q-Pochhammer symbol by Mathematica can be seen by [here](https://www.wolfram.com/mathematica/newin7/content/NewCategoriesOfSpecialFunctions/VisualizeQPochhammer.html).<br>
 # DE formula
 
 DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation, and it works to compute infinite interval integration. This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions. For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
