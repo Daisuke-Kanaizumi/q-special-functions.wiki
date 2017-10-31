@@ -8,6 +8,7 @@
 [W. Tucker, Validated Numerics -A Short Introduction to Rigorous Computations-, Princeton University Press, 2011.](https://press.princeton.edu/titles/9488.html)<br>
 <br>
 [F. Stenger, Numerical Methods Based on Sinc and Analytic Functions, Springer Series in Computational Mathematics, Springer, 1993.](http://www.springer.com/gp/book/9781461276371)<br>
+<br>
 [A. L. Garcia, Numerical Methods for Physics, 2md Edition, Pearson, 2015.](http://www.algarcia.org/nummeth/nummeth.html)<br>
 ## Books about PDE
 [S. J. Farlow, Partial Differential Equations for Scientists and Engineers, Dover Publications, 1996.](https://www.amazon.com/Differential-Equations-Scientists-Engineers-Mathematics/dp/048667620X)<br>
@@ -25,7 +26,7 @@
 G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, University of Manchester, 2002.<br>
 ## Books about Python
 [A. Downey, Think Python -How to Think Like a Computer Scientist-, Green Tea Press, 2012.](http://greenteapress.com/wp/think-python/)<br>
-# Books about special functions
+# Books about q-special functions
 [G. Gasper, M. Rahman, Basic Hypergeometric Series, 2nd edition, Encyclopedia of Mathematics and its Applications 96, Cambridge University Press, 2004.](https://www.amazon.com/Basic-Hypergeometric-Encyclopedia-Mathematics-Applications/dp/0521833574)<br>
 <br>
 [G. E. Andrews, R. Askey, R. Roy, Special Functions, Encyclopedia of Mathematics and its Applications 96, Cambridge University Press, 1999.](https://www.cambridge.org/core/books/special-functions/1F1C575CEA780EE774F5518C7963BF08)<br>
@@ -35,6 +36,8 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 [G. E. Andrews, q-Series: Their Development and Application in Analysis, Number Theory, Combinatorics, Physics and Computer Algebra, Conference Board of the Mathematical Sciences, Regional Conference Series in Mathematics Number 66, American Mathematical Society, 1986.](http://bookstore.ams.org/cbms-66)<br>
 <br>
 [V. Kac, P. Cheung, Quantum Calculus, Universitext, Springer, 2002.](http://www.springer.com/gp/book/9780387953410)<br>
+## Books about special functions
+[G. B. Arfken, H. J. Weber, F. E. Harris, Mathematical Methods for Physicists, 7th Edition, Academic Press, 2012.](https://www.elsevier.com/books/mathematical-methods-for-physicists/arfken/978-0-12-384654-9)<br> 
 # Books about social innovation
 [T. Seelig, inGenius: A Crash Course on Creativity, HarperOne, 2012.](https://www.amazon.com/inGenius-Course-Creativity-Tina-Seelig/dp/0062020706)<br>
 <br>
