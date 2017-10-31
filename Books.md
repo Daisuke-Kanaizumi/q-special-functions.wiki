@@ -9,7 +9,7 @@
 <br>
 [F. Stenger, Numerical Methods Based on Sinc and Analytic Functions, Springer Series in Computational Mathematics, Springer, 1993.](http://www.springer.com/gp/book/9781461276371)<br>
 <br>
-[A. L. Garcia, Numerical Methods for Physics, 2md Edition, Pearson, 2015.](http://www.algarcia.org/nummeth/nummeth.html)<br>
+[A. L. Garcia, Numerical Methods for Physics, 2nd Edition, Pearson, 2015.](http://www.algarcia.org/nummeth/nummeth.html)<br>
 ## Books about PDE
 [S. J. Farlow, Partial Differential Equations for Scientists and Engineers, Dover Publications, 1996.](https://www.amazon.com/Differential-Equations-Scientists-Engineers-Mathematics/dp/048667620X)<br>
 <br>
