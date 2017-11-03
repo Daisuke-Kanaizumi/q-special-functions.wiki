@@ -9,7 +9,7 @@ Previously, the Bessel function was verified by using
 * Hypergeometric Function [(Johansson, 2015)](https://arxiv.org/abs/1606.06977)<br>
 <br>
 Computation of the q-Bessel function came from these ideas. Johansson (2015) and kv library also verified the Airy function.<br>
-## Zeros of Bessel Functions
+##  Zeros of Bessel Functions
 Two methods are known.
 * Using Newton's method to the Bessel function (see "Numerical Methods for Physicists" by A. L. Garcia)
 * Using Newton's method to the ratio of Bessel functions (see "Numerical Methods for Special Functions" by Gil, Segura, Temme)
