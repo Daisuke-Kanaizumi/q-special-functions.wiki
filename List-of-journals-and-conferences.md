@@ -32,6 +32,7 @@ Articles about q-special functions sometimes appear in the following journals.<b
 [Pacific Journal of Mathematics](https://projecteuclid.org/euclid.pjm)<br>
 [Transactions of the American Mathematical Society](http://www.ams.org/publications/journals/journalsframework/tran)<br>
 [Proceedings of the London Mathematical Society](https://www.lms.ac.uk/publications/plms)<br>
+[Advances in Difference Equations](https://advancesindifferenceequations.springeropen.com/)<br>
 # Other Conferences
 Talks about q-special functions sometimes appear in the following conferences.<br>
 [Symmetries and Integrability of Difference Equations (SIDE)](http://side-conferences.net/)<br>
