@@ -37,11 +37,13 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 <br>
 [V. Kac, P. Cheung, Quantum Calculus, Universitext, Springer, 2002.](http://www.springer.com/gp/book/9780387953410)<br>
 <br>
-[R. Koekoek, P. A. Lesky, R. F. Swarttouw, Hypergeometric Orthogonal Polynomials and Their q-Analogues, Springer Monographs in Mathematics,Springer, 2010.](https://link.springer.com/book/10.1007/978-3-642-05014-5)<br>
+[R. Koekoek, P. A. Lesky, R. F. Swarttouw, Hypergeometric Orthogonal Polynomials and Their q-Analogues, Springer Monographs in Mathematics, Springer, 2010.](https://link.springer.com/book/10.1007/978-3-642-05014-5)<br>
 <br>
 [M. H. Annaby, Z. S. Mansour, q -Fractional Calculus and Equations, Lecture Notes in Mathematics, Springer, 2012.](https://link.springer.com/book/10.1007/978-3-642-30898-7)<br>
 ## Books about special functions
 [G. B. Arfken, H. J. Weber, F. E. Harris, Mathematical Methods for Physicists, 7th Edition, Academic Press, 2012.](https://www.elsevier.com/books/mathematical-methods-for-physicists/arfken/978-0-12-384654-9)<br> 
+## Books about enumeration
+[M. Aigner, A Course in Enumeration, Graduate Texts in Mathematics, Springer, 2007.](http://www.springer.com/gp/book/9783540390329)<br>
 # Books about social innovation
 [T. Seelig, inGenius: A Crash Course on Creativity, HarperOne, 2012.](https://www.amazon.com/inGenius-Course-Creativity-Tina-Seelig/dp/0062020706)<br>
 <br>
