@@ -5,4 +5,5 @@
 [How Scientists Can Thrive in the Startup World](http://blog.ycombinator.com/science-startups/)<br>
 # Math
 [Useful inequalities cheat sheet](http://www.lkozma.net/inequalities_cheat_sheet/)<br>
-[Study on special functions in q-analysis](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-12640046/)
+[Study on special functions in q-analysis](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-12640046/)<br>
+[Systems of Holonomic Differential Equations](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-07454028/)
