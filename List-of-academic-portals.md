@@ -3,6 +3,7 @@
 [Science Hub](http://scihub.org/)<br>
 [Science Direct](http://www.sciencedirect.com/)<br>
 [EurekAlert](http://www.eurekalert.org/)<br>
+[Project Euclid](https://projecteuclid.org/)<br>
 [Refdesk](http://www.refdesk.com/)<br>
 Refdesk is a list of online encyclopedias.<br>
 # Search Engines
