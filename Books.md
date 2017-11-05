@@ -40,6 +40,8 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 [R. Koekoek, P. A. Lesky, R. F. Swarttouw, Hypergeometric Orthogonal Polynomials and Their q-Analogues, Springer Monographs in Mathematics, Springer, 2010.](https://link.springer.com/book/10.1007/978-3-642-05014-5)<br>
 <br>
 [M. H. Annaby, Z. S. Mansour, q -Fractional Calculus and Equations, Lecture Notes in Mathematics, Springer, 2012.](https://link.springer.com/book/10.1007/978-3-642-30898-7)<br>
+<br>
+[T. Ernst, A Comprehensive Treatment of q-Calculus, Birkhauser, 2012.](https://link.springer.com/book/10.1007/978-3-0348-0431-8)<br>
 ## Books about special functions
 [G. B. Arfken, H. J. Weber, F. E. Harris, Mathematical Methods for Physicists, 7th Edition, Academic Press, 2012.](https://www.elsevier.com/books/mathematical-methods-for-physicists/arfken/978-0-12-384654-9)<br> 
 ## Books about enumeration
