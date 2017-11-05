@@ -9,6 +9,9 @@ Refdesk is a list of online encyclopedias.<br>
 [Google Scholar](http://scholar.google.co.jp/)<br>
 [Scopus](https://www.scopus.com/search/form.uri?display=basic)<br>
 [Semantic Scholar](https://www.semanticscholar.org/)<br>
+## Rankings
+[Scimago Journal & Country Rank](http://www.scimagojr.com/)<br>
+[CiteFactor](http://www.citefactor.org/)<br>
 # Online Library Services
 [The Internet Public Library](http://www.ipl.org/)<br>
 [Virtual Library](http://vlib.org/)<br>
