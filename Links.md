@@ -27,6 +27,7 @@
 # Tools
 [Doodle](https://doodle.com/)<br>
 [Online Converter](https://www.online-convert.com/)<br>
+[HTML to PDF](http://html2pdf.com/)<br>
 # Social Innovation
 [VIA Programs](https://viaprograms.org/)<br>
 [d.school](https://dschool.stanford.edu/)
