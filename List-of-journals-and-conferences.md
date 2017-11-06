@@ -35,6 +35,7 @@ Articles about q-special functions sometimes appear in the following journals.<b
 [Proceedings of the London Mathematical Society](https://www.lms.ac.uk/publications/plms)<br>
 [Advances in Difference Equations](https://advancesindifferenceequations.springeropen.com/)<br>
 # Other Conferences
-Talks about q-special functions sometimes appear in the following conferences.<br>
+Talks about q-special functions and related topics sometimes appear in the following conferences.<br>
 [Symmetries and Integrability of Difference Equations (SIDE)](http://side-conferences.net/)<br>
-International Symposium RIKKYO MathPhys
+International Symposium RIKKYO MathPhys<br>
+International Workshop on Nonlinear and Modern Mathematical Physics
