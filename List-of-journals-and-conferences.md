@@ -21,6 +21,7 @@ Mathematical Aspects of Computer and Information Sciences (MACIS)<br>
 [International Congress on Mathematical Software (ICMS)](http://icms-conference.org/)<br>
 [IEEE Symposium on Computer Arithmetic](http://www.arithsymposium.org/)<br>
 [Numerical Analysis Symposium](http://www.nas.sr3.t.u-tokyo.ac.jp/) (NAS)@Japan<br>
+[Workshop on Numerical Verification Method for Real World Problems](http://verifiedby.me/nvr2017/)(NVR)@Japan<br>
 ## Seminars about Numerical Analysis
 [Numerical Analysis Seminar](http://www.infsup.jp/utnas/) @Tokyo <br>
 # Other Journals
