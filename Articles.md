@@ -9,3 +9,6 @@
 [Study on special functions in q-analysis](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-12640046/)<br>
 [Systems of Holonomic Differential Equations](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-07454028/)<br>
 [What is q-calculus?](https://mathematicalgarden.wordpress.com/2008/12/15/what-is-q-calculus/#ampshare=https://mathematicalgarden.wordpress.com/2008/12/15/what-is-q-calculus/)
+
+## Computation
+[Development of Fast Numerical Algorithms for Elementary and Special Functions retaining High Reliability, High Accuracy and High Portability](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24700015/)
