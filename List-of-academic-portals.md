@@ -1,11 +1,10 @@
-[arXiv](https://arxiv.org/)<br>
+[arXiv](https://arxiv.org/) (Electronic preprint archive)<br>
 [EurekAlert](http://www.eurekalert.org/)<br>
 [GitXiv](http://www.gitxiv.com/)<br>
-[KAKEN](https://kaken.nii.ac.jp/en/index/)<br>
-[Netlib](http://www.netlib.org/)<br>
+[KAKEN](https://kaken.nii.ac.jp/en/index/) (Database of Grants-in-Aid for Scientific Research)<br>
+[Netlib](http://www.netlib.org/) (Collection of mathematical software, papers, and databases.)<br>
 [Project Euclid](https://projecteuclid.org/)<br>
-[Refdesk](http://www.refdesk.com/)<br>
-Refdesk is a list of online encyclopedias.<br>
+[Refdesk](http://www.refdesk.com/) (Refdesk is a list of online encyclopedias.)<br>
 [Science Hub](http://scihub.org/)<br>
 [Science Direct](http://www.sciencedirect.com/)<br>
 # Search Engines
@@ -19,4 +18,4 @@ Refdesk is a list of online encyclopedias.<br>
 [The Internet Public Library](http://www.ipl.org/)<br>
 [Virtual Library](http://vlib.org/)<br>
 [National Science Digital Library](https://nsdl.oercommons.org/)<br>
-[Numdam](http://www.numdam.org/?lang=en)
+[Numdam](http://www.numdam.org/?lang=en) (French digital mathematics library) 
