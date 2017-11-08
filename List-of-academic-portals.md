@@ -2,6 +2,7 @@
 [EurekAlert](http://www.eurekalert.org/)<br>
 [GitXiv](http://www.gitxiv.com/)<br>
 [KAKEN](https://kaken.nii.ac.jp/en/index/)<br>
+[Netlib](http://www.netlib.org/)<br>
 [Project Euclid](https://projecteuclid.org/)<br>
 [Refdesk](http://www.refdesk.com/)<br>
 Refdesk is a list of online encyclopedias.<br>
