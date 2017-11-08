@@ -3,6 +3,7 @@
 [Corpus of Contemporary American English](http://corpus.byu.edu/coca/)<br>
 [AntConc](http://www.laurenceanthony.net/software.html)<br>
 ## Dictionaries
+[American Heritage Dictionary](https://www.ahdictionary.com/)<br>
 [Cambridge Dictionary](https://dictionary.cambridge.org/)<br>
 [Longman Dictionary of Contemporary English Online](http://www.ldoceonline.com/)<br>
 [Oxford English Dictinoary](http://www.oed.com/)<br>
