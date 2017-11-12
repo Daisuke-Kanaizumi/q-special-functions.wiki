@@ -23,6 +23,7 @@ Mathematical Aspects of Computer and Information Sciences (MACIS)<br>
 [Numerical Analysis Symposium](http://www.nas.sr3.t.u-tokyo.ac.jp/) (NAS)@Japan<br>
 SIAM Conference on Parallel Processing for Scientific Computing<br>
 Workshop on Numerical Verification Method for Real World Problems (NVR)@Japan<br>
+Workshop on Largescale Parallel Numerical Computing Technology (LSPANC)@Japan<br>
 ## Seminars about Numerical Analysis
 [Numerical Analysis Seminar](http://www.infsup.jp/utnas/) @Tokyo <br>
 # Other Journals
