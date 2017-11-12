@@ -10,6 +10,7 @@
 [Mathematics of Computation](http://www.ams.org/publications/journals/journalsframework/mcom)<br>
 [Numerical Algorithms](https://link.springer.com/journal/11075)<br>
 [Numerische Mathematik](https://link.springer.com/journal/211)<br>
+[Pacific Journal of Mathematics for Industry](http://www.springer.com/mathematics/applications/journal/40736)<br>
 [SIAM Journal on Numerical Analysis](https://www.siam.org/journals/sinum.php)<br>
 ## List of Technical Reports about Numerical Analysis
 [Mathematical Engineering Technical Reports (University of Tokyo)](http://www.keisu.t.u-tokyo.ac.jp/research/techrep/) <br>
