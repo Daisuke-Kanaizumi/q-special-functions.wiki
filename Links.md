@@ -26,6 +26,8 @@
 [KGS Go Server](http://www.gokgs.com/)<br>
 [OGS](https://online-go.com/)<br>
 # Tools
+[Booking.com](https://www.booking.com)<br>
+[Convertio](https://convertio.co/)<br>
 [Doodle](https://doodle.com/)<br>
 [HTML to PDF](http://html2pdf.com/)<br>
 [Online Converter](https://www.online-convert.com/)<br>
