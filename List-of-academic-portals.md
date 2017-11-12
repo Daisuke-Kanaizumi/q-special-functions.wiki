@@ -11,6 +11,9 @@
 [Google Scholar](http://scholar.google.co.jp/)<br>
 [Scopus](https://www.scopus.com/search/form.uri?display=basic)<br>
 [Semantic Scholar](https://www.semanticscholar.org/)<br>
+## Repositories
+[Kyoto University Research Information Repository](https://repository.kulib.kyoto-u.ac.jp/dspace/)<br>
+[The University of Tokyo Doctorial Dissertation Database](http://gakui.dl.itc.u-tokyo.ac.jp/)<br>
 ## Rankings
 [Scimago Journal & Country Rank](http://www.scimagojr.com/)<br>
 [CiteFactor](http://www.citefactor.org/)<br>
