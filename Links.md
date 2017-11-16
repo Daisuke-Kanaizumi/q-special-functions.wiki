@@ -4,10 +4,14 @@
 [Wolfram Mathworld](http://mathworld.wolfram.com/)<br>
 [Encyclopedia of Mathematics](https://www.encyclopediaofmath.org/index.php/Main_Page)<br>
 [EqWorld](http://eqworld.ipmnet.ru/index.htm)<br>
-[ProofWiki](https://proofwiki.org/wiki/Main_Page)<br>
 [OEIS](https://oeis.org/)<br>
 [PlanetMath](http://planetmath.org/)<br>
 [Republic of Mathematics](http://www.republicofmath.com/)<br>
+## Wiki
+[GNU Octave Wiki](https://wiki.octave.org/GNU_Octave_Wiki)<br>
+[ProofWiki](https://proofwiki.org/wiki/Main_Page)<br>
+[Special Functions Wiki](http://specialfunctionswiki.org/index.php/Main_Page)<br>
+
 ## Jobs
 [MathJobs.org](https://www.mathjobs.org/jobs)<br>
 [Math-Jobs.com](http://www.all-acad.com/Jobs/Mathematics_Statistics/)<br>
