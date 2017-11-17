@@ -10,6 +10,8 @@
 [Science Hub](http://scihub.org/)<br>
 [Science Direct](http://www.sciencedirect.com/)<br>
 # Search Engines
+[Google Advanced Search](https://www.google.ca/advanced_search)<br>
+[Google Books](https://books.google.com/)<br>
 [Google Scholar](http://scholar.google.co.jp/)<br>
 [Scopus](https://www.scopus.com/search/form.uri?display=basic)<br>
 [Semantic Scholar](https://www.semanticscholar.org/)<br>
