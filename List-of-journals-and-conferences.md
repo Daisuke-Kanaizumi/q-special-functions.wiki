@@ -2,6 +2,7 @@
 [Acta Numerica](https://www.cambridge.org/core/journals/acta-numerica)<br>
 [Advances in Applied Mathematics](https://www.journals.elsevier.com/advances-in-applied-mathematics/) <br>
 [Applied Mathematics and Computation](https://www.journals.elsevier.com/applied-mathematics-and-computation/)<br>
+[Computer Physics Communications](http://www.sciencedirect.com/science/journal/00104655)<br>
 [International Journal for Numerical Methods in Engineering](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1097-0207)<br>
 [Japan Journal of Industrial and Applied Mathematics](https://link.springer.com/journal/13160)<br>
 [Journal of Advanced Simulation in Science and Engineering](http://jasse.jsst.jp/)<br>
