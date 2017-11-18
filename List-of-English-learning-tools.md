@@ -8,4 +8,7 @@
 [Longman Dictionary of Contemporary English Online](http://www.ldoceonline.com/)<br>
 [Oxford English Dictinoary](http://www.oed.com/)<br>
 ## Apps
-[Grammarly](https://www.grammarly.com/)
+[Grammarly](https://www.grammarly.com/)<br>
+# Word counters
+
+[Word Count Tool](https://wordcounttools.com/)
