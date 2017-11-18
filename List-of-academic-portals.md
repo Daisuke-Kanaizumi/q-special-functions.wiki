@@ -3,6 +3,8 @@
 [dissemin](https://dissem.in/)<br>
 [EurekAlert](http://www.eurekalert.org/)<br>
 [GitXiv](http://www.gitxiv.com/)<br>
+[J-GLOBAL](http://jglobal.jst.go.jp/en/)
+[J-STAGE](https://www.jstage.jst.go.jp/browse)<br>
 [KAKEN](https://kaken.nii.ac.jp/en/index/) (Database of Grants-in-Aid for Scientific Research)<br>
 [Netlib](http://www.netlib.org/) (Collection of mathematical software, papers, and databases.)<br>
 [NSF Award Search Advanced](https://nsf.gov/awardsearch/advancedSearch.jsp)<br>
