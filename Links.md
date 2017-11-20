@@ -19,9 +19,12 @@
 [ScienceWorld](http://scienceworld.wolfram.com/)<br>
 [Theoretical Physics Reference](http://www.theoretical-physics.net/dev/index.html)<br>
 # Go
+[Brugo](http://brugo.be/)<br>
 [Go4Go](https://www.go4go.net/go/)<br>
 [Josekipedia](http://www.josekipedia.com/)<br>
+[KJD](http://waterfire.us/joseki.htm)<br>
 [Sensei's Library](https://senseis.xmp.net/)<br>
+[Waltheri](http://ps.waltheri.net/)<br>
 ## Organizations
 [American Collegiate Go Association](http://www.college-go.org/)<br>
 [American Go Association](http://www.usgo.org/)<br>
