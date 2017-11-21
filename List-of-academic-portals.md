@@ -26,6 +26,7 @@
 [Scimago Journal & Country Rank](http://www.scimagojr.com/)<br>
 [CiteFactor](http://www.citefactor.org/)<br>
 # Online Library Services
+[ACM Digital Library](https://dl.acm.org)<br>
 [The Internet Public Library](http://www.ipl.org/)<br>
 [Virtual Library](http://vlib.org/)<br>
 [National Science Digital Library](https://nsdl.oercommons.org/)<br>
