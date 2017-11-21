@@ -1,5 +1,6 @@
 [arXiv](https://arxiv.org/) (Electronic preprint archive)<br>
 [CiNii](http://ci.nii.ac.jp/en)<br>
+[CiteSeerX](http://citeseerx.ist.psu.edu)<br>
 [dissemin](https://dissem.in/)<br>
 [EurekAlert](http://www.eurekalert.org/)<br>
 [GitXiv](http://www.gitxiv.com/)<br>
