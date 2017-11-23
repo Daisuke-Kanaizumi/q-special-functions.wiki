@@ -21,5 +21,7 @@ q Combinatorics, A new view<br>
 [Development of Fast Numerical Algorithms for Elementary and Special Functions Retaining High Reliability, High Accuracy, and High Portability](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24700015/)<br>
 <br>
 [Double exponential numerical integration technique](https://www.johndcook.com/blog/double_exponential_integration/)<br>
+
+[Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html)<br>
 ## Writing
 [Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)
