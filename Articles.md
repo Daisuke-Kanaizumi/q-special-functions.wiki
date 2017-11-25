@@ -16,6 +16,8 @@ Tangent and Secant q-Calculus and (t,q)-Calculus<br>
 q Combinatorics, A new view<br>
 
 ## Computation
+[Bisection and Secant Methods](http://fourier.eng.hmc.edu/e176/lectures/ch2/node5.html)<br>
+<br>
 [Development of Verified Numerical Computations for Mathematical Modeling](http://www.jst.go.jp/kisoken/crest/en/project/1111084/14530034.html)<br>
 <br>
 [Development of Fast Numerical Algorithms for Elementary and Special Functions Retaining High Reliability, High Accuracy, and High Portability](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24700015/)<br>
