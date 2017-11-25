@@ -11,7 +11,12 @@
 [GNU Octave Wiki](https://wiki.octave.org/GNU_Octave_Wiki)<br>
 [ProofWiki](https://proofwiki.org/wiki/Main_Page)<br>
 [Special Functions Wiki](http://specialfunctionswiki.org/index.php/Main_Page)<br>
-
+## SNS
+### Twitter
+Mathematics Papers<br>
+math-ph summaries<br>
+math.CA summaries<br>
+arXiv Math.NA<br>
 ## Jobs
 [MathJobs.org](https://www.mathjobs.org/jobs)<br>
 [Math-Jobs.com](http://www.all-acad.com/Jobs/Mathematics_Statistics/)<br>
