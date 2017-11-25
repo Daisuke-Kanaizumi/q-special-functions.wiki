@@ -2,7 +2,9 @@
 [M. J. Ablowitz, A. S. Fokas, Complex Variables -Introduction and Applications-, 2nd Edition, Part of Cambridge Texts in Applied Mathematics, Cambridge University Press, 2003.](http://www.cambridge.org/jp/academic/subjects/mathematics/abstract-analysis/complex-variables-introduction-and-applications-2nd-edition?format=PB&isbn=9780521534291#GAE1lsOBuvgs6miC.97)<br>
 <br>
 [L. Ahlfors, Complex Analysis, 3rd Edition, McGraw-Hill Education, 1979.](https://www.amazon.com/Complex-Analysis-Lars-Ahlfors/dp/0070006571)<br>
+R. P. Agarwal, K. Perera, S. Pinela, An Introduction to Complex Analysis, Springer, 2011.<br>
 ## Books about ODE
+K. Iwasaki, H. Kimura, S. Shimomura, M. Yoshida, From Gauss to Painleve -A Modern Theory of Special Functions, Aspects of Mathematics, Springer, 1991.<br>
 [W. Walter, Ordinary Differential Equations, Graduate Texts in Mathematics, Springer, 1998.](http://www.springer.com/gp/book/9780387984599)<br>
 # Books about numerical analysis
 [A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)<br>
