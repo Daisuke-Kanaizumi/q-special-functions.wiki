@@ -16,18 +16,21 @@ Tangent and Secant q-Calculus and (t,q)-Calculus<br>
 q Combinatorics, A new view<br>
 
 ## Computation
-[Bisection and Secant Methods](http://fourier.eng.hmc.edu/e176/lectures/ch2/node5.html)<br>
-<br>
+
 [Development of Verified Numerical Computations for Mathematical Modeling](http://www.jst.go.jp/kisoken/crest/en/project/1111084/14530034.html)<br>
 <br>
 [Development of Fast Numerical Algorithms for Elementary and Special Functions Retaining High Reliability, High Accuracy, and High Portability](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24700015/)<br>
 <br>
 [Double exponential numerical integration technique](https://www.johndcook.com/blog/double_exponential_integration/)<br>
-
+<br>
+[ Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
+### Iterative Methods
+[Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
+<br>
+[Bisection and Secant Methods](http://fourier.eng.hmc.edu/e176/lectures/ch2/node5.html)<br>
+<br>
 [Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))<br>
 <br>
 [Krawczyk method for solving systems of equations ](https://www-sop.inria.fr/coprin/logiciels/ALIAS/ALIAS-C++/node76.html)<br>
-<br>
-[ Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
 ## Writing
 [Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)
