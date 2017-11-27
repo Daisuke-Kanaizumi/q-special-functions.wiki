@@ -4,6 +4,7 @@
 [Wolfram Mathworld](http://mathworld.wolfram.com/)<br>
 [Encyclopedia of Mathematics](https://www.encyclopediaofmath.org/index.php/Main_Page)<br>
 [EqWorld](http://eqworld.ipmnet.ru/index.htm)<br>
+[Numbers, constants and computation](http://numbers.computation.free.fr/)<br>
 [OEIS](https://oeis.org/)<br>
 [PlanetMath](http://planetmath.org/)<br>
 [Republic of Mathematics](http://www.republicofmath.com/)<br>
