@@ -9,6 +9,7 @@
 [PlanetMath](http://planetmath.org/)<br>
 [Republic of Mathematics](http://www.republicofmath.com/)<br>
 ## Wiki
+[AopS Wiki](http://artofproblemsolving.com/wiki/index.php?title=Main_Page)<br>
 [GNU Octave Wiki](https://wiki.octave.org/GNU_Octave_Wiki)<br>
 [ProofWiki](https://proofwiki.org/wiki/Main_Page)<br>
 [Special Functions Wiki](http://specialfunctionswiki.org/index.php/Main_Page)<br>
