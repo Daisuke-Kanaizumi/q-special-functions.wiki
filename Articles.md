@@ -24,7 +24,7 @@ q Combinatorics, A new view<br>
 <br>
 [Double exponential numerical integration technique](https://www.johndcook.com/blog/double_exponential_integration/)<br>
 <br>
-[ Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
+[Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
 ### Iterative Methods
 [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
 <br>
@@ -32,6 +32,6 @@ q Combinatorics, A new view<br>
 <br>
 [Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))<br>
 <br>
-[Krawczyk method for solving systems of equations ](https://www-sop.inria.fr/coprin/logiciels/ALIAS/ALIAS-C++/node76.html)<br>
+[Krawczyk method for solving systems of equations ](https://www-sop.inria.fr/coprin/logiciels/ALIAS/ALIAS-C++/node76.html) (modified versions do exist)<br>
 ## Writing
 [Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)
