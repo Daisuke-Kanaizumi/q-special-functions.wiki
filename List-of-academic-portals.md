@@ -28,6 +28,7 @@
 # Online Library Services
 [ACM Digital Library](https://dl.acm.org)<br>
 [The Internet Public Library](http://www.ipl.org/)<br>
+[Internet Archive](https://archive.org/)<br>
 [Virtual Library](http://vlib.org/)<br>
 [National Science Digital Library](https://nsdl.oercommons.org/)<br>
 [Numdam](http://www.numdam.org/?lang=en) (French digital mathematics library) 
