@@ -52,7 +52,9 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 [T. Ernst, A Comprehensive Treatment of q-Calculus, Birkhauser, 2012.](https://link.springer.com/book/10.1007/978-3-0348-0431-8)<br>
 ## Books about special functions
 [G. B. Arfken, H. J. Weber, F. E. Harris, Mathematical Methods for Physicists, 7th Edition, Academic Press, 2012.](https://www.elsevier.com/books/mathematical-methods-for-physicists/arfken/978-0-12-384654-9)<br> 
-## Lecture notes about orthogonal polynomials
+### Books about Bessel functions
+[ G. N. Watson, A Treatise on the Theory of Bessel Functions ( 2nd.ed.) Cambridge University Press, 1966.](https://archive.org/details/ATreatiseOnTheTheoryOfBesselFunctions) <br>
+### Lecture notes about orthogonal polynomials
 R. Sasaki, Lecture Note: Department of Physics, Kitasato University, November 15,16 2017: Simplest Quantum Mechanics<br>
 ## Books about enumeration
 [M. Aigner, A Course in Enumeration, Graduate Texts in Mathematics, Springer, 2007.](http://www.springer.com/gp/book/9783540390329)<br>
