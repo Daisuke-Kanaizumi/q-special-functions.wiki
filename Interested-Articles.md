@@ -26,6 +26,8 @@ q Combinatorics, A new view<br>
 [Double exponential numerical integration technique](https://www.johndcook.com/blog/double_exponential_integration/)<br>
 <br>
 [Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
+<br>
+[Programming for Computation](http://hplgit.github.io/prog4comp/doc/pub/._p4c-bootstrap-Python001.html#___sec0)<br>
 ### Iterative Methods
 [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
 <br>
