@@ -17,6 +17,8 @@ Tangent and Secant q-Calculus and (t,q)-Calculus<br>
 q Combinatorics, A new view<br>
 
 ## Computation
+[Acceleration methods for slowly convergent sequences and their applications](http://ir.nul.nagoya-u.ac.jp/jspui/handle/2237/11518?mode=full)<br>
+<br>
 [Asymptotics of generalized harmonic numbers](https://math.stackexchange.com/questions/1405208/asymptotic-of-sum-r-1k-frac1r3-2-generalized-harmonic-number)<br>
 <br>
 [Development of Verified Numerical Computations for Mathematical Modeling](http://www.jst.go.jp/kisoken/crest/en/project/1111084/14530034.html)<br>
