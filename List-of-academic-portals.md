@@ -13,7 +13,7 @@
 [Refdesk](http://www.refdesk.com/) (Refdesk is a list of online encyclopedias.)<br>
 [Science Hub](http://scihub.org/)<br>
 [Science Direct](http://www.sciencedirect.com/)<br>
-[SharedIt](http://www.springernature.com/gp/researchers/sharedit?countryChanged=true)(Managed by Springer Nature)<br>
+[SharedIt](http://www.springernature.com/gp/researchers/sharedit?countryChanged=true) (Managed by Springer Nature)<br>
 # Search Engines
 [Google Advanced Search](https://www.google.ca/advanced_search)<br>
 [Google Books](https://books.google.com/)<br>
