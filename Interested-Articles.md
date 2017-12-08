@@ -3,6 +3,8 @@
 [Frameworks for Higher Education Qualifications](http://www.qaa.ac.uk/publications/information-and-guidance/publication?PubID=2718#.WfQYPGiCyM9)<br>
 [Quantifying the evolution of individual scientific impact](http://science.sciencemag.org/content/354/6312/aaf5239)<br>
 [How Scientists Can Thrive in the Startup World](http://blog.ycombinator.com/science-startups/)<br>
+[VPN Agent Service not responding?](https://supportforums.cisco.com/t5/vpn/vpn-agent-service-not-responding/td-p/1448005)
+(Cisco AnyConnect) <br>
 [Wheel of Emotions](https://www.classtools.net/blog/using-plutchiks-wheel-of-emotions-to-improve-the-evaluation-of-sources/)<br>
 # Math
 [A Calculated Decision](http://amp.si.com/nfl/2017/11/21/john-urschel-nfl-ravens-mit-mathematics)<br>
