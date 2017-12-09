@@ -32,6 +32,9 @@ q Combinatorics, A new view<br>
 [Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
 <br>
 [Programming for Computation](http://hplgit.github.io/prog4comp/doc/pub/._p4c-bootstrap-Python001.html#___sec0)<br>
+### Keywords
+Faithful Rounding<br>
+Rounding to the Nearest<br>
 ### Iterative Methods
 [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
 <br>
