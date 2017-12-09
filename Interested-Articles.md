@@ -1,3 +1,4 @@
+[Changing the technology narrative and embracing innovation](https://www.oecd-forum.org/users/73288-darlene-damm/posts/24705-changing-the-technology-narrative-and-embracing-innovation)<br>
 [10 easy ways to fail a Ph.D.](http://matt.might.net/articles/ways-to-fail-a-phd/)<br>
 [The illustrated guide to a Ph.D.](http://matt.might.net/articles/phd-school-in-pictures/)<br>
 [Frameworks for Higher Education Qualifications](http://www.qaa.ac.uk/publications/information-and-guidance/publication?PubID=2718#.WfQYPGiCyM9)<br>
