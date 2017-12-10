@@ -32,7 +32,7 @@ q Combinatorics, A new view<br>
 <br>
 [Double exponential numerical integration technique](https://www.johndcook.com/blog/double_exponential_integration/)<br>
 <br>
-[Differential Equations and Linear Algebra](https://jp.mathworks.com/videos/series/differential-equations-and-linear-algebra-117657.html?s_eid=PSM_ma&hootPostID=acce30ac2afe22d9875e386c3419455a)(MathWorks webinar)<br>
+[Differential Equations and Linear Algebra](https://jp.mathworks.com/videos/series/differential-equations-and-linear-algebra-117657.html?s_eid=PSM_ma&hootPostID=acce30ac2afe22d9875e386c3419455a) (MathWorks webinar)<br>
 <br>
 [Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
 <br>
