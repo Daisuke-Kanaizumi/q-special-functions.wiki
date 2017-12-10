@@ -24,6 +24,8 @@ q Combinatorics, A new view<br>
 <br>
 [Asymptotics of generalized harmonic numbers](https://math.stackexchange.com/questions/1405208/asymptotic-of-sum-r-1k-frac1r3-2-generalized-harmonic-number)<br>
 <br>
+[Computer Assisted Proof in Dynamics](https://ww2.ii.uj.edu.pl/~zgliczyn/cap07/cap07.htm)<br>
+<br>
 [Development of Verified Numerical Computations for Mathematical Modeling](http://www.jst.go.jp/kisoken/crest/en/project/1111084/14530034.html)<br>
 <br>
 [Development of Fast Numerical Algorithms for Elementary and Special Functions Retaining High Reliability, High Accuracy, and High Portability](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24700015/)<br>
@@ -36,6 +38,7 @@ q Combinatorics, A new view<br>
 <br>
 [Programming for Computation](http://hplgit.github.io/prog4comp/doc/pub/._p4c-bootstrap-Python001.html#___sec0)<br>
 ### Keywords
+Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)<br>
 Faithful Rounding<br>
 Rounding to the Nearest<br>
 ### Iterative Methods
@@ -47,4 +50,8 @@ Rounding to the Nearest<br>
 <br>
 [Krawczyk method for solving systems of equations ](https://www-sop.inria.fr/coprin/logiciels/ALIAS/ALIAS-C++/node76.html) (modified versions do exist)<br>
 ## Writing
-[Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)
+[Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)<br>
+## keywords About Design
+Policy Based Design<br>
+Polymorphism<br>
+Strategy Pattern
