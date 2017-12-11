@@ -40,6 +40,7 @@ q Combinatorics, A new view<br>
 ### Keywords
 Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)<br>
 Faithful Rounding<br>
+Plancherel Rotach Asymptotics<br>
 Rounding to the Nearest<br>
 ### Iterative Methods
 [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
