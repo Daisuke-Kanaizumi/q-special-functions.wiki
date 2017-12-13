@@ -38,6 +38,7 @@ q Combinatorics, A new view<br>
 <br>
 [Programming for Computation](http://hplgit.github.io/prog4comp/doc/pub/._p4c-bootstrap-Python001.html#___sec0)<br>
 ### Keywords
+Binary Splitting<br>
 Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)<br>
 Faithful Rounding<br>
 Plancherel Rotach Asymptotics<br>
