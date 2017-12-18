@@ -16,6 +16,7 @@ For others, check [here](http://www.cs.utep.edu/interval-comp/).<br>
 [Cloud LaTeX](https://cloudlatex.io/en)<br>
 [TeXclip](https://texclip.marutank.net/)<br>
 [Overleaf](https://www.overleaf.com)<br>
+[Table Generator](http://www.tablesgenerator.com/latex_tables)<br>
 ## TeX packages and templates
 [Physics](https://ctan.org/tex-archive/macros/latex/contrib/physics?lang=en)<br>
 [beamerposter](https://ctan.org/tex-archive/macros/latex/contrib/beamerposter?lang=en)<br>
