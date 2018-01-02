@@ -7,6 +7,7 @@
 [Numbers, constants and computation](http://numbers.computation.free.fr/)<br>
 [OEIS](https://oeis.org/)<br>
 [PlanetMath](http://planetmath.org/)<br>
+[Problems in Mathematics](https://yutsumura.com/)<br>
 [Quantum Calculus](https://www.quantumcalculus.org/)<br>
 [Republic of Mathematics](http://www.republicofmath.com/)<br>
 ## Wiki
