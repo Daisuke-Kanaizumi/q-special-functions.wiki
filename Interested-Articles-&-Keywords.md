@@ -49,12 +49,14 @@ Rounding to the Nearest<br>
 <br>
 [Bisection and Secant Methods](http://fourier.eng.hmc.edu/e176/lectures/ch2/node5.html)<br>
 <br>
+[Complex Newton Method](http://users.math.yale.edu/public_html/People/frame/Fractals/MandelSet/ComplexNewton/ComplexNewton.html)<br>
+<br>
 [Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))<br>
 <br>
 [Krawczyk method for solving systems of equations ](https://www-sop.inria.fr/coprin/logiciels/ALIAS/ALIAS-C++/node76.html) (modified versions do exist)<br>
 ## Writing
 [Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)<br>
-## keywords About Design
+## Keywords About Design
 Policy Based Design<br>
 Polymorphism<br>
 Strategy Pattern
