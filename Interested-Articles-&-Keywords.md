@@ -10,12 +10,14 @@
 [Wheel of Emotions](https://www.classtools.net/blog/using-plutchiks-wheel-of-emotions-to-improve-the-evaluation-of-sources/)<br>
 # Math
 [A Calculated Decision](http://amp.si.com/nfl/2017/11/21/john-urschel-nfl-ravens-mit-mathematics)<br>
+[Bessel Functions Page](http://www.vibrationdata.com/Bessel.htm)<br>
+[Intuition of orthogonal polynomials](https://math.stackexchange.com/questions/2246566/intuition-of-orthogonal-polynomials)<br>
+[Jordan Inequality](https://artofproblemsolving.com/community/c6h396599_sin_x_gt2xpi)<br>
 [Useful inequalities cheat sheet](http://www.lkozma.net/inequalities_cheat_sheet/)<br>
 [Study on special functions in q-analysis](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-12640046/)<br>
 [Systems of Holonomic Differential Equations](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-07454028/)<br>
 [What is q-calculus?](https://mathematicalgarden.wordpress.com/2008/12/15/what-is-q-calculus/#ampshare=https://mathematicalgarden.wordpress.com/2008/12/15/what-is-q-calculus/)<br>
-[Bessel Functions Page](http://www.vibrationdata.com/Bessel.htm)<br>
-[Intuition of orthogonal polynomials](https://math.stackexchange.com/questions/2246566/intuition-of-orthogonal-polynomials)<br>
+
 ## Videos at Youtube
 Tangent and Secant q-Calculus and (t,q)-Calculus<br>
 q Combinatorics, A new view<br>
