@@ -46,6 +46,7 @@ Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)<br>
 Faithful Rounding<br>
 Plancherel Rotach Asymptotics<br>
 Rounding to the Nearest<br>
+Schottky-Klein prime function (a function similar to the q-Pochhammer symbol, it appears in computational approaches to Riemann surfaces.)<br>
 ### Iterative Methods
 [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
 <br>
