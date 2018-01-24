@@ -39,13 +39,13 @@ q Combinatorics, A new view<br>
 <br>
 [Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
 <br>
+[New rigorous numerical integration in Arb](http://fredrikj.net/blog/2017/11/new-rigorous-numerical-integration-in-arb/)<br>
+<br>
 [Programming for Computation](http://hplgit.github.io/prog4comp/doc/pub/._p4c-bootstrap-Python001.html#___sec0)<br>
 ### Keywords
 Binary Splitting<br>
 Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)<br>
-Faithful Rounding<br>
 Plancherel Rotach Asymptotics<br>
-Rounding to the Nearest<br>
 Schottky-Klein prime function (a function similar to the q-Pochhammer symbol, it appears in computational approaches to Riemann surfaces.)<br>
 ### Iterative Methods
 [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
