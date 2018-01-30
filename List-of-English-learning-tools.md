@@ -1,5 +1,6 @@
 # Online Corpora Tools
 [Acronym Finder](https://www.acronymfinder.com/)<br>
+[Academic Phrasebank](http://www.phrasebank.manchester.ac.uk/)<br>
 [Springer Exemplar](http://www.springerexemplar.com/)<br>
 [Corpus of Contemporary American English](http://corpus.byu.edu/coca/)<br>
 [AntConc](http://www.laurenceanthony.net/software.html)<br>
