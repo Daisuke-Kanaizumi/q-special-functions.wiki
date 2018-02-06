@@ -17,6 +17,7 @@
 [Useful inequalities cheat sheet](http://www.lkozma.net/inequalities_cheat_sheet/)<br>
 [Study on special functions in q-analysis](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-12640046/)<br>
 [Systems of Holonomic Differential Equations](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-07454028/)<br>
+[Table of Functions with Formulae and Curves](https://archive.org/details/tablesoffunction00jahn)<br>
 [What is q-calculus?](https://mathematicalgarden.wordpress.com/2008/12/15/what-is-q-calculus/#ampshare=https://mathematicalgarden.wordpress.com/2008/12/15/what-is-q-calculus/)<br>
 
 ## Videos at Youtube
