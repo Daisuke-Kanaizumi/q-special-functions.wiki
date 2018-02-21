@@ -15,6 +15,7 @@
 [Intuition of orthogonal polynomials](https://math.stackexchange.com/questions/2246566/intuition-of-orthogonal-polynomials)<br>
 [Jordan Inequality](https://artofproblemsolving.com/community/c6h396599_sin_x_gt2xpi)<br>
 [Useful inequalities cheat sheet](http://www.lkozma.net/inequalities_cheat_sheet/)<br>
+[Some special functions and their applications](https://ckrao.wordpress.com/2016/12/19/some-special-functions-and-their-applications/)<br>
 [Study on special functions in q-analysis](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-12640046/)<br>
 [Systems of Holonomic Differential Equations](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-07454028/)<br>
 [Table of Functions with Formulae and Curves](https://archive.org/details/tablesoffunction00jahn)<br>
