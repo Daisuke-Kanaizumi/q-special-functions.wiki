@@ -1,6 +1,7 @@
 Welcome to the wiki! For details about the q-Bessel functions, see the following pages.<br>
 [Jackson q-Bessel function](https://en.wikipedia.org/wiki/Jackson_q-Bessel_function)<br>
 [Hahn-Exton q-Bessel function](https://en.wikipedia.org/wiki/Hahn%E2%80%93Exton_q-Bessel_function)<br>
+[Swarttouw's PhD](https://repository.tudelft.nl/islandora/object/uuid%3A0bfd7d96-bb29-4846-8023-6242ce15e18f?collection=research)<br>
 # Previous Research
 Previously, the Bessel function was verified by using
 * [Leibniz Criterion](http://mathworld.wolfram.com/LeibnizCriterion.html) (Yamamoto-Matsuda,2005)
