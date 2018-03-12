@@ -1,4 +1,5 @@
 [arXiv](https://arxiv.org/) (Electronic preprint archive)<br>
+[CORE](https://core.ac.uk/)<br>
 [CiNii](http://ci.nii.ac.jp/en)<br>
 [CiteSeerX](http://citeseerx.ist.psu.edu)<br>
 [dissemin](https://dissem.in/)<br>
