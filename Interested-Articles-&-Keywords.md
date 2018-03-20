@@ -11,7 +11,6 @@
 # Math
 [A Calculated Decision](http://amp.si.com/nfl/2017/11/21/john-urschel-nfl-ravens-mit-mathematics)<br>
 [A new method q-calculus](http://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A162070&dswid=-4348)<br>
-
 [Bessel Functions Page](http://www.vibrationdata.com/Bessel.htm)<br>
 [Intuition of orthogonal polynomials](https://math.stackexchange.com/questions/2246566/intuition-of-orthogonal-polynomials)<br>
 [Jordan Inequality](https://artofproblemsolving.com/community/c6h396599_sin_x_gt2xpi)<br>
