@@ -11,6 +11,7 @@
 # Math
 [A Calculated Decision](http://amp.si.com/nfl/2017/11/21/john-urschel-nfl-ravens-mit-mathematics)<br>
 [A new method q-calculus](http://uu.diva-portal.org/smash/record.jsf?pid=diva2%3A162070&dswid=-4348)<br>
+
 [Bessel Functions Page](http://www.vibrationdata.com/Bessel.htm)<br>
 [Intuition of orthogonal polynomials](https://math.stackexchange.com/questions/2246566/intuition-of-orthogonal-polynomials)<br>
 [Jordan Inequality](https://artofproblemsolving.com/community/c6h396599_sin_x_gt2xpi)<br>
@@ -26,9 +27,13 @@ Tangent and Secant q-Calculus and (t,q)-Calculus<br>
 q Combinatorics, A new view<br>
 
 ## Computation
+[Accelerated and Modified Newton Methods](http://mathfaculty.fullerton.edu/mathews/n2003/newtonacceleratemod.html)<br>
+<br>
 [Acceleration methods for slowly convergent sequences and their applications](http://ir.nul.nagoya-u.ac.jp/jspui/handle/2237/11518?mode=full)<br>
 <br>
 [Asymptotics of generalized harmonic numbers](https://math.stackexchange.com/questions/1405208/asymptotic-of-sum-r-1k-frac1r3-2-generalized-harmonic-number)<br>
+<br>
+[Basin of attraction for Newton's method](https://scicomp.stackexchange.com/questions/2905/basin-of-attraction-for-newtons-method)<br>
 <br>
 [Computer Assisted Proof in Dynamics](https://ww2.ii.uj.edu.pl/~zgliczyn/cap07/cap07.htm)<br>
 <br>
