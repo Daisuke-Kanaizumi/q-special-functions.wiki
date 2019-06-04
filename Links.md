@@ -17,12 +17,6 @@
 [GNU Octave Wiki](https://wiki.octave.org/GNU_Octave_Wiki)<br>
 [ProofWiki](https://proofwiki.org/wiki/Main_Page)<br>
 [Special Functions Wiki](http://specialfunctionswiki.org/index.php/Main_Page)<br>
-## SNS
-### Twitter
-Mathematics Papers<br>
-math-ph summaries<br>
-math.CA summaries<br>
-arXiv Math.NA<br>
 ## Jobs
 [AcademicJobsOnline.org](https://academicjobsonline.org/ajo)<br>
 [MathJobs.org](https://www.mathjobs.org/jobs)<br>
@@ -37,10 +31,6 @@ arXiv Math.NA<br>
 [KJD](http://waterfire.us/joseki.htm)<br>
 [Sensei's Library](https://senseis.xmp.net/)<br>
 [Waltheri](http://ps.waltheri.net/)<br>
-## Organizations
-[American Collegiate Go Association](http://www.college-go.org/)<br>
-[American Go Association](http://www.usgo.org/)<br>
-[Go Renaissance](http://gor-capital.jp/English/index.html)<br>
 ## Game Servers
 [KGS Go Server](http://www.gokgs.com/)<br>
 [OGS](https://online-go.com/)<br>
