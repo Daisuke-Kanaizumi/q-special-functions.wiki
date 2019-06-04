@@ -16,6 +16,7 @@ Rigorous computation of the q-Bessel function came from these ideas. Johansson (
 Two methods are known.<br>
 * Using Newton's method to the Bessel function (see "Numerical Methods for Physicists" by A. L. Garcia)<br>
 * Using Newton's method to the ratio of Bessel functions (see "Numerical Methods for Special Functions" by Gil, Segura, Temme)<br>
+<br>
 Zeros of the Bessel function are applied to numerical integration (Ogata-Sugihara, Frappier-Olivier, Grozev-Rahman).<br>
 ## Methods to Obtain Zeros of q-Bessel Functions
 I couldn't use the Newton method, Krawczyk method, interval Newton method because I couldn't compute the derivative of the q-Bessel functions. Instead, I used the q-Krawczyk method and interval q-Newton method.<br>
