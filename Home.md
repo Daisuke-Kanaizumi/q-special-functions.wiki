@@ -4,6 +4,7 @@ Welcome to the wiki! For details about the q-Bessel functions, see the following
 * [Swarttouw's PhD Thesis](https://repository.tudelft.nl/islandora/object/uuid%3A0bfd7d96-bb29-4846-8023-6242ce15e18f?collection=research) (The Hahn-Exton q-Bessel Function, Delft Technical University, 1992)<br>
 <br>
 Swarttouw's PhD Thesis includes many properties (recurrence and difference-reccurence relations, generating functions, orthogonality relations, integral representation and addition formulas).<br>
+<br>
 # Previous Research
 Previously, the Bessel function was verified by using
 * [Leibniz Criterion](http://mathworld.wolfram.com/LeibnizCriterion.html) (Yamamoto-Matsuda,2005)
