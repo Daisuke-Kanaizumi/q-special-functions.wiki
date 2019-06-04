@@ -1,7 +1,7 @@
 Welcome to the wiki! For details about the q-Bessel functions, see the following pages.<br>
 [Jackson q-Bessel function](https://en.wikipedia.org/wiki/Jackson_q-Bessel_function)<br>
 [Hahn-Exton q-Bessel function](https://en.wikipedia.org/wiki/Hahn%E2%80%93Exton_q-Bessel_function)<br>
-[Swarttouw's PhD](https://repository.tudelft.nl/islandora/object/uuid%3A0bfd7d96-bb29-4846-8023-6242ce15e18f?collection=research)<br>
+[Swarttouw's PhD](https://repository.tudelft.nl/islandora/object/uuid%3A0bfd7d96-bb29-4846-8023-6242ce15e18f?collection=research) (The Hahn-Exton q-Bessel Function, Delft Technical University, 1992)<br>
 # Previous Research
 Previously, the Bessel function was verified by using
 * [Leibniz Criterion](http://mathworld.wolfram.com/LeibnizCriterion.html) (Yamamoto-Matsuda,2005)
@@ -9,7 +9,7 @@ Previously, the Bessel function was verified by using
 * Asymptotic Expansion (Oishi, 2008)
 * Hypergeometric Function [(Johansson, 2015)](https://arxiv.org/abs/1606.06977)<br>
 <br>
-Computation of the q-Bessel function came from these ideas. Johansson (2015) and kv library also verified the Airy function.<br>
+Rigorous computation of the q-Bessel function came from these ideas. Johansson (2015) and kv library also verified the Airy function.<br>
 
 ## Zeros of Bessel Functions 
 
@@ -17,6 +17,10 @@ Two methods are known.<br>
 * Using Newton's method to the Bessel function (see "Numerical Methods for Physicists" by A. L. Garcia)<br>
 * Using Newton's method to the ratio of Bessel functions (see "Numerical Methods for Special Functions" by Gil, Segura, Temme)<br>
 Zeros of the Bessel function are applied to numerical integration (Ogata-Sugihara).<br>
+## Methods to Obtain Zeros of q-Bessel Functions
+I couldn't use the Newton method, Krawczyk method, interval Newton method because I couldn't compute the derivative of the q-Bessel functions. Instead, I used the q-Krawczyk method and interval q-Newton method.<br>
+## Zeros of Analytic Functions
+For methods to obtain zeros of analytic functions, see Delves-Lyness method, Kravanja-Cools-Haegemans (1998) and Johnson-Tucker (2009).<br>
 # Importance of Computing q-Functions
 
 Computation of q-functions will be a powerful tool to eliminate ****fake**** formulas from scientific publications. For example, [one paper](http://www.tandfonline.com/doi/abs/10.2991/jnmp.2006.13.4.2) claimed that a q-analog of the Gaussian multiplication formula for the gamma function was found. However, computation results of the left-hand side and right-hand side did not match. Verified computation should have easily prevented the appearance of this mistake. The mentioned paper is also blamed by [Koepf-Marinkovic-Rajkovic (2016)](http://www.tandfonline.com/doi/abs/10.1080/14029251.2016.1199496).<br>
