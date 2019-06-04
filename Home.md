@@ -1,7 +1,9 @@
 Welcome to the wiki! For details about the q-Bessel functions, see the following pages.<br>
 [Jackson q-Bessel function](https://en.wikipedia.org/wiki/Jackson_q-Bessel_function)<br>
 [Hahn-Exton q-Bessel function](https://en.wikipedia.org/wiki/Hahn%E2%80%93Exton_q-Bessel_function)<br>
-[Swarttouw's PhD](https://repository.tudelft.nl/islandora/object/uuid%3A0bfd7d96-bb29-4846-8023-6242ce15e18f?collection=research) (The Hahn-Exton q-Bessel Function, Delft Technical University, 1992)<br>
+[Swarttouw's PhD Thesis](https://repository.tudelft.nl/islandora/object/uuid%3A0bfd7d96-bb29-4846-8023-6242ce15e18f?collection=research) (The Hahn-Exton q-Bessel Function, Delft Technical University, 1992)<br>
+<br>
+Swarttouw's PhD Thesis includes many properties (recurrence and difference-reccurence relations, generating functions, orthogonality relations, integral representation and addition formulas).<br>
 # Previous Research
 Previously, the Bessel function was verified by using
 * [Leibniz Criterion](http://mathworld.wolfram.com/LeibnizCriterion.html) (Yamamoto-Matsuda,2005)
@@ -13,11 +15,15 @@ Rigorous computation of the q-Bessel function came from these ideas. Johansson (
 
 ## Zeros of Bessel Functions 
 
-Two methods are known.<br>
+Three methods are known.<br>
 * Using Newton's method to the Bessel function (see "Numerical Methods for Physicists" by A. L. Garcia)<br>
 * Using Newton's method to the ratio of Bessel functions (see "Numerical Methods for Special Functions" by Gil, Segura, Temme)<br>
+* Using iteration including \arctan(ratio of Bessel functions) (see "Numerical Methods for Special Functions" by Gil, Segura, Temme)<br>
 <br>
 Zeros of the Bessel function are applied to numerical integration (Ogata-Sugihara, Frappier-Olivier, Grozev-Rahman).<br>
+## Properties of the Zeros of q-Bessel Functions (When \nu>-1)
+Hahn (1949) proved that Jackson's 2nd q-Bessel function has infinite number of zeros on the real axis. Ismail (1982) proved that all zeros of Jackson's 2nd q-Bessel function are on the real axis
+ and they are simple. The same properties were proved for the Hahn-Exton q-Bessel function by Koelink-Swarttouw (1994).<br>
 ## Methods to Obtain Zeros of q-Bessel Functions
 I couldn't use the Newton method, Krawczyk method, interval Newton method because I couldn't compute the derivative of the q-Bessel functions. Instead, I used the q-Krawczyk method and interval q-Newton method.<br>
 ## Zeros of Analytic Functions
@@ -35,5 +41,4 @@ q-analogs are defined for various mathematical objects (such as special function
 ## Mathematica and q-functions
 Mathematica is capable to compute [q-Pochhammer symbols](http://reference.wolfram.com/language/ref/QPochhammer.html), [q-gamma function](http://reference.wolfram.com/language/ref/QGamma.html) and the [q-hypergeometric function](http://reference.wolfram.com/language/ref/QHypergeometricPFQ.html) since version 7 (2008). A visualization of the q-Pochhammer symbol by Mathematica can be seen by [here](https://www.wolfram.com/mathematica/newin7/content/NewCategoriesOfSpecialFunctions/VisualizeQPochhammer.html).<br>
 # DE formula
-
-DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation, and it works to compute infinite interval integration. This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions. For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
+DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation, and it works to compute infinite interval integration. It was proposed by Takahashi-Mori (1974). This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions such as gamma function and modified bessel function (Yamanaka-Okayama-Oishi). For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
