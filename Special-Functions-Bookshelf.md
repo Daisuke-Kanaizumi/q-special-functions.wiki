@@ -16,6 +16,7 @@
 * [V. Kac, P. Cheung, Quantum Calculus, Universitext, Springer, 2002.](http://www.springer.com/gp/book/9780387953410)
 * [T. Ernst, A Comprehensive Treatment of q-Calculus, Birkhauser, 2012.](https://link.springer.com/book/10.1007/978-3-0348-0431-8)
 * [The history of q-calculus and a new method, Thomas Ernst, Published 2000.](https://www.semanticscholar.org/paper/The-history-of-q-calculus-and-a-new-method-Ernst/895b4f8b059dc7ad18807f5aabdf09f2158d0c66)
+* Duran, U. (2016). Post quantum calculus (Master thesis, Gaziantep University).
 ## Books about special functions
 * [G. B. Arfken, H. J. Weber, F. E. Harris, Mathematical Methods for Physicists, 7th Edition, Academic Press, 2012.](https://www.elsevier.com/books/mathematical-methods-for-physicists/arfken/978-0-12-384654-9)
 * [E. T. Whittaker, G. N. Watson, A Course of Modern Analysis; an introduction to the general theory of infinite processes and of analytic functions; with an account of the principal transcendental functions (3rd. ed. ) Cambridge University Press, 1920.)](https://archive.org/details/courseofmodernan00whit)
