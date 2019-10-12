@@ -15,6 +15,7 @@
 * [G. B. Arfken, H. J. Weber, F. E. Harris, Mathematical Methods for Physicists, 7th Edition, Academic Press, 2012.](https://www.elsevier.com/books/mathematical-methods-for-physicists/arfken/978-0-12-384654-9)
 * [E. T. Whittaker, G. N. Watson, A Course of Modern Analysis; an introduction to the general theory of infinite processes and of analytic functions; with an account of the principal transcendental functions (3rd. ed. ) Cambridge University Press, 1920.)](https://archive.org/details/courseofmodernan00whit)
 * Olver, F. (1997). Asymptotics and special functions. AK Peters/CRC Press.
+* Mathai, A. M., & Haubold, H. J. (2008). Special functions for applied scientists. New York: Springer.
 ### Books about Bessel functions
 * [G. N. Watson, A Treatise on the Theory of Bessel Functions ( 2nd.ed.) Cambridge University Press, 1966.](https://archive.org/details/ATreatiseOnTheTheoryOfBesselFunctions)
 * Korenev, B. G. (2002). Bessel functions and their applications. CRC Press.
