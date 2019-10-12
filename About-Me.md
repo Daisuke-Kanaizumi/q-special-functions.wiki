@@ -50,6 +50,7 @@
 * Takiko Sasaki
 ### Waseda Faculty/Alumni
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
+* [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
