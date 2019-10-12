@@ -49,6 +49,8 @@
 * [JSIAM 2019 Annual Meeting at the University of Tokyo](https://annual2019.jsiam.org/)
 * IPSJ 171st HPC section at the National Institute of Informatics
 # People Who I Know & Met Before (Japan)
+* [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
+## Numerical Analysts
 * [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
 * [Kanae Akaiwa](https://researchmap.jp/7000015313/)
