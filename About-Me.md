@@ -34,6 +34,7 @@
 * [RIMS 2017 @ Kyoto University (2017, September)](https://sites.google.com/view/rimsintegrablesystems2017/)
 * JSIAM 2017 Annual Meeting
 * [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
+* [Wolfram Conference JIKEI] (https://www.wolfram.com/events/wolfram-conference-japan/2017/)
 * [NVR 2017](http://verifiedby.me/nvr2017/)-Invited Talk
 * [CAM 2017](http://mathsoc.jp/section/appliedmath/CAM/2017/index.html)
 ### 2018
