@@ -73,6 +73,7 @@
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
 * Kazushige Endo
 * [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
+* [Yoshiyuki Tanida](https://www.linkedin.com/in/%E7%BE%A9%E8%A1%8C-%E8%B0%B7%E7%94%B0-944626185/?originalSubdomain=jp)
 ### Numerical Analysts
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
 * [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
