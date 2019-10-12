@@ -3,7 +3,7 @@
 * [G. E. Andrews, R. Askey, R. Roy, Special Functions, Encyclopedia of Mathematics and its Applications 96, Cambridge University Press, 1999.](https://www.cambridge.org/core/books/special-functions/1F1C575CEA780EE774F5518C7963BF08)
 * [M. E. H. Ismail, Classical and Quantum Orthogonal Polynomials in One Variable, Encyclopedia of Mathematics and its Applications 98, Cambridge University Press, 2009.](https://www.amazon.com/Orthogonal-Polynomials-Encyclopedia-Mathematics-Applications/dp/0521143470)
 * [G. E. Andrews, q-Series: Their Development and Application in Analysis, Number Theory, Combinatorics, Physics and Computer Algebra, Conference Board of the Mathematical Sciences, Regional Conference Series in Mathematics Number 66, American Mathematical Society, 1986.](http://bookstore.ams.org/cbms-66)
-* [R. Koekoek, P. A. Lesky, R. F. Swarttouw, Hypergeometric Orthogonal Polynomials and Their q-Analogues, Springer Monographs in Mathematics, Springer, 2010.](https://link.springer.com/book/10.1007/978-3-642-05014-5)
+* [R. Koekoek, P. A. Lesky, R. F. Swarttouw, Hypergeometric Orthogonal Polynomials and Their q-Analogues, Springer Monographs in Mathematics, Springer, 2010.](https://link.springer.com/book/10.1007/978-3-642-05014-5) (See also: Koornwinder, T. H. (2014). Additions to the formula lists in" Hypergeometric orthogonal polynomials and their q-analogues" by Koekoek, Lesky and Swarttouw. arXiv preprint arXiv:1401.0815.)
 * [M. Ismail, E. Koelink, Theory and Applications of Special Functions, Springer, 2005.](https://link.springer.com/book/10.1007/b104910?page=1#about)
 * [Hyperbolic Hypergeometric Functions by Fokko van de Bult](http://math.caltech.edu/~vdbult/Thesis.pdf)
 ## Books about q-Calculus
