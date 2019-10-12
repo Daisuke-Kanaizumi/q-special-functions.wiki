@@ -7,6 +7,9 @@
 * Quantum Calculus (q-Calculus)
 * Complex Analysis
 * Numerical Integration
+## Publications
+* [RIAM 2017 Report](https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1957507/Article_07.pdf)
+* [Master Thesis](https://github.com/Daisuke-Kanaizumi/q-special-functions/blob/master/documents_slides/master_Kanaizumi.pdf)
 ## Licenses
 * Test in Practical English Proficiency Grade 2 (2005, July)
 * TOEFL ITP 587 & TOEIC 925 (2015, December)
