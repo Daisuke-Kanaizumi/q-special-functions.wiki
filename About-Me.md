@@ -56,6 +56,8 @@
 * [Koya Sakakibara](https://sites.google.com/site/koyasakakibara/home)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
 # People Who I Know & Met Before (Waseda Faculty/Alumni)
+* [Naoki Iijima](https://research-er.jp/researchers/view/829624)
+## Department of Physics/Applied Physics
 * [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
 * [Yuya Yonezu](https://scholar.google.com/citations?user=UKA3cYgAAAAJ&hl=ja)
 ## Department of Mathematics
