@@ -10,6 +10,8 @@
 [R. Koekoek, P. A. Lesky, R. F. Swarttouw, Hypergeometric Orthogonal Polynomials and Their q-Analogues, Springer Monographs in Mathematics, Springer, 2010.](https://link.springer.com/book/10.1007/978-3-642-05014-5)<br>
 <br>
 [M. Ismail, E. Koelink, Theory and Applications of Special Functions, Springer, 2005.](https://link.springer.com/book/10.1007/b104910?page=1#about)<br>
+<br>
+[Hyperbolic Hypergeometric Functions by Fokko van de Bult](http://math.caltech.edu/~vdbult/Thesis.pdf)
 ## Books about q-Calculus
 * [V. Kac, P. Cheung, Quantum Calculus, Universitext, Springer, 2002.](http://www.springer.com/gp/book/9780387953410)
 * [T. Ernst, A Comprehensive Treatment of q-Calculus, Birkhauser, 2012.](https://link.springer.com/book/10.1007/978-3-0348-0431-8)
