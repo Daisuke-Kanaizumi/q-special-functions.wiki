@@ -44,7 +44,7 @@
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
 ### 2019
 * [JSIAM Student Presentation Section 2019 at the University of Tsukuba](http://wakate.jsiam.org/index.php?%E7%AC%AC4%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
-* JSIAM 2019 Annual Meeting at the University of Tokyo
+* [JSIAM 2019 Annual Meeting at the University of Tokyo](https://annual2019.jsiam.org/)
 * IPSJ 171st HPC section at the National Institute of Informatics
 # People Who I Know & Met Before
 ## Japan
