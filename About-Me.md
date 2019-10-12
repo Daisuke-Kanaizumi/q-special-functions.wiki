@@ -55,7 +55,12 @@
 * [Kaname Matsue](https://researchmap.jp/7000003451/)
 * [Koya Sakakibara](https://sites.google.com/site/koyasakakibara/home)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
+# People Who I Know & Met Before (United States & EU)
+* [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
+* [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
+* [Yi Zhang](https://www.linkedin.com/in/yizhang425/) from VIA Programs
 # People Who I Know & Met Before (Waseda Faculty/Alumni)
+* [Akiko Fujiwara](https://www.waseda.jp/inst/weekly/attention/2018/05/08/43298/)
 * [Naoki Iijima](https://research-er.jp/researchers/view/829624)
 ## Department of Physics/Applied Physics
 * [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
@@ -78,7 +83,3 @@
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
 * [Yusuke Morikura](http://y-m.jp/)
 * [Yuuka Yanagisawa](https://researchmap.jp/7000017443/)
-# People Who I Know & Met Before (United States & EU)
-* [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
-* [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
-* [Yi Zhang](https://www.linkedin.com/in/yizhang425/) from VIA Programs
