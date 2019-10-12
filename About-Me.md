@@ -51,6 +51,7 @@
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
 * [Kanae Akaiwa](https://researchmap.jp/7000015313/)
 * [Kaname Matsue](https://researchmap.jp/7000003451/)
+* [Koya Sakakibara](https://sites.google.com/site/koyasakakibara/home)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
 # People Who I Know & Met Before (Waseda Faculty/Alumni)
 * [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
