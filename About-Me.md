@@ -54,6 +54,7 @@
 ### Waseda Faculty/Alumni
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
 * [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
+* [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
 * [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * Kazushige Endo
 * [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
