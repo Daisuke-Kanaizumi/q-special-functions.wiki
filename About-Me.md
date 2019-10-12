@@ -38,6 +38,7 @@
 * [NVR 2017](http://verifiedby.me/nvr2017/)-Invited Talk
 * [CAM 2017](http://mathsoc.jp/section/appliedmath/CAM/2017/index.html)
 ### 2018
+* [JMUG](http://mathusers.jp/index.php?action=journal_view_main_detail&block_id=37&p_id=147&nc_session=e1b75b92dfc90dd6feaad5ebeb27ef17)
 * [SIAM PP 2018](https://archive.siam.org/meetings/pp18/)-Event Assistant
 * [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
