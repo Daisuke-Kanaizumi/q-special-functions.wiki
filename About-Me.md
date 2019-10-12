@@ -57,6 +57,7 @@
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
 # People Who I Know & Met Before (Waseda Faculty/Alumni)
 * [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
+* [Yuya Yonezu](https://scholar.google.com/citations?user=UKA3cYgAAAAJ&hl=ja)
 ## Department of Mathematics
 * [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
