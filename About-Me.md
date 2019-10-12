@@ -52,22 +52,24 @@
 * [Kanae Akaiwa](https://researchmap.jp/7000015313/)
 * [Kaname Matsue](https://researchmap.jp/7000003451/)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
-## Waseda Faculty/Alumni
-* [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
+# People Who I Know & Met Before (Waseda Faculty/Alumni)
 * [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
+## Department of Mathematics
+* [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
-### Department of Applied Mathematics
-* [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
+## Department of Applied Mathematics
 * [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
-* [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * Kazushige Endo
+* [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
+### Numerical Analysts
+* [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
+* [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
 * [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
 * [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
-* [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
 * [Yusuke Morikura](http://y-m.jp/)
 * [Yuuka Yanagisawa](https://researchmap.jp/7000017443/)
 # People Who I Know & Met Before (United States & EU)
