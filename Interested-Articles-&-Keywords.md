@@ -5,8 +5,6 @@
 [Frameworks for Higher Education Qualifications](http://www.qaa.ac.uk/publications/information-and-guidance/publication?PubID=2718#.WfQYPGiCyM9)<br>
 [Quantifying the evolution of individual scientific impact](http://science.sciencemag.org/content/354/6312/aaf5239)<br>
 [How Scientists Can Thrive in the Startup World](http://blog.ycombinator.com/science-startups/)<br>
-[VPN Agent Service not responding?](https://supportforums.cisco.com/t5/vpn/vpn-agent-service-not-responding/td-p/1448005)
-(Cisco AnyConnect) <br>
 [Wheel of Emotions](https://www.classtools.net/blog/using-plutchiks-wheel-of-emotions-to-improve-the-evaluation-of-sources/)<br>
 # Math
 [A Calculated Decision](http://amp.si.com/nfl/2017/11/21/john-urschel-nfl-ravens-mit-mathematics)<br>
@@ -26,13 +24,9 @@ Tangent and Secant q-Calculus and (t,q)-Calculus<br>
 q Combinatorics, A new view<br>
 
 ## Computation
-[Accelerated and Modified Newton Methods](http://mathfaculty.fullerton.edu/mathews/n2003/newtonacceleratemod.html)<br>
-<br>
 [Acceleration methods for slowly convergent sequences and their applications](http://ir.nul.nagoya-u.ac.jp/jspui/handle/2237/11518?mode=full)<br>
 <br>
 [Asymptotics of generalized harmonic numbers](https://math.stackexchange.com/questions/1405208/asymptotic-of-sum-r-1k-frac1r3-2-generalized-harmonic-number)<br>
-<br>
-[Basin of attraction for Newton's method](https://scicomp.stackexchange.com/questions/2905/basin-of-attraction-for-newtons-method)<br>
 <br>
 [Computer Assisted Proof in Dynamics](https://ww2.ii.uj.edu.pl/~zgliczyn/cap07/cap07.htm)<br>
 <br>
@@ -40,11 +34,11 @@ q Combinatorics, A new view<br>
 <br>
 [Development of Fast Numerical Algorithms for Elementary and Special Functions Retaining High Reliability, High Accuracy, and High Portability](https://kaken.nii.ac.jp/en/grant/KAKENHI-PROJECT-24700015/)<br>
 <br>
-[Double exponential numerical integration technique](https://www.johndcook.com/blog/double_exponential_integration/)<br>
+[Double exponential numerical integration technique](https://www.johndcook.com/blog/double_exponential_integration/)
 <br>
 [Differential Equations and Linear Algebra](https://jp.mathworks.com/videos/series/differential-equations-and-linear-algebra-117657.html?s_eid=PSM_ma&hootPostID=acce30ac2afe22d9875e386c3419455a) (MathWorks webinar)<br>
 <br>
-[Lanczos Approximation](http://www.nematrian.com/LanczosApproximation)<br>
+Exponential integrator<br>
 <br>
 [New rigorous numerical integration in Arb](http://fredrikj.net/blog/2017/11/new-rigorous-numerical-integration-in-arb/)<br>
 <br>
@@ -52,14 +46,10 @@ q Combinatorics, A new view<br>
 ### Keywords
 Binary Splitting<br>
 Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)<br>
-Plancherel Rotach Asymptotics<br>
+Asymptotics (Watson lemma, Mellin transform, WKB method, Plancherel Rotach Asymptotics)<br>
 Schottky-Klein prime function (a function similar to the q-Pochhammer symbol, it appears in computational approaches to Riemann surfaces.)<br>
 ### Iterative Methods
 [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
-<br>
-[Bisection and Secant Methods](http://fourier.eng.hmc.edu/e176/lectures/ch2/node5.html)<br>
-<br>
-[Complex Newton Method](http://users.math.yale.edu/public_html/People/frame/Fractals/MandelSet/ComplexNewton/ComplexNewton.html)<br>
 <br>
 [Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))<br>
 <br>
