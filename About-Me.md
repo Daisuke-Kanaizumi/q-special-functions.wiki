@@ -63,6 +63,7 @@
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
 * [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
+* [Tomoya Nakamura](https://researchmap.jp/7000020899/)
 * [Yusuke Morikura](http://y-m.jp/)
 * [Yuuka Yanagisawa](https://researchmap.jp/7000017443/)
 ## United States & EU
