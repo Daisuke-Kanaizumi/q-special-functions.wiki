@@ -93,6 +93,7 @@
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
 * [Naoya Yamanaka](https://nrid.nii.ac.jp/ja/nrid/1000090548877/)
 * [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
+* [Shinya Miyajima](https://nrid.nii.ac.jp/ja/nrid/1000020367072/)
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
 * [Yusuke Morikura](http://y-m.jp/)
 * [Yuuka Yanagisawa](https://researchmap.jp/7000017443/)
