@@ -1,7 +1,3 @@
-# Books about ODE
-K. Iwasaki, H. Kimura, S. Shimomura, M. Yoshida, From Gauss to Painleve -A Modern Theory of Special Functions, Aspects of Mathematics, Springer, 1991.<br>
-<br>
-[W. Walter, Ordinary Differential Equations, Graduate Texts in Mathematics, Springer, 1998.](http://www.springer.com/gp/book/9780387984599)<br>
 # Books about numerical analysis
 [A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)<br>
 <br>
