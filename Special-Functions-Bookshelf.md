@@ -25,3 +25,4 @@
 * R. Sasaki, Lecture Note: Department of Physics, Kitasato University, November 15,16 2017: Simplest Quantum Mechanics
 * Koekoek, R., & Swarttouw, R. F. (1996). The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. arXiv preprint math/9602214.
 * Chan, C. T., Mironov, A., Morozov, A., & Sleptsov, A. (2018). Orthogonal Polynomials in Mathematical Physics. Reviews in Mathematical Physics, 30(06), 1840005.
+* Askey, R. (1975). Orthogonal polynomials and special functions. SIAM.
