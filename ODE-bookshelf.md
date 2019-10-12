@@ -33,6 +33,10 @@ Most special functions are defined by solutions of ODEs, so ODE knowledge is nec
 * Hairer, E., Lubich, C., & Roche, M. (2006). The numerical solution of differential-algebraic systems by Runge-Kutta methods. Springer.
 * Kunkel, P., & Mehrmann, V. (2006). Differential-algebraic equations: analysis and numerical solution. European Mathematical Society.
 * Ascher, U. M., & Petzold, L. R. (1998). Computer methods for ordinary differential equations and differential-algebraic equations (Vol. 61). SIAM.
+### Numerical BVP Books
+* Keller, H. B. (2018). Numerical methods for two-point boundary-value problems. Courier Dover Publications.
+* Ascher, U. M., Mattheij, R. M., & Russell, R. D. (1994). Numerical solution of boundary value problems for ordinary differential equations (Vol. 13). SIAM.
+* Na, T. Y. (Ed.). (1980). Computational methods in engineering boundary value problems (Vol. 145). Academic Press.
 ## Complex ODE Books
 * K. Iwasaki, H. Kimura, S. Shimomura, M. Yoshida, From Gauss to Painleve -A Modern Theory of Special Functions, Aspects of Mathematics, Springer, 1991.
 * Einar Hille (1976). Ordinary Differential Equations in the Complex Domain. Wiley. ISBN 978-0-471-39964-3., reprinted by Dover, 1997.
