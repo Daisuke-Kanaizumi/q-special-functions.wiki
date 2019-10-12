@@ -25,31 +25,40 @@
 * Mathematics of Simulation (1 semester)
 * Math Q&A ＠Waseda (1.5 years)
 * Math & English tutor at an online prep school (2 years)
-## Travel Experience
-### 2017
+# Travel Experience
+## 2017
 * [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
 * [JSIAM Student Presentation Section 2017 at the University of Tokyo](http://wakate.jsiam.org/index.php?%E7%AC%AC2%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
 * JSIAM 2017 at the University of Electro-Communications
 * [NAS 2017](http://www.nas.sr3.t.u-tokyo.ac.jp/2017/)-Poster Presentation
+### September
 * [RIMS 2017 @ Kyoto University (2017, September)](https://sites.google.com/view/rimsintegrablesystems2017/)
 * JSIAM 2017 Annual Meeting
+* JST Open Problem Section
+### November
 * [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
 * [Lectures on The Riemann-Hilbert method](http://www.f.waseda.jp/martin/conf/2017SGlectures3.html)
+### December
 * [Wolfram Conference JIKEI](https://www.wolfram.com/events/wolfram-conference-japan/2017/)
 * [Differential Geometry and Differential Equations:the influence of Mirror Symmetry and Physics](http://www.f.waseda.jp/martin/conf/2017DGDE.html)
 * [NVR 2017](http://verifiedby.me/nvr2017/)-Invited Talk
 * [CAM 2017](http://mathsoc.jp/section/appliedmath/CAM/2017/index.html)
-### 2018
+* [JSIAM Seminar 2017](http://www.oishi.info.waseda.ac.jp/seminar/jsiam_seminar_2017.html)
+## 2018
 * [JMUG](http://mathusers.jp/index.php?action=journal_view_main_detail&block_id=37&p_id=147&nc_session=e1b75b92dfc90dd6feaad5ebeb27ef17)
 * [SIAM PP 2018](https://archive.siam.org/meetings/pp18/)-Event Assistant
 * [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
-### 2019
+## 2019
 * [JSIAM Student Presentation Section 2019 at the University of Tsukuba](http://wakate.jsiam.org/index.php?%E7%AC%AC4%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
+* [早稲田大学数学若手異分野交流会](https://sites.google.com/site/wasedawakateibunya/)
+* [すうりすと](http://suuri.st/)
+* [Prof. Sugihara Memorial](http://www.sr3.t.u-tokyo.ac.jp/matsuo/documents/NAdanwa2019/)
 * [JSIAM 2019 Annual Meeting at the University of Tokyo](https://annual2019.jsiam.org/)
 * IPSJ 171st HPC section at the National Institute of Informatics
 # People Who I Know & Met Before (Japan)
 * [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
+* [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
 ## Numerical Analysts
 * [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
