@@ -12,17 +12,13 @@ K. Iwasaki, H. Kimura, S. Shimomura, M. Yoshida, From Gauss to Painleve -A Moder
 [A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)<br>
 <br>
 [W. Tucker, Validated Numerics -A Short Introduction to Rigorous Computations-, Princeton University Press, 2011.](https://press.princeton.edu/titles/9488.html)<br>
-
-## Books about analytical dynamics
-[N. Woodhouse, Introduction to Analytical Dynamics, Revised Edition, Springer Undergraduate Mathematics Series, Springer, 2009.](http://www.springer.com/gp/book/9781848828155)<br>
-<br>
-[S. F. Singer, Symmetry in Mechanics: A Gentle, Modern Introduction, Birkhauser, 2004.](http://www.springer.com/gp/book/9780817641450)<br>
-<br>
-[V. I. Arnold, Mathematical Methods of Classical Mechanics, Graduate Texts in Mathematics, Springer, 1989.](http://www.springer.com/gp/book/9780387968902)<br> 
 ## Texts about MATLAB
 [C. Moler, Numerical Computing with MATLAB, Society for Industrial and Applied Mathematics, 2004.](http://epubs.siam.org/doi/book/10.1137/1.9780898717952)<br>
 <br>
-[A. Quarteroni, F. Saleri, P. Gervasio, Scientific Computing with MATLAB and Octave, Texts in Computational Science and Engineering, Springer, 2014.](http://www.springer.com/gp/book/9783642453663)<br>G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, University of Manchester, 2002.<br>
+[A. Quarteroni, F. Saleri, P. Gervasio, Scientific Computing with MATLAB and Octave, Texts in Computational Science and 
+Engineering, Springer, 2014.](http://www.springer.com/gp/book/9783642453663)<br>
+<br>
+G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, University of Manchester, 2002.<br>
 ## Books about Python
 [A. Downey, Think Python -How to Think Like a Computer Scientist-, Green Tea Press, 2012.](http://greenteapress.com/wp/think-python/)<br>
 # Books about social innovation
