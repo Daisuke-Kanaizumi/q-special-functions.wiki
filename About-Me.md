@@ -52,7 +52,7 @@
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
 * [Kanae Akaiwa](https://researchmap.jp/7000015313/)
 * [Kaname Matsue](https://researchmap.jp/7000003451/)
-* Takiko Sasaki
+* [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
 ### Waseda Faculty/Alumni
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
 * [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
