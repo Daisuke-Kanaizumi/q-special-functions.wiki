@@ -46,30 +46,31 @@
 * [JSIAM Student Presentation Section 2019 at the University of Tsukuba](http://wakate.jsiam.org/index.php?%E7%AC%AC4%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
 * [JSIAM 2019 Annual Meeting at the University of Tokyo](https://annual2019.jsiam.org/)
 * IPSJ 171st HPC section at the National Institute of Informatics
-# People Who I Know & Met Before
-## Japan
+# People Who I Know & Met Before (Japan)
 * [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
 * [Kanae Akaiwa](https://researchmap.jp/7000015313/)
 * [Kaname Matsue](https://researchmap.jp/7000003451/)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
-### Waseda Faculty/Alumni
+## Waseda Faculty/Alumni
+* [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
+* [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
+* [Tomoya Nakamura](https://researchmap.jp/7000020899/)
+### Department of Applied Mathematics
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
 * [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
 * [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * Kazushige Endo
-* [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
 * [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
 * [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
-* [Tomoya Nakamura](https://researchmap.jp/7000020899/)
 * [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
 * [Yusuke Morikura](http://y-m.jp/)
 * [Yuuka Yanagisawa](https://researchmap.jp/7000017443/)
-## United States & EU
+# People Who I Know & Met Before (United States & EU)
 * [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
 * [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
 * [Yi Zhang](https://www.linkedin.com/in/yizhang425/) from VIA Programs
