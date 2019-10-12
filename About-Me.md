@@ -1,5 +1,5 @@
 # Biography
-* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by Waseda Soliton Lab and others @ Department of Pure and Applied Mathematics (2019, March)
+* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) and others @ Department of Pure and Applied Mathematics (2019, March)
 ## Research Interest
 * Numerical Analysis
 * Validated Numerics
@@ -8,7 +8,9 @@
 * Complex Analysis
 * Numerical Integration
 ## Licenses
-* TOEFL ITP 587 & TOEIC 925
+* Test in Practical English Proficiency Grade 2 (2005, July)
+* TOEFL ITP 587 & TOEIC 925 (2015, December)
+* Japan Statistical Society Certificate Grade 2 (2015, November)
 * Sudoku Certificate/数独1級 (2019, April)
 ## Awards
 * Seijo H.S. Honor Prize/成城高等学校優等賞 (2010)
