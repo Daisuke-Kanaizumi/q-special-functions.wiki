@@ -23,6 +23,5 @@ Fasano, A., & Marmi, S. (2006). Analytical mechanics: an introduction. OUP Oxfor
 <br>
 Johns, O. (2011). Analytical mechanics for relativity and quantum mechanics. OUP Oxford.<br>
 ## 和書
-常微分方程式と解析力学, 木村俊房・飯高茂・西川青季・岡本和夫・楠岡成雄 (編集) 伊藤秀一著, 共立講座 21世紀の数学 第11巻978-4-320-01563-0, 1998年01月, 共立出版.<br>
-<br>
-山本義隆, & 中村孔一. (1998). 解析力学 I-II. 朝倉書店<br>
+* 常微分方程式と解析力学, 木村俊房・飯高茂・西川青季・岡本和夫・楠岡成雄 (編集) 伊藤秀一著, 共立講座 21世紀の数学 第11巻978-4-320-01563-0, 1998年01月, 共立出版.
+* 山本義隆, & 中村孔一. (1998). 解析力学 I-II. 朝倉書店
