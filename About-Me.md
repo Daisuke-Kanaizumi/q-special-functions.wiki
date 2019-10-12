@@ -91,6 +91,7 @@
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
 * [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
+* [Naoya Yamanaka](https://nrid.nii.ac.jp/ja/nrid/1000090548877/)
 * [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
 * [Yusuke Morikura](http://y-m.jp/)
