@@ -21,7 +21,10 @@
 Engineering, Springer, 2014.](http://www.springer.com/gp/book/9783642453663)
 * Gander, W., Gander, M. J., & Kwok, F. (2014). Scientific computing-An introduction using Maple and MATLAB (Vol. 11). Springer Science & Business Media.
 ## Books about Python
-[A. Downey, Think Python -How to Think Like a Computer Scientist-, Green Tea Press, 2012.](http://greenteapress.com/wp/think-python/)
+* [A. Downey, Think Python -How to Think Like a Computer Scientist-, Green Tea Press, 2012.](http://greenteapress.com/wp/think-python/)
+* McKinney, W. (2012). Python for data analysis: Data wrangling with Pandas, NumPy, and IPython. " O'Reilly Media, Inc.".
+* Lutz, M. (2013). Learning python: Powerful object-oriented programming. " O'Reilly Media, Inc.".
+* Dale, K. (2016). Data Visualization with Python and JavaScript: Scrape, Clean, Explore & Transform Your Data. " O'Reilly Media, Inc.".
 ## Interval Arithmetic
 *Mayer, G. (2017). Interval analysis: and automatic result verification (Vol. 65).
 Walter de Gruyter GmbH & Co KG.
