@@ -13,15 +13,7 @@ K. Iwasaki, H. Kimura, S. Shimomura, M. Yoshida, From Gauss to Painleve -A Moder
 <br>
 [W. Tucker, Validated Numerics -A Short Introduction to Rigorous Computations-, Princeton University Press, 2011.](https://press.princeton.edu/titles/9488.html)<br>
 <br>
-[F. Stenger, Numerical Methods Based on Sinc and Analytic Functions, Springer Series in Computational Mathematics, Springer, 1993.](http://www.springer.com/gp/book/9781461276371)<br>
-<br>
-[A. L. Garcia, Numerical Methods for Physics, 2nd Edition, Pearson, 2015.](http://www.algarcia.org/nummeth/nummeth.html)<br>
-<br>
 [A. Quarteroni, F. Saleri, P. Gervasio, Scientific Computing with MATLAB and Octave, Texts in Computational Science and Engineering, Springer, 2014.](http://www.springer.com/gp/book/9783642453663)<br>
-## Books about PDE
-[S. J. Farlow, Partial Differential Equations for Scientists and Engineers, Dover Publications, 1996.](https://www.amazon.com/Differential-Equations-Scientists-Engineers-Mathematics/dp/048667620X)<br>
-<br>
-[L. C. Evans, Partial Differential Equations, 2nd Edition, Graduate Studies in Mathematics, American Mathematical Society, 2010.](http://bookstore.ams.org/gsm-19-r/)<br>
 ## Books about analytical dynamics
 [N. Woodhouse, Introduction to Analytical Dynamics, Revised Edition, Springer Undergraduate Mathematics Series, Springer, 2009.](http://www.springer.com/gp/book/9781848828155)<br>
 <br>
@@ -47,8 +39,6 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 <br>
 [R. Koekoek, P. A. Lesky, R. F. Swarttouw, Hypergeometric Orthogonal Polynomials and Their q-Analogues, Springer Monographs in Mathematics, Springer, 2010.](https://link.springer.com/book/10.1007/978-3-642-05014-5)<br>
 <br>
-[M. H. Annaby, Z. S. Mansour, q -Fractional Calculus and Equations, Lecture Notes in Mathematics, Springer, 2012.](https://link.springer.com/book/10.1007/978-3-642-30898-7)<br>
-<br>
 [T. Ernst, A Comprehensive Treatment of q-Calculus, Birkhauser, 2012.](https://link.springer.com/book/10.1007/978-3-0348-0431-8)<br>
 <br>
 [M. Ismail, E. Koelink, Theory and Applications of Special Functions, Springer, 2005.](https://link.springer.com/book/10.1007/b104910?page=1#about)<br>
@@ -60,8 +50,6 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 [ G. N. Watson, A Treatise on the Theory of Bessel Functions ( 2nd.ed.) Cambridge University Press, 1966.](https://archive.org/details/ATreatiseOnTheTheoryOfBesselFunctions) <br>
 ### Lecture notes about orthogonal polynomials
 R. Sasaki, Lecture Note: Department of Physics, Kitasato University, November 15,16 2017: Simplest Quantum Mechanics<br>
-## Books about enumeration
-[M. Aigner, A Course in Enumeration, Graduate Texts in Mathematics, Springer, 2007.](http://www.springer.com/gp/book/9783540390329)<br>
 # Books about social innovation
 [T. Seelig, inGenius: A Crash Course on Creativity, HarperOne, 2012.](https://www.amazon.com/inGenius-Course-Creativity-Tina-Seelig/dp/0062020706)<br>
 <br>
