@@ -1,0 +1,63 @@
+# Biography
+* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by Waseda Soliton Lab and others @ Department of Pure and Applied Mathematics (2019, March)
+## Research Interest
+* Numerical Analysis
+* Validated Numerics
+* Special Functions (Function of matrices, orthogonal polynomials, and basic/elliptic hypergeometric series)
+* Quantum Calculus (q-Calculus)
+* Complex Analysis
+* Numerical Integration
+## Licenses
+* TOEFL ITP 587 & TOEIC 925
+* Sudoku Certificate/数独1級 (2019, April)
+## Awards
+* Seijo H.S. Honor Prize/成城高等学校優等賞 (2010)
+## Foreign Experience
+* VIA ESI (Exploring Social Innovation, VIA Programs) 2014 @ San Francisco, United States
+* ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, People's Republic of China
+## Educational Experience
+* Analytic Mechanics (1 semester)
+* Mathematics of Simulation (1 semester)
+* Math Q&A ＠Waseda (1.5 years)
+* Math & English tutor at an online prep school (2 years)
+## Travel Experience
+### 2017
+* [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
+* [JSIAM Student Presentation Section 2017 at the University of Tokyo](http://wakate.jsiam.org/index.php?%E7%AC%AC2%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
+* JSIAM 2017 at the University of Electro-Communications
+* [NAS 2017](http://www.nas.sr3.t.u-tokyo.ac.jp/2017/)
+* [RIMS 2017 @ Kyoto University (2017, September)](https://sites.google.com/view/rimsintegrablesystems2017/)
+* JSIAM 2017 Annual Meeting
+* [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
+* [NVR 2017](http://verifiedby.me/nvr2017/)-Invited Talk
+* [CAM 2017](http://mathsoc.jp/section/appliedmath/CAM/2017/index.html)
+### 2018
+* [SIAM PP 2018](https://archive.siam.org/meetings/pp18/)-Event Assistant
+* [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
+* [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
+### 2019
+* [JSIAM Student Presentation Section 2019 at the University of Tsukuba](http://wakate.jsiam.org/index.php?%E7%AC%AC4%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
+* JSIAM 2019 Annual Meeting at the University of Tokyo
+* IPSJ 171st HPC section at the National Institute of Informatics
+# People Who I Know & Met Before
+## Japan
+* [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
+* [Akiko Fukuda](https://researchmap.jp/afukuda)
+* [Kanae Akaiwa](https://researchmap.jp/7000015313/)
+* [Kaname Matsue](https://researchmap.jp/7000003451/)
+* Takiko Sasaki
+### Waseda Faculty/Alumni
+* [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
+* [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
+* [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
+* [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
+* [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
+* [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
+* [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
+* [Shinya Uchiumi](https://researchmap.jp/7000019672/)
+* [Yusuke Morikura](http://y-m.jp/)
+* [Yuuka Yanagisawa](https://researchmap.jp/7000017443/)
+## United States & EU
+* [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
+* [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
+* [Yi Zhang](https://www.linkedin.com/in/yizhang425/) from VIA Programs
