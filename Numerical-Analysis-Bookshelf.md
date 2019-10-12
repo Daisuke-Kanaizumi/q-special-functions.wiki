@@ -12,6 +12,5 @@ G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, Un
 ## Books about Python
 [A. Downey, Think Python -How to Think Like a Computer Scientist-, Green Tea Press, 2012.](http://greenteapress.com/wp/think-python/)<br>
 # Books about social innovation
-[T. Seelig, inGenius: A Crash Course on Creativity, HarperOne, 2012.](https://www.amazon.com/inGenius-Course-Creativity-Tina-Seelig/dp/0062020706)<br>
-<br>
-[F. Westley, B. Zimmerman, M. Patton, Getting to Maybe: How the World Is Changed, Vintage Canada, 2007.](https://www.amazon.com/Getting-Maybe-How-World-Changed/dp/067931444X)
+* [T. Seelig, inGenius: A Crash Course on Creativity, HarperOne, 2012.](https://www.amazon.com/inGenius-Course-Creativity-Tina-Seelig/dp/0062020706)
+* [F. Westley, B. Zimmerman, M. Patton, Getting to Maybe: How the World Is Changed, Vintage Canada, 2007.](https://www.amazon.com/Getting-Maybe-How-World-Changed/dp/067931444X)
