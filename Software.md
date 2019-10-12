@@ -14,6 +14,7 @@ For others, check [here](http://www.cs.utep.edu/interval-comp/).
 * [Wolfram Alpha](https://www.wolframalpha.com/)<br>
 # TeX
 * [Bibtex Online Editor](http://truben.no/latex/bibtex/)<br>
+* [Codecogs](https://www.codecogs.com/latex/eqneditor.php)
 * [Cloud LaTeX](https://cloudlatex.io/en)<br>
 * [TeXclip](https://texclip.marutank.net/)<br>
 * [Overleaf](https://www.overleaf.com)<br>
