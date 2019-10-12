@@ -30,7 +30,7 @@
 * [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
 * [JSIAM Student Presentation Section 2017 at the University of Tokyo](http://wakate.jsiam.org/index.php?%E7%AC%AC2%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
 * JSIAM 2017 at the University of Electro-Communications
-* [NAS 2017](http://www.nas.sr3.t.u-tokyo.ac.jp/2017/)
+* [NAS 2017](http://www.nas.sr3.t.u-tokyo.ac.jp/2017/)-Poster Presentation
 * [RIMS 2017 @ Kyoto University (2017, September)](https://sites.google.com/view/rimsintegrablesystems2017/)
 * JSIAM 2017 Annual Meeting
 * [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
