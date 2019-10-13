@@ -6,6 +6,7 @@
 * Remmert, R., Classical topics in complex function theory. Springer Science & Business Media.
 * Lang, S., Complex analysis. Springer Science & Business Media.
 * Conway, J. B., Functions of one complex variable I-II. Springer Science & Business Media.
+## Computational complex analysis
 * Peter Henrici, Applied and Computational Complex Analysis, Volume 1-3, Wiley Classics Library.
 * Stenger, F. (2012). Numerical methods based on sinc and analytic functions. Springer Science & Business Media.
 ## 和書
