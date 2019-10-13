@@ -15,15 +15,15 @@
 * [Quantum Calculus](https://www.quantumcalculus.org/)<br>
 * [Republic of Mathematics](http://www.republicofmath.com/)<br>
 ## Wiki
-* [AopS Wiki](http://artofproblemsolving.com/wiki/index.php?title=Main_Page)<br>
-* [GNU Octave Wiki](https://wiki.octave.org/GNU_Octave_Wiki)<br>
+* [AopS Wiki](http://artofproblemsolving.com/wiki/index.php?title=Main_Page)
+* [GNU Octave Wiki](https://wiki.octave.org/GNU_Octave_Wiki)
 * [JICFus Wiki](http://www.jicfus.jp/wiki/index.php?FrontPage)
-* [ProofWiki](https://proofwiki.org/wiki/Main_Page)<br>
-* [Special Functions Wiki](http://specialfunctionswiki.org/index.php/Main_Page)<br>
+* [ProofWiki](https://proofwiki.org/wiki/Main_Page)
+* [Special Functions Wiki](http://specialfunctionswiki.org/index.php/Main_Page)
 * [TeX Wiki](https://texwiki.texjp.org/)
 # Physics
 * [Physics Forums](https://www.physicsforums.com/)
-* [ScienceWorld](http://scienceworld.wolfram.com/)<br>
+* [ScienceWorld](http://scienceworld.wolfram.com/)
 * [Theoretical Physics Reference](http://www.theoretical-physics.net/dev/index.html)
 # Research Groups
 * [GAMM ANLA](https://gammanla.wordpress.com/)
@@ -64,18 +64,22 @@
 * [Sensei's Library](https://senseis.xmp.net/)<br>
 * [Waltheri](http://ps.waltheri.net/)<br>
 # Tools
-* [Booking.com](https://www.booking.com)
-* [Convertio](https://convertio.co/)
 * [Doodle](https://doodle.com/)
-* [Hotels.com](https://www.hotels.com/)
-* [HTML to PDF](http://html2pdf.com/)
-* [Online Converter](https://www.online-convert.com/)
-* [photobucket](https://photobucket.com/)
-* [pixlr](https://pixlr.com/x/)
 * [SATySFi Playground](http://satysfi-playground.tech/)
 * [Scrapbox](https://scrapbox.io)
-* [sumopaint](https://www.sumopaint.com/home/)
+## Travel
+* [Booking.com](https://www.booking.com)
+* [Hotels.com](https://www.hotels.com/)
+* [TripAdvisor](https://www.tripadvisor.com/)
 * [Trivago](https://www.trivago.com/?)
+## File Converter
+* [Convertio](https://convertio.co/)
+* [HTML to PDF](http://html2pdf.com/)
+* [Online Converter](https://www.online-convert.com/)
+## Photo
+* [photobucket](https://photobucket.com/)
+* [pixlr](https://pixlr.com/x/)
+* [sumopaint](https://www.sumopaint.com/home/)
 * [Unsplash](https://unsplash.com/)
 # Social Innovation
 * [d.school](https://dschool.stanford.edu/)
