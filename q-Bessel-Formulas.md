@@ -23,6 +23,6 @@ Journal of Mathematical Analysis and Applications, 186, 896-913.
 * Olshanetsky, M. A.; Rogov, V. B. (1995), "The Modified q-Bessel Functions and the q-Bessel-Macdonald Functions", arXiv:q-alg/9509013.
 ## Asymptotic Expansions
 <img src="https://latex.codecogs.com/gif.latex?I_\nu^{(2)}(z;q)=\frac{(z/2)^\nu}{(q,q)_{\infty}}&space;{}_1\phi_1(z^2/4;0;q,q^{\nu&plus;1})."/><br>
-* Ismail, M. E. H.; Zhang, R. (2018), "q-Bessel Functions and Rogers-Ramanujan Type Identities", Proceedings of the American Mathematical Society, 146 (9): 3633–3646, arXiv:1508.06861.
+* Ismail, M. E. H.; Zhang, R. (2018), "q-Bessel Functions and Rogers-Ramanujan Type Identities", Proceedings of the American Mathematical Society, 146 (9): 3633–3646, [arXiv:1508.06861](https://www.arxiv-vanity.com/papers/1508.06861/).
 ## Further Reading
 * Kemp, A. W. (1997). On Modified q-Bessel Functions and Some Statistical Applications. In Advances in Combinatorial Methods and Applications to Probability and Statistics (pp. 451-463). Birkhäuser Boston.
