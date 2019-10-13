@@ -3,6 +3,7 @@
 * [Julia](https://julialang.org/)
 * [Numpy](https://numpy.org/)
 * [Ooura's Mathematical Software Packages](http://www.kurims.kyoto-u.ac.jp/~ooura/index-j.html)
+* [Rust](https://www.rust-lang.org/)
 * [Scipy](https://www.scipy.org/)
 ## Numerical Linear Algebra
 * [Armadillo](http://arma.sourceforge.net/)
