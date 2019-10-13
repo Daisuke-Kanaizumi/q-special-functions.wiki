@@ -40,9 +40,18 @@ I couldn't use the Newton method, Krawczyk method, interval Newton method becaus
 * Rajkovi´c, P., Stankovi´c, M., Marinkovi´c D., (2002). Mean Value Theorems in q-Calculus. Matematiˇcki Vesnik, 54(3-4), 171-178.
 * Alefeld, G. (1994). Inclusion Methods for Systems of Nonlinear Equations in: J. Herzberger (Ed.), Topics in Validated Computations, Studies in Computational Mathematics, Elsevier, Amsterdam, 7-26.
 ## Zeros of Analytic Functions
-For methods to obtain zeros of analytic functions, see Delves-Lyness method, Kravanja-Cools-Haegemans (1998) and Johnson-Tucker (2009).
+For methods to obtain zeros of analytic functions, see Delves-Lyness method, Burniston-Siewart method, Kravanja-Cools-Haegemans (1998) and Johnson-Tucker (2009).
+
+### References
+
+* Delves, L. M., & Lyness, J. N. (1967). A numerical method for locating the zeros of an analytic function. Mathematics of computation, 21(100), 543-560.
 * Kravanja, P., Cools, R., & Haegemans, A. (1998). Computing zeros of analytic mappings: A logarithmic residue approach. BIT Numerical Mathematics, 38(3), 583-596.
 * Johnson, T., & Tucker, W. (2009). Enclosing all zeros of an analytic function—A rigorous approach. Journal of Computational and Applied Mathematics, 228(1), 418-423.
+
+### Papers about Delves-Lyness method
+
+* Li, T. Y. (1983). On locating all zeros of an analytic function within a bounded domain by a revised Delves/Lyness method. SIAM Journal on Numerical Analysis, 20(4), 865-871.
+* Ioakimidis, N. I., & Anastasselou, E. G. (1985). A modification of the Delves-Lyness method for locating the zeros of analytic functions. Journal of Computational Physics, 59(3), 490-492.
 
 # Importance of Computing q-Functions
 
