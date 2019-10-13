@@ -23,6 +23,7 @@
 * Notaris, S. E. (2016). Gauss–Kronrod quadrature formulae–a survey of fifty years of research. Electron. Trans. Numer. Anal, 45, 371-404.
 ## ODE
 * Butcher, J. C. (2000). Numerical methods for ordinary differential equations in the 20th century. Journal of Computational and Applied Mathematics, 125(1-2), 1-29.
+* Ahnert, K., & Mulansky, M. (2011, September). Odeint–solving ordinary differential equations in C++. In AIP Conference Proceedings (Vol. 1389, No. 1, pp. 1586-1589). AIP.
 ### DAE
 * Marz, R. (1992). Numerical methods for differential algebraic equations. Acta Numerica, 1, 141-198.
 ### DDE
