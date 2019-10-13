@@ -2,6 +2,9 @@
 * Alefeld, G., & Mayer, G. (2000). Interval analysis: theory and applications. Journal of computational and applied mathematics, 121(1-2), 421-464.
 * Hargreaves, G. I. (2002). Interval analysis in MATLAB. Numerical Algorithms, (2009.1).
 * Rump, S. M. (2010). Verification methods: Rigorous results using floating-point arithmetic. Acta Numerica, 19, 287-449.
+## Affine Arithmetic
+* L. H. de Figueiredo and J. Stolfi (2004) "Affine arithmetic: concepts and applications." Numerical Algorithms 37 (1–4), 147–158.
+* Nedialkov, N. S., Kreinovich, V., & Starks, S. A. (2004). Interval arithmetic, affine arithmetic, Taylor series methods: why, what next?. Numerical Algorithms, 37(1-4), 325-336.
 ## 和文
 * [精度保証付き数値計算と kv ライブラリ](http://verifiedby.me/kv/kv-intro.pdf)
 * [常微分方程式の精度保証付き数値解法](http://verifiedby.me/adiary/pub/kashi/image/adiary/2018/seminar-ode.pdf)
