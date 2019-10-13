@@ -1,6 +1,8 @@
 # Scientific Computing
 * [Boost C++ Libraries](http://www.boost.org/)
+* [numpy](https://numpy.org/)
 * [Ooura's Mathematical Software Packages](http://www.kurims.kyoto-u.ac.jp/~ooura/index-j.html)
+* [scipy](https://www.scipy.org/)
 ## Numerical Linear Algebra
 * [Armadillo](http://arma.sourceforge.net/)
 * [LAPACK](http://www.netlib.org/lapack/)
