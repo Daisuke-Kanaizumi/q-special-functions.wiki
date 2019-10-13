@@ -16,3 +16,13 @@ This page is about Jackson's 2nd q-Bessel function and the Hahn-Exton q-Bessel f
 <img src="https://latex.codecogs.com/gif.latex?$$J_{\nu}^{(3)}(x;q)=x^{\nu}\frac{(x^2&space;q;q)_{\infty}}{(q;q)_{\infty}}&space;\&space;_1\phi_1(0;x^2&space;q;q,q^{\nu&plus;1}).$$"/><br>
 * Daalhuis, A. (1994). Asymptotic Expansions for q-Gamma, q-Exponential, and q-Bessel functions.
 Journal of Mathematical Analysis and Applications, 186, 896-913.
+# Modified q-Bessel
+## Definition
+<img src="https://latex.codecogs.com/gif.latex?$$I_\nu^{(j)}(x;q)=e^{i\nu\pi/2}J_{\nu}^{(j)}(x;q),&space;\&space;j=1,2.$$"/><br>
+* Ismail, Mourad (1981), "The Basic Bessel Functions and Polynomials", SIAM Journal on Mathematical Analysis, 12 (3): 454–468.
+* Olshanetsky, M. A.; Rogov, V. B. (1995), "The Modified q-Bessel Functions and the q-Bessel-Macdonald Functions", arXiv:q-alg/9509013.
+## Asymptotic Expansions
+<img src="https://latex.codecogs.com/gif.latex?I_\nu^{(2)}(z;q)=\frac{(z/2)^\nu}{(q,q)_{\infty}}&space;{}_1\phi_1(z^2/4;0;q,q^{\nu&plus;1})."/><br>
+* Ismail, M. E. H.; Zhang, R. (2018), "q-Bessel Functions and Rogers-Ramanujan Type Identities", Proceedings of the American Mathematical Society, 146 (9): 3633–3646, arXiv:1508.06861.
+## Further Reading
+* Kemp, A. W. (1997). On Modified q-Bessel Functions and Some Statistical Applications. In Advances in Combinatorial Methods and Applications to Probability and Statistics (pp. 451-463). Birkhäuser Boston.
