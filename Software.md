@@ -4,12 +4,16 @@
 * [Ooura's Mathematical Software Packages](http://www.kurims.kyoto-u.ac.jp/~ooura/index-j.html)
 
 ## Reliable Computing
+For others, check [here](http://www.cs.utep.edu/interval-comp/).
 * [Arb](http://arblib.org/) (Made by C, [zeta functions](https://www.arxiv-vanity.com/papers/1309.2877/), [hypergeometric functions](https://www.arxiv-vanity.com/papers/1606.06977/), [numerical integration](https://www.arxiv-vanity.com/papers/1802.07942/), [elliptic functions](https://www.arxiv-vanity.com/papers/1806.06725/), [dot product and matrix multiplication](https://www.arxiv-vanity.com/papers/1901.04289/) installed)
 * [kv library](http://verifiedby.me/kv/index-e.html) (Made by C++, [affine arithmetic](http://verifiedby.me/kv/affine/affine.pdf), [Krawczyk method](http://verifiedby.me/kv/krawczyk/inflate.pdf), [PSA](http://verifiedby.me/kv/psa/psa.pdf), and [ODE Solver](http://verifiedby.me/adiary/pub/kashi/image/adiary/2018/seminar-ode.pdf) Installed)
 * [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/) (Made by MATLAB/GNU Octave, [Version 9](http://verifiedby.me/adiary/051), [Version 11](http://verifiedby.me/adiary/0133))
 * [LILIB](https://ja.osdn.net/users/m-nozomu/pf/LILIB/wiki/FrontPage)-([Paper](https://core.ac.uk/download/pdf/147691382.pdf))
-* [VCP](https://verified.computation.jp/)<br>
-For others, check [here](http://www.cs.utep.edu/interval-comp/).
+* [VCP](https://verified.computation.jp/)
+### Affine Arithmetic
+* [ASOL](https://sourceforge.net/projects/asol/)
+* [Libaffa](http://savannah.nongnu.org/projects/libaffa)
+* [YalAA](http://www.scg.inf.uni-due.de/fileadmin/Projekte/YalAA/index.html)
 ### INTLAB Related Papers
 * Pal, L., & Csendes, T. (2009). INTLAB implementation of an interval global optimization algorithm. Optimization Methods & Software, 24(4-5), 749-759.
 * 小林健太. (2013). MATLAB と INTLAB による精度保証付き数値計算とその応用 (数学ソフトウェアと教育: 数学ソフトウェアの効果的利用に関する研究).
