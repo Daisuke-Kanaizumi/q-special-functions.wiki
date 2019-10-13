@@ -72,6 +72,7 @@
 * [Online Converter](https://www.online-convert.com/)
 * [photobucket](https://photobucket.com/)
 * [pixlr](https://pixlr.com/x/)
+* [SATySFi Playground](http://satysfi-playground.tech/)
 * [Scrapbox](https://scrapbox.io)
 * [sumopaint](https://www.sumopaint.com/home/)
 * [Trivago](https://www.trivago.com/?)
