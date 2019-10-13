@@ -97,6 +97,7 @@
 * [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * Kazushige Endo
 ### Statistical Analysts
+* Mitsuki Kobayashi
 * [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
 * [Yoshiyuki Tanida](https://www.linkedin.com/in/%E7%BE%A9%E8%A1%8C-%E8%B0%B7%E7%94%B0-944626185/?originalSubdomain=jp)
 ### Numerical Analysts
