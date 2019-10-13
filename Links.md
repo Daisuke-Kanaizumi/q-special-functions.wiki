@@ -25,6 +25,25 @@
 * [Physics Forums](https://www.physicsforums.com/)
 * [ScienceWorld](http://scienceworld.wolfram.com/)<br>
 * [Theoretical Physics Reference](http://www.theoretical-physics.net/dev/index.html)<br>
+# Companies
+* [Maplesoft](https://www.maplesoft.com/) (developer of Maple, Canada)
+* [NAG](https://www.nag.co.uk/) (Numerical Algorithms Group, developer of NAG Library, United Kingdom)
+## United States
+* [IBM](https://www.ibm.com) (developer of ACRITH and ESSL: Engineering and Scientific Subroutine Library)
+* [Intel](https://www.intel.com/content/www/us/en/homepage.html) (developer of Intel AVX & Intel Math Kernel Library)
+* [Mathworks](https://mathworks.com/) (developer of MATLAB)
+* [NVIDIA](https://www.nvidia.com/en-us/)
+* [PTC](https://www.ptc.com) (developer of PTC Mathcad)
+* [Rogue Wave Software](https://www.roguewave.com/) (developer of IMSL: International Mathematics and Statistics Library)
+* [SAS Institute](https://www.sas.com/ja_jp/home.html) (developer of SAS)
+* [Universal Technical Systems](https://www.uts.com/)　(developer of TK Solver)
+* [Wolfram Research](https://www.wolfram.com/) (developer of Mathematica)
+## Japan
+* [CASIO](https://www.casio.com/home) (developer of [Keisan Online Calculator](https://keisan.casio.jp/))
+* [FUJITSU](https://www.fujitsu.com/global/) (developer of SSLII: Scientific Subroutine Library II)
+* [HITACHI](https://www.hitachi.com/) (developer of MSL2, MATRIX/W)
+* [NEC](https://www.nec.com/en/global/office/index.html) (developer of NumericFactory)
+* [NTT DATA Mathematical Systems Inc.](https://www.msi.co.jp/english/) (developer of Numerical Optimizer)
 # Go
 * [Brugo](http://brugo.be/)<br>
 * [Go4Go](https://www.go4go.net/go/)<br>
