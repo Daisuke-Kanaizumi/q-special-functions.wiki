@@ -1,5 +1,6 @@
 I used [arXiv Vanity](https://www.arxiv-vanity.com/) to convert arXiv PDF files to HTML.
 * An introduction to Ramanujan's “lost” notebook, GE Andrews - The American Mathematical Monthly, 1979.
+* [The history of q-calculus and a new method, Thomas Ernst, Published 2000.](https://www.semanticscholar.org/paper/The-history-of-q-calculus-and-a-new-method-Ernst/895b4f8b059dc7ad18807f5aabdf09f2158d0c66)
 # Special Functions
 ## Orthogonal Polynomials
 * Koekoek, R., & Swarttouw, R. F. (1996). The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. arXiv preprint math/9602214.
