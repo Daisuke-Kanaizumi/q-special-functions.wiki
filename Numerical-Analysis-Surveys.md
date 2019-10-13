@@ -4,11 +4,17 @@
 * Rump, S. M. (2010). Verification methods: Rigorous results using floating-point arithmetic. Acta Numerica, 19, 287-449.
 ## 和文
 * [精度保証付き数値計算と kv ライブラリ](http://verifiedby.me/kv/kv-intro.pdf)
+* [常微分方程式の精度保証付き数値解法](http://verifiedby.me/adiary/pub/kashi/image/adiary/2018/seminar-ode.pdf)
 * [精度保証ノート](http://nalab.mind.meiji.ac.jp/~mk/labo/text/IA/)
+* [計算機援用証明と精度保証付き数値計算](http://www.math.twcu.ac.jp/ogita/lec/u-tokyo2016/ogita01.pdf)
 # Numerical Integration
 * Gautschi, W. (1981). A survey of Gauss-Christoffel quadrature formulae. In EB Christoffel (pp. 72-147). Birkhäuser, Basel.
 * Gander, W., & Gautschi, W. (2000). Adaptive quadrature—revisited. BIT Numerical Mathematics, 40(1), 84-101.
 * Notaris, S. E. (2016). Gauss–Kronrod quadrature formulae–a survey of fifty years of research. Electron. Trans. Numer. Anal, 45, 371-404.
+## DAE
+* Marz, R. (1992). Numerical methods for differential algebraic equations. Acta Numerica, 1, 141-198.
+## DDE
+* Zennaro, M. (1995). Delay differential equations: theory and numerics. Theory and numerics of ordinary and partial differential equations, 291-333.
 # Numerical Linear Algebra
 * Varga, R. S. (1976). M-matrix theory and recent results in numerical linear algebra. In Sparse Matrix Computations (pp. 375-387). Academic Press.
 * Moler, C., & Van Loan, C. (1978). Nineteen dubious ways to compute the exponential of a matrix. SIAM Review, 20(4), 801-836.
