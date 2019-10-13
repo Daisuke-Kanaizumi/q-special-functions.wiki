@@ -92,8 +92,9 @@
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
 * Yoshiki Kaneko
 ## Department of Applied Mathematics
-* [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
+### Cellular Automata
+* [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * Kazushige Endo
 ### Statistical Analysts
 * [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
