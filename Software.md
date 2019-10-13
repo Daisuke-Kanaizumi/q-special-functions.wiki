@@ -9,6 +9,12 @@
 * [Ooura's Mathematical Software Packages](http://www.kurims.kyoto-u.ac.jp/~ooura/index-j.html)
 * [VCP](https://verified.computation.jp/)<br>
 For others, check [here](http://www.cs.utep.edu/interval-comp/).
+### INTLAB Related Papers
+* Pal, L., & Csendes, T. (2009). INTLAB implementation of an interval global optimization algorithm. Optimization Methods & Software, 24(4-5), 749-759.
+* 小林健太. (2013). MATLAB と INTLAB による精度保証付き数値計算とその応用 (数学ソフトウェアと教育: 数学ソフトウェアの効果的利用に関する研究).
+### Arb Related Papers
+* Johansson, F. (2013). Arb: a C library for ball arithmetic. ACM Comm. Computer Algebra, 47(3/4), 166-169.
+* Johansson, F. (2017). Arb: efficient arbitrary-precision midpoint-radius interval arithmetic. IEEE Transactions on Computers, 66(8), 1281-1292.
 # Online Calculators
 * [Desmos](https://www.desmos.com/calculator)<br>
 * [Keisan](http://keisan.casio.com/) (by CASIO)<br>
