@@ -27,7 +27,7 @@
 * [Theoretical Physics Reference](http://www.theoretical-physics.net/dev/index.html)
 # Research Groups
 * [GAMM ANLA](https://gammanla.wordpress.com/)
-* [Numerical Linear Algebra Group](https://nla-group.org/)
+* [Numerical Linear Algebra Group](https://nla-group.org/) (United Kingdom)
 * [SIAM Linear Algebra Activity Group](http://siags.siam.org/siagla/)
 ## Japan
 * [日本応用数理学会 研究部会 科学技術計算と数値解析](http://scna.jsiam.org/)
