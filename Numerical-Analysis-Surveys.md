@@ -2,6 +2,8 @@
 * Alefeld, G., & Mayer, G. (2000). Interval analysis: theory and applications. Journal of computational and applied mathematics, 121(1-2), 421-464.
 * Hargreaves, G. I. (2002). Interval analysis in MATLAB. Numerical Algorithms, (2009.1).
 * Rump, S. M. (2010). Verification methods: Rigorous results using floating-point arithmetic. Acta Numerica, 19, 287-449.
+## 和文
+* [精度保証付き数値計算と kv ライブラリ](http://verifiedby.me/kv/kv-intro.pdf)
 * [精度保証ノート](http://nalab.mind.meiji.ac.jp/~mk/labo/text/IA/)
 # Numerical Integration
 * Gautschi, W. (1981). A survey of Gauss-Christoffel quadrature formulae. In EB Christoffel (pp. 72-147). Birkhäuser, Basel.
