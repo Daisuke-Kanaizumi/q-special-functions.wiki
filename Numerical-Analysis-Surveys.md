@@ -7,6 +7,7 @@
 * [常微分方程式の精度保証付き数値解法](http://verifiedby.me/adiary/pub/kashi/image/adiary/2018/seminar-ode.pdf)
 * [精度保証ノート](http://nalab.mind.meiji.ac.jp/~mk/labo/text/IA/)
 * [計算機援用証明と精度保証付き数値計算](http://www.math.twcu.ac.jp/ogita/lec/u-tokyo2016/ogita01.pdf)
+* [非線形方程式の解の精度保証付き数値計算に関する研究](http://dl.ndl.go.jp/info:ndljp/pid/3075682)
 # Numerical Integration
 * Gautschi, W. (1981). A survey of Gauss-Christoffel quadrature formulae. In EB Christoffel (pp. 72-147). Birkhäuser, Basel.
 * Ioakimidis, N. I. (1987). Quadrature methods for the determination of zeros of transcendental functions-a review. In Numerical Integration (pp. 61-82). Springer, Dordrecht.
