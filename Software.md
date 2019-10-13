@@ -1,8 +1,9 @@
 # Scientific Computing
 * [Boost C++ Libraries](http://www.boost.org/)
-* [numpy](https://numpy.org/)
+* [Julia](https://julialang.org/)
+* [Numpy](https://numpy.org/)
 * [Ooura's Mathematical Software Packages](http://www.kurims.kyoto-u.ac.jp/~ooura/index-j.html)
-* [scipy](https://www.scipy.org/)
+* [Scipy](https://www.scipy.org/)
 ## Numerical Linear Algebra
 * [Armadillo](http://arma.sourceforge.net/)
 * [LAPACK](http://www.netlib.org/lapack/)
@@ -24,7 +25,8 @@ For others, check [here](http://www.cs.utep.edu/interval-comp/).
 * Johansson, F. (2013). Arb: a C library for ball arithmetic. ACM Comm. Computer Algebra, 47(3/4), 166-169.
 * Johansson, F. (2017). Arb: efficient arbitrary-precision midpoint-radius interval arithmetic. IEEE Transactions on Computers, 66(8), 1281-1292.
 # Online Calculators
-* [Desmos](https://www.desmos.com/calculator)<br>
+* [Desmos](https://www.desmos.com/calculator)
+* [Jupyter Notebook](https://jupyter.org/)
 * [Keisan](http://keisan.casio.com/) (by CASIO)<br>
 * [Symbolab](https://www.symbolab.com/)<br>
 * [Wolfram Alpha](https://www.wolframalpha.com/)<br>
