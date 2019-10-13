@@ -1,3 +1,7 @@
+* Goldstine, H. H. (2012). A History of Numerical Analysis from the 16th through the 19th Century. Springer Science & Business Media.
+* Brezinski, C., & Wuytack, L. (2012). Numerical analysis: Historical developments in the 20th century. Elsevier.
+* Cipra, B. A. (2000). The best of the 20th century: Editors name top 10 algorithms. SIAM News, 33(4), 1-2.
+* Dongarra, J., & Sullivan, F. (2000). Guest editors’ introduction: The top 10 algorithms. Computing in Science & Engineering, 2(1), 22.
 # Validated Numerics
 * Alefeld, G., & Mayer, G. (2000). Interval analysis: theory and applications. Journal of computational and applied mathematics, 121(1-2), 421-464.
 * Hargreaves, G. I. (2002). Interval analysis in MATLAB. Numerical Algorithms, (2009.1).
@@ -23,10 +27,14 @@
 * Zennaro, M. (1995). Delay differential equations: theory and numerics. Theory and numerics of ordinary and partial differential equations, 291-333.
 # Numerical Linear Algebra
 * Varga, R. S. (1976). M-matrix theory and recent results in numerical linear algebra. In Sparse Matrix Computations (pp. 375-387). Academic Press.
-* Moler, C., & Van Loan, C. (1978). Nineteen dubious ways to compute the exponential of a matrix. SIAM Review, 20(4), 801-836.
 * A survey of condition number estimation for triangular matrices, NJ Higham - SIAM Review, 1987.
+* Saad, Y., & Van Der Vorst, H. A. (2000). Iterative solution of linear systems in the 20th century. Journal of Computational and Applied Mathematics, 123(1-2), 1-33.
+## Matrix Exponential
+* Moler, C., & Van Loan, C. (1978). Nineteen dubious ways to compute the exponential of a matrix. SIAM Review, 20(4), 801-836.
 * Moler, C., & Van Loan, C. (2003). Nineteen dubious ways to compute the exponential of a matrix, twenty-five years later. SIAM Review, 45(1), 3-49.
 * The scaling and squaring method for the matrix exponential revisited, NJ Higham - SIAM Journal on Matrix Analysis and Applications, 2005.
+## EVP
+* Golub, G. H., & Van der Vorst, H. A. (2000). Eigenvalue computation in the 20th century. Journal of Computational and Applied Mathematics, 123(1-2), 35-65.
 * NLEVP: A collection of nonlinear eigenvalue problems, T Betcke, NJ Higham, V Mehrmann, C Schröder et al. - ACM Transactions on Mathematical Software (TOMS), 2013.
 ## Slides
 * [Bringing New Algorithms in Numerical Linear Algebra to Industry](https://www.maths.manchester.ac.uk/~higham/talks/hartree13.pdf)
@@ -46,6 +54,6 @@
 * [連立1次方程式 III —自分が使うための線型代数—](http://nalab.mind.meiji.ac.jp/~mk/labo/text/linear-eq-3.pdf)
 # Convergence Acceleration
 * [Acceleration Methods for Slowly Convergent Sequences and their Applications, January 1993](https://www.cis.twcu.ac.jp/~osada/thesis_osada.pdf)
-* Brezinski, C., & Redivo-Zaglia, M. (2019). The genesis and early developments of Aitken’s
-process, Shanks transformation, the \epsilon-algorithm, and related fixed point methods.
-Numerical Algorithms, 80(1), 11-133.
+* Brezinski, C. (1996). Extrapolation algorithms and Padé approximations: a historical survey. Applied Numerical Mathematics, 20(3), 299-318.
+* Brezinski, C. (2001). Convergence acceleration during the 20th century. Numerical Analysis: Historical Developments in the 20th Century, 113-133.
+* Brezinski, C., & Redivo-Zaglia, M. (2019). The genesis and early developments of Aitken’s process, Shanks transformation, the \epsilon-algorithm, and related fixed point methods. Numerical Algorithms, 80(1), 11-133.
