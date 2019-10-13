@@ -83,6 +83,8 @@
 * [Yuya Yonezu](https://scholar.google.com/citations?user=UKA3cYgAAAAJ&hl=ja)
 ## Department of Mathematics
 * [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
+* [Mone Suginouchi](https://8card.net/p/39721196440
+)
 * Reimi Irokawa
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
 * Yoshiki Kaneko
