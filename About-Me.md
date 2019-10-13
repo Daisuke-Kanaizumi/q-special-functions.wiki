@@ -83,7 +83,9 @@
 * [Yuya Yonezu](https://scholar.google.com/citations?user=UKA3cYgAAAAJ&hl=ja)
 ## Department of Mathematics
 * [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
+* Reimi Irokawa
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
+* Yoshiki Kaneko
 ## Department of Applied Mathematics
 * [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
