@@ -15,4 +15,4 @@
 * [Go Typesetting](https://senseis.xmp.net/?GoTypesetting)
 # 和書
 * 奥村晴彦, 黒木裕介『［改訂第7版］LaTeX2e 美文書作成入門』 （技術評論社，2017年1月)
-* 坂東慶太『インストールいらずのLaTeX入門――Overleafで手軽に文書作成』（東京図書，2019年5月)
+* 坂東慶太『インストールいらずのLaTeX入門-Overleafで手軽に文書作成』（東京図書，2019年5月)
