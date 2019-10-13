@@ -40,11 +40,13 @@ I couldn't use the Newton method, Krawczyk method, interval Newton method becaus
 * Rajkovi´c, P., Stankovi´c, M., Marinkovi´c D., (2002). Mean Value Theorems in q-Calculus. Matematiˇcki Vesnik, 54(3-4), 171-178.
 * Alefeld, G. (1994). Inclusion Methods for Systems of Nonlinear Equations in: J. Herzberger (Ed.), Topics in Validated Computations, Studies in Computational Mathematics, Elsevier, Amsterdam, 7-26.
 ## Zeros of Analytic Functions
-For methods to obtain zeros of analytic functions, see Delves-Lyness method, Burniston-Siewart method, Kravanja-Cools-Haegemans (1998) and Johnson-Tucker (2009).
+For methods to obtain zeros of analytic functions, see Delves-Lyness method, Burniston-Siewart method, Ioakimidis-Anastasselou (1985), Kravanja-Cools-Haegemans (1998) and Johnson-Tucker (2009).
 
 ### References
 
 * Delves, L. M., & Lyness, J. N. (1967). A numerical method for locating the zeros of an analytic function. Mathematics of computation, 21(100), 543-560.
+* Burniston, E. E., & Siewert, C. E. (1973, January). The use of Riemann problems in solving a class of transcendental equations. In Mathematical Proceedings of the Cambridge Philosophical Society (Vol. 73, No. 1, pp. 111-118). Cambridge University Press.
+* Ioakimidis, N. I., & Anastasselou, E. G. (1985). A new, simple approach to the derivation of exact analytical formulae for the zeros of analytic functions. Applied mathematics and computation, 17(2), 123-127.
 * Kravanja, P., Cools, R., & Haegemans, A. (1998). Computing zeros of analytic mappings: A logarithmic residue approach. BIT Numerical Mathematics, 38(3), 583-596.
 * Johnson, T., & Tucker, W. (2009). Enclosing all zeros of an analytic function—A rigorous approach. Journal of Computational and Applied Mathematics, 228(1), 418-423.
 
@@ -52,6 +54,11 @@ For methods to obtain zeros of analytic functions, see Delves-Lyness method, Bur
 
 * Li, T. Y. (1983). On locating all zeros of an analytic function within a bounded domain by a revised Delves/Lyness method. SIAM Journal on Numerical Analysis, 20(4), 865-871.
 * Ioakimidis, N. I., & Anastasselou, E. G. (1985). A modification of the Delves-Lyness method for locating the zeros of analytic functions. Journal of Computational Physics, 59(3), 490-492.
+
+### Papers about Burniston-Siewart method
+
+* Anastasselou, E. G., & Ioakimidis, N. I. (1984). A generalization of the Siewert–Burniston method for the determination of zeros of analytic functions. Journal of Mathematical Physics, 25(8), 2422-2425.
+* Ioakimidis, N. I. (1985). Application of the generalized Siewert-Burniston method to locating zeros and poles of meromorphic functions. Zeitschrift für angewandte Mathematik und Physik ZAMP, 36(5), 733-742.
 
 # Importance of Computing q-Functions
 
