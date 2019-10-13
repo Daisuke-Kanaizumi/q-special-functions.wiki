@@ -1,9 +1,9 @@
 # Scientific Computing
-* [Armadillo](http://arma.sourceforge.net/)
 * [Boost C++ Libraries](http://www.boost.org/)
-* [LAPACK](http://www.netlib.org/lapack/)
 * [Ooura's Mathematical Software Packages](http://www.kurims.kyoto-u.ac.jp/~ooura/index-j.html)
-
+## Numerical Linear Algebra
+* [Armadillo](http://arma.sourceforge.net/)
+* [LAPACK](http://www.netlib.org/lapack/)
 ## Reliable Computing
 For others, check [here](http://www.cs.utep.edu/interval-comp/).
 * [Arb](http://arblib.org/) (Made by C, [zeta functions](https://www.arxiv-vanity.com/papers/1309.2877/), [hypergeometric functions](https://www.arxiv-vanity.com/papers/1606.06977/), [numerical integration](https://www.arxiv-vanity.com/papers/1802.07942/), [elliptic functions](https://www.arxiv-vanity.com/papers/1806.06725/), [dot product and matrix multiplication](https://www.arxiv-vanity.com/papers/1901.04289/) installed)
