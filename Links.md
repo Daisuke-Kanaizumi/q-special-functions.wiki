@@ -24,7 +24,14 @@
 # Physics
 * [Physics Forums](https://www.physicsforums.com/)
 * [ScienceWorld](http://scienceworld.wolfram.com/)<br>
-* [Theoretical Physics Reference](http://www.theoretical-physics.net/dev/index.html)<br>
+* [Theoretical Physics Reference](http://www.theoretical-physics.net/dev/index.html)
+# Research Groups
+* [GAMM ANLA](https://gammanla.wordpress.com/)
+* [Numerical Linear Algebra Group](https://nla-group.org/)
+* [SIAM Linear Algebra Activity Group](http://siags.siam.org/siagla/)
+## Japan
+* [日本応用数理学会 研究部会 科学技術計算と数値解析](http://scna.jsiam.org/)
+* [日本応用数理学会「行列・固有値問題の解法とその応用」研究部会](https://na.cs.tsukuba.ac.jp/mepa/)
 # Companies
 * [Maplesoft](https://www.maplesoft.com/) (developer of Maple, Canada)
 * [NAG](https://www.nag.co.uk/) (Numerical Algorithms Group, developer of NAG Library, United Kingdom)
