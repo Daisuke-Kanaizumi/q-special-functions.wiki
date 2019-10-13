@@ -24,7 +24,7 @@
 * Applied Linear Algebra and Matrix Analysis, Thomas S. Shores, Undergraduate Texts in Mathematics (2018). Springer International Publishing.
 # Determinants
 * Vein, R., & Dale, P. (2006). Determinants and their applications in mathematical physics. Springer Science & Business Media.
-#和書
+# 和書
 ## 数値線形代数
 * 仁木滉, & 河野敏行. (1998). 楽しい反復法. 共立出版.
 * 杉原正顯, 室田一雄, 線形計算の数理, 岩波書店, 2009年.
