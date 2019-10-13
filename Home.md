@@ -11,27 +11,38 @@ Previously, the Bessel function was verified by using<br>
 * Numerical Integration ([kv library](http://verifiedby.me/kv/index-e.html))
 * Asymptotic Expansion (Oishi, 2008)
 * Hypergeometric Function [(Johansson, 2015)](https://arxiv.org/abs/1606.06977)<br>
-<br>
-Rigorous computation of the q-Bessel function came from these ideas. Johansson (2015) and kv library also verified the Airy function.<br>
-
+Rigorous computation of the q-Bessel function came from these ideas. Johansson (2015) and kv library also verified the Airy function.
 ## Zeros of Bessel Functions 
 
-Three methods are known.<br>
+Three methods are known.
 * Using Newton's method to the Bessel function (see "Numerical Methods for Physicists" by A. L. Garcia)<br>
 * Using Newton's method to the ratio of Bessel functions (see "Numerical Methods for Special Functions" by Gil, Segura, Temme)<br>
 * Using iteration including \arctan(ratio of Bessel functions) (see "Numerical Methods for Special Functions" by Gil, Segura, Temme)<br>
 <br>
-Zeros of the Bessel function are applied to numerical integration (Ogata-Sugihara, Frappier-Olivier, Grozev-Rahman).<br>
+Zeros of the Bessel function are applied to numerical integration (Ogata-Sugihara, Frappier-Olivier, Grozev-Rahman).
 
+### References
+
+* Frappier, C., & Olivier, P. (1993). A quadrature formula involving zeros of Bessel functions. Mathematics of Computation, 60(201), 303-316.
+* Grozev, G. R., & Rahman, Q. I. (1995). A quadrature formula with zeros of Bessel functions as nodes. Mathematics of Computation, 64(210), 715-725.
 ## Properties of the Zeros of q-Bessel Functions (When \nu>-1)
-Hahn (1949) proved that Jackson's 2nd q-Bessel function has infinite number of zeros on the real axis. Ismail (1982) proved that all zeros of Jackson's 2nd q-Bessel function are on the real axis
- and they are simple. The same properties were proved for the Hahn-Exton q-Bessel function by Koelink-Swarttouw (1994).<br>
 
+Hahn (1949) proved that Jackson's 2nd q-Bessel function has infinite number of zeros on the real axis. Ismail (1982) proved that all zeros of Jackson's 2nd q-Bessel function are on the real axis and they are simple. The same properties were proved for the Hahn-Exton q-Bessel function by Koelink-Swarttouw (1994).
+
+### References
+
+* Ismail, M. E. (1982). Journal of Mathematical Analysis and Applications, 86(1), 1-19.
+* Koelink, H., Swarttouw, R. (1994). On the Zeros of the Hahn-Exton q-Bessel Function and Associated q-Lommel Polynomials, Journal of Mathematical Analysis and Applications, 186, 690-710.
 ## Methods to Obtain Zeros of q-Bessel Functions
-I couldn't use the Newton method, Krawczyk method, interval Newton method because I couldn't compute the derivative of the q-Bessel functions. Instead, I used the q-Krawczyk method and interval q-Newton method.<br>
-
+I couldn't use the Newton method, Krawczyk method, interval Newton method because I couldn't compute the derivative of the q-Bessel functions. Instead, I used the q-Krawczyk method and interval q-Newton method.
+### Related papers
+* Neumaier, A. (1984). An interval version of the secant method. BIT Numerical Mathematics, 24(3), 366-372.
+* Rajkovi´c, P., Stankovi´c, M., Marinkovi´c D., (2002). Mean Value Theorems in q-Calculus. Matematiˇcki Vesnik, 54(3-4), 171-178.
+* Alefeld, G. (1994). Inclusion Methods for Systems of Nonlinear Equations in: J. Herzberger (Ed.), Topics in Validated Computations, Studies in Computational Mathematics, Elsevier, Amsterdam, 7-26.
 ## Zeros of Analytic Functions
-For methods to obtain zeros of analytic functions, see Delves-Lyness method, Kravanja-Cools-Haegemans (1998) and Johnson-Tucker (2009).<br>
+For methods to obtain zeros of analytic functions, see Delves-Lyness method, Kravanja-Cools-Haegemans (1998) and Johnson-Tucker (2009).
+* Kravanja, P., Cools, R., & Haegemans, A. (1998). Computing zeros of analytic mappings: A logarithmic residue approach. BIT Numerical Mathematics, 38(3), 583-596.
+* Johnson, T., & Tucker, W. (2009). Enclosing all zeros of an analytic function—A rigorous approach. Journal of Computational and Applied Mathematics, 228(1), 418-423.
 
 # Importance of Computing q-Functions
 
