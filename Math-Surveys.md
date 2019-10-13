@@ -5,7 +5,7 @@ I used [arXiv Vanity](https://www.arxiv-vanity.com/) to convert arXiv PDF files 
 * Koekoek, R., & Swarttouw, R. F. (1996). The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. arXiv preprint math/9602214.
 * [Diekema, E., & Koornwinder, T. H. (2012). Differentiation by integration using orthogonal polynomials, a survey. Journal of Approximation Theory, 164(5), 637-667.](https://www.sciencedirect.com/science/article/pii/S0021904512000123)
 * [Ismail, M. E., & Zhang, R. (2017). A review of multivariate orthogonal polynomials. Journal of the Egyptian Mathematical Society, 25(2), 91-110.](https://www.sciencedirect.com/science/article/pii/S1110256X16300761)
-* [Orthogonal Polynomials in Mathematical Physics, from ArXiv](https://www.arxiv-vanity.com/papers/1712.03155/)
+* [Orthogonal Polynomials in Mathematical Physics, from arXiv](https://www.arxiv-vanity.com/papers/1712.03155/)
 ## Hypergeometric Series
 * [Hyperbolic Hypergeometric Functions, Fokko van de Bult](http://math.caltech.edu/~vdbult/Thesis.pdf)
 ### Basic Hypergeometric Series
