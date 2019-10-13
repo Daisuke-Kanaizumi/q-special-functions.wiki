@@ -26,12 +26,13 @@ Engineering, Springer, 2014.](http://www.springer.com/gp/book/9783642453663)
 * Lutz, M. (2013). Learning python: Powerful object-oriented programming. " O'Reilly Media, Inc.".
 * Dale, K. (2016). Data Visualization with Python and JavaScript: Scrape, Clean, Explore & Transform Your Data. " O'Reilly Media, Inc.".
 ## Interval Arithmetic
-*Mayer, G. (2017). Interval analysis: and automatic result verification (Vol. 65).
+* Mayer, G. (2017). Interval analysis: and automatic result verification (Vol. 65).
 Walter de Gruyter GmbH & Co KG.
 * Alefeld, G., & Herzberger, J., Introduction to interval computation.
 Academic Press.
 * Moore, R., Kearfott, R., & Cloud, M. (2009). Introduction to interval analysis
 (Vol. 110). SIAM.
+* Neumaier, A. (1990). Interval methods for systems of equations (Vol. 37). Cambridge University Press.
 # 和書
 ## 数値解析
 * 森正武：「数値解析」（第2版）、共立出版(共立数学講座)、ISBN 978-4320017016（2002年2月1日）
