@@ -9,6 +9,7 @@
 * [計算機援用証明と精度保証付き数値計算](http://www.math.twcu.ac.jp/ogita/lec/u-tokyo2016/ogita01.pdf)
 # Numerical Integration
 * Gautschi, W. (1981). A survey of Gauss-Christoffel quadrature formulae. In EB Christoffel (pp. 72-147). Birkhäuser, Basel.
+* Ioakimidis, N. I. (1987). Quadrature methods for the determination of zeros of transcendental functions-a review. In Numerical Integration (pp. 61-82). Springer, Dordrecht.
 * Gander, W., & Gautschi, W. (2000). Adaptive quadrature—revisited. BIT Numerical Mathematics, 40(1), 84-101.
 * Notaris, S. E. (2016). Gauss–Kronrod quadrature formulae–a survey of fifty years of research. Electron. Trans. Numer. Anal, 45, 371-404.
 ## DAE
