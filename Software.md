@@ -2,7 +2,7 @@
 * [Boost C++ Libraries](http://www.boost.org/)
 
 ## Reliable Computing
-* [Arb](http://arblib.org/) (Made by C, [zeta function](https://www.arxiv-vanity.com/papers/1309.2877/), [hypergeometric function](https://www.arxiv-vanity.com/papers/1606.06977/) installed)
+* [Arb](http://arblib.org/) (Made by C, [zeta functions](https://www.arxiv-vanity.com/papers/1309.2877/), [hypergeometric functions](https://www.arxiv-vanity.com/papers/1606.06977/), [numerical integration](https://www.arxiv-vanity.com/papers/1802.07942/), [elliptic functions](https://www.arxiv-vanity.com/papers/1806.06725/) installed)
 * [kv library](http://verifiedby.me/kv/index-e.html) (Made by C++, [ODE Solver](http://verifiedby.me/adiary/pub/kashi/image/adiary/2018/seminar-ode.pdf) Installed)
 * [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/) (Made by MATLAB/GNU Octave, [Version 9](http://verifiedby.me/adiary/051), [Version 11](http://verifiedby.me/adiary/0133))
 * [LILIB](https://ja.osdn.net/users/m-nozomu/pf/LILIB/wiki/FrontPage)-([Paper](https://core.ac.uk/download/pdf/147691382.pdf))
