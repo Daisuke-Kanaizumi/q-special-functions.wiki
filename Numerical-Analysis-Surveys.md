@@ -19,6 +19,11 @@
 * [Numerical Linear Algebra in the UK: From Cayley to Exascale Computing](https://www.maths.manchester.ac.uk/~higham/talks/enumath11.pdf)
 * [Numerical Linear Algebra Routines for Emerging Computer Architectures](https://nlagrouporg.files.wordpress.com/2019/06/anla19_zounon.pdf)
 * [Advances in high accuracy matrix computations](https://nlagrouporg.files.wordpress.com/2019/06/anla19_drmac.pdf)
+### Function of Matrices
+* [Computation of matrix gamma function](https://nlagrouporg.files.wordpress.com/2019/06/anla19_cardoso.pdf)
+* [The Matrix Logarithm: from Theory to Computation](https://www.maths.manchester.ac.uk/~higham/talks/napier_log14.pdf)
+* [Functions of a Matrix: Theory, Applications and Computation](https://www.maths.manchester.ac.uk/~higham/talks/fun11.pdf)
+* [How and How Not to Compute the Exponential of a Matrix](https://www.maths.manchester.ac.uk/~higham/talks/exp10.pdf)
 ### 和文
 * [連立一次方程式の数値解に対する精度保証付き数値計算法](http://www.sr3.t.u-tokyo.ac.jp/jsiam/slides/aminamihata.pdf)
 * [事前誤差評価を用いた線形計算の精度保証–誤差解析から大規模計算まで–](http://www.sr3.t.u-tokyo.ac.jp/jsiam/slides/2015/morikura_20151224_ver1.1.pdf)
