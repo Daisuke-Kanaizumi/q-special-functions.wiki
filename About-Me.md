@@ -52,10 +52,12 @@
 * [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
 ## 2019
+* [Prof. Sugihara Memorial](http://www.sr3.t.u-tokyo.ac.jp/matsuo/documents/NAdanwa2019/)
+### March
 * [JSIAM Student Presentation Section 2019 at the University of Tsukuba](http://wakate.jsiam.org/index.php?%E7%AC%AC4%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
 * [早稲田大学数学若手異分野交流会](https://sites.google.com/site/wasedawakateibunya/)
 * [すうりすと](http://suuri.st/)
-* [Prof. Sugihara Memorial](http://www.sr3.t.u-tokyo.ac.jp/matsuo/documents/NAdanwa2019/)
+### September
 * [JSIAM 2019 Annual Meeting at the University of Tokyo](https://annual2019.jsiam.org/)
 * IPSJ 171st HPC section at the National Institute of Informatics
 # People Who I Know & Met Before (Japan)
