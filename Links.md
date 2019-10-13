@@ -77,5 +77,6 @@
 * [Trivago](https://www.trivago.com/?)
 * [Unsplash](https://unsplash.com/)
 # Social Innovation
-* [VIA Programs](https://viaprograms.org/)
 * [d.school](https://dschool.stanford.edu/)
+* [OpenIDEO](https://www.openideo.com/)
+* [VIA Programs](https://viaprograms.org/)
