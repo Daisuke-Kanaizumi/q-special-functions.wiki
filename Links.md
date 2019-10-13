@@ -39,11 +39,16 @@
 * [Universal Technical Systems](https://www.uts.com/)　(developer of TK Solver)
 * [Wolfram Research](https://www.wolfram.com/) (developer of Mathematica)
 ## Japan
+### Global
 * [CASIO](https://www.casio.com/home) (developer of [Keisan Online Calculator](https://keisan.casio.jp/))
 * [FUJITSU](https://www.fujitsu.com/global/) (developer of SSLII: Scientific Subroutine Library II)
 * [HITACHI](https://www.hitachi.com/) (developer of [MSL2 and MATRIX/W](http://www.hitachi.co.jp/Prod/comp/soft1/HPC/info/lineup/lib.html))
 * [NEC](https://www.nec.com/en/global/office/index.html) (developer of [NumericFactory](https://jpn.nec.com/solution/hpc/library/nf/index.html))
 * [NTT DATA Mathematical Systems Inc.](https://www.msi.co.jp/english/) (developer of [Numerical Optimizer](https://www.msi.co.jp/nuopt/))
+### Domestic
+* [科学計算総合研究所/RICOS](https://www.ricos.co.jp/)
+* [さくらアカデミア](http://www.sakuraacademia.jp/)
+* [とめ研究所](https://www.tome.jp/)
 # Go
 * [Brugo](http://brugo.be/)<br>
 * [Go4Go](https://www.go4go.net/go/)<br>
