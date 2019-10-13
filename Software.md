@@ -1,6 +1,7 @@
 # Scientific Computing
 * [Armadillo](http://arma.sourceforge.net/)
 * [Boost C++ Libraries](http://www.boost.org/)
+* [LAPACK](http://www.netlib.org/lapack/)
 * [Ooura's Mathematical Software Packages](http://www.kurims.kyoto-u.ac.jp/~ooura/index-j.html)
 
 ## Reliable Computing
