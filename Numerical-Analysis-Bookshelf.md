@@ -13,6 +13,12 @@
 ## Computing Mathematical Functions
 * [A. Gil, J. Segura, N. M. Temme, Numerical Methods for Special Functions, Society for Industrial and Applied Mathematics, 2007.](http://epubs.siam.org/doi/book/10.1137/1.9780898717822)
 * Muller, J. M. (2006). Elementary functions. Birkhũser Boston.
+# Programming Books
+* Knuth, D. E. (1997). The art of computer programming. Pearson Education.
+* Press, W. H., Teukolsky, S. A., Vetterling, W. T., & Flannery, B. P. (1992). Numerical recipes in C++. The art of scientific computing.
+## Texts about Julia
+* Bezanson, J., Edelman, A., Karpinski, S., & Shah, V. B. (2017). Julia: A fresh approach to numerical computing. SIAM Review, 59(1), 65-98.
+* Nagar, S. (2017). Beginning Julia Programming. Apress, Berkeley, CA.
 ## Texts about MATLAB
 * G. I. Hargreaves, Interval analysis in MATLAB. Numerical Analysis Report 418, University of Manchester, 2002.<br>
 * [C. Moler, Numerical Computing with MATLAB, Society for Industrial and Applied Mathematics, 2004.](http://epubs.siam.org/doi/book/10.1137/1.9780898717952)
