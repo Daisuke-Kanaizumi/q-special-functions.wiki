@@ -80,6 +80,6 @@ See Sokal (2002) or Gabutti-Allasia (2008) for details of the algorithm.<br>
 ### Further Reading
 
 * Zhang, R. (2008). Plancherel-Rotach Asymptotics for Certain Basic Hypergeometric Series, Advances in Mathematics 217, 1588-1613.
-* Zhang, R. (2008). On asymptotics of q-Gamma functions. Journal of Mathematical Analysis and Applications, 339(2), 1313-1321.
+* Zhang, R. (2008). On asymptotics of q-Gamma functions. Journal of Mathematical Analysis and Applications, 339(2), 1313-1321. ([arXiv Version](https://www.arxiv-vanity.com/papers/0705.2802/))
 # DE formula
 DE (Double Exponential) formula is a trapezoidal integration formula combined with DE variable transformation, and it works to compute infinite interval integration. It was proposed by Takahashi-Mori (1974). This method is also used in the Mathematica function **NIntegrate**, and verification of some special functions such as gamma function and modified bessel function (Yamanaka-Okayama-Oishi). For more details, see [tanh-sinh quadrature](https://en.wikipedia.org/wiki/Tanh-sinh_quadrature).
