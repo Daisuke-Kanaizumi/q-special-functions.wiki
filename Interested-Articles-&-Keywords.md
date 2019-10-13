@@ -40,23 +40,20 @@ q Combinatorics, A new view<br>
 <br>
 Exponential integrator<br>
 <br>
-[New rigorous numerical integration in Arb](http://fredrikj.net/blog/2017/11/new-rigorous-numerical-integration-in-arb/)<br>
-<br>
+[New rigorous numerical integration in Arb](http://fredrikj.net/blog/2017/11/new-rigorous-numerical-integration-in-arb/)
 [Programming for Computation](http://hplgit.github.io/prog4comp/doc/pub/._p4c-bootstrap-Python001.html#___sec0)<br>
 ### Keywords
-Binary Splitting<br>
-Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)<br>
-Asymptotics (Watson lemma, Mellin transform, WKB method, Plancherel Rotach Asymptotics)<br>
-Schottky-Klein prime function (a function similar to the q-Pochhammer symbol, it appears in computational approaches to Riemann surfaces.)<br>
+* Binary Splitting
+* Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)
+* Asymptotics (Watson lemma, Mellin transform, WKB method, Plancherel Rotach Asymptotics)
+* Schottky-Klein prime function (a function similar to the q-Pochhammer symbol, it appears in computational approaches to Riemann surfaces.)
 ### Iterative Methods
-[Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)<br>
-<br>
-[Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))<br>
-<br>
-[Krawczyk method for solving systems of equations ](https://www-sop.inria.fr/coprin/logiciels/ALIAS/ALIAS-C++/node76.html) (modified versions do exist)<br>
+* [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)
+* [Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))
+* [Krawczyk method for solving systems of equations ](https://www-sop.inria.fr/coprin/logiciels/ALIAS/ALIAS-C++/node76.html) (modified versions do exist)
 ## Writing
-[Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)<br>
+* [Manual for authors of mathematical papers](http://www.ams.org/journals/bull/1962-68-05/S0002-9904-1962-10764-2/home.html)
 ## Keywords About Design
-Policy Based Design<br>
-Polymorphism<br>
-Strategy Pattern
+* Policy Based Design
+* Polymorphism
+* Strategy Pattern
