@@ -1,0 +1,32 @@
+# Validated Numerics
+* Alefeld, G., & Mayer, G. (2000). Interval analysis: theory and applications. Journal of computational and applied mathematics, 121(1-2), 421-464.
+* Hargreaves, G. I. (2002). Interval analysis in MATLAB. Numerical Algorithms, (2009.1).
+* Rump, S. M. (2010). Verification methods: Rigorous results using floating-point arithmetic. Acta Numerica, 19, 287-449.
+* [精度保証ノート](http://nalab.mind.meiji.ac.jp/~mk/labo/text/IA/)
+# Numerical Integration
+* Gautschi, W. (1981). A survey of Gauss-Christoffel quadrature formulae. In EB Christoffel (pp. 72-147). Birkhäuser, Basel.
+* Gander, W., & Gautschi, W. (2000). Adaptive quadrature—revisited. BIT Numerical Mathematics, 40(1), 84-101.
+* Notaris, S. E. (2016). Gauss–Kronrod quadrature formulae–a survey of fifty years of research. Electron. Trans. Numer. Anal, 45, 371-404.
+# Numerical Linear Algebra
+* Varga, R. S. (1976). M-matrix theory and recent results in numerical linear algebra. In Sparse Matrix Computations (pp. 375-387). Academic Press.
+* Moler, C., & Van Loan, C. (1978). Nineteen dubious ways to compute the exponential of a matrix. SIAM Review, 20(4), 801-836.
+* A survey of condition number estimation for triangular matrices, NJ Higham - SIAM Review, 1987.
+* Moler, C., & Van Loan, C. (2003). Nineteen dubious ways to compute the exponential of a matrix, twenty-five years later. SIAM Review, 45(1), 3-49.
+* The scaling and squaring method for the matrix exponential revisited, NJ Higham - SIAM Journal on Matrix Analysis and Applications, 2005.
+* NLEVP: A collection of nonlinear eigenvalue problems, T Betcke, NJ Higham, V Mehrmann, C Schröder et al. - ACM Transactions on Mathematical Software (TOMS), 2013.
+## Slides
+* [Bringing New Algorithms in Numerical Linear Algebra to Industry](https://www.maths.manchester.ac.uk/~higham/talks/hartree13.pdf)
+* [Numerical Linear Algebra in the UK: From Cayley to Exascale Computing](https://www.maths.manchester.ac.uk/~higham/talks/enumath11.pdf)
+* [Numerical Linear Algebra Routines for Emerging Computer Architectures](https://nlagrouporg.files.wordpress.com/2019/06/anla19_zounon.pdf)
+* [Advances in high accuracy matrix computations](https://nlagrouporg.files.wordpress.com/2019/06/anla19_drmac.pdf)
+### 和文
+* [連立一次方程式の数値解に対する精度保証付き数値計算法](http://www.sr3.t.u-tokyo.ac.jp/jsiam/slides/aminamihata.pdf)
+* [事前誤差評価を用いた線形計算の精度保証–誤差解析から大規模計算まで–](http://www.sr3.t.u-tokyo.ac.jp/jsiam/slides/2015/morikura_20151224_ver1.1.pdf)
+* [行列の固有値問題](http://nalab.mind.meiji.ac.jp/~mk/labo/text/eigenvalues/)
+* [連立1次方程式 II,—反復法—](http://nalab.mind.meiji.ac.jp/~mk/labo/text/linear-eq-2.pdf)
+* [連立1次方程式 III —自分が使うための線型代数—](http://nalab.mind.meiji.ac.jp/~mk/labo/text/linear-eq-3.pdf)
+# Convergence Acceleration
+* [Acceleration Methods for Slowly Convergent Sequences and their Applications, January 1993](https://www.cis.twcu.ac.jp/~osada/thesis_osada.pdf)
+* Brezinski, C., & Redivo-Zaglia, M. (2019). The genesis and early developments of Aitken’s
+process, Shanks transformation, the \epsilon-algorithm, and related fixed point methods.
+Numerical Algorithms, 80(1), 11-133.
