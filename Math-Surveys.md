@@ -3,6 +3,7 @@ I used [arXiv Vanity](https://www.arxiv-vanity.com/) to convert arXiv PDF files 
 # Special Functions
 ## Orthogonal Polynomials
 * Koekoek, R., & Swarttouw, R. F. (1996). The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. arXiv preprint math/9602214.
+* Gautschi, W. (1996). Orthogonal polynomials: applications and computation. Acta Numerica, 5, 45-119.
 * [Diekema, E., & Koornwinder, T. H. (2012). Differentiation by integration using orthogonal polynomials, a survey. Journal of Approximation Theory, 164(5), 637-667.](https://www.sciencedirect.com/science/article/pii/S0021904512000123)
 * [Ismail, M. E., & Zhang, R. (2017). A review of multivariate orthogonal polynomials. Journal of the Egyptian Mathematical Society, 25(2), 91-110.](https://www.sciencedirect.com/science/article/pii/S1110256X16300761)
 * [Orthogonal Polynomials in Mathematical Physics, from arXiv](https://www.arxiv-vanity.com/papers/1712.03155/)
