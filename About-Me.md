@@ -75,6 +75,7 @@
 * [Hariz Zain](https://scholar.google.com/citations?user=2hjp1TcAAAAJ&hl=en)
 * [Joey Zhouyuan Li](https://scholar.google.com/citations?user=6e3OuW8AAAAJ&hl=en)
 * [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
+* [Polim Chan](https://www.researchgate.net/profile/Polim_Chan)
 * [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
 * [Yi Zhang](https://www.linkedin.com/in/yizhang425/) from VIA Programs
 # People Who I Know & Met Before (Waseda Faculty/Alumni)
