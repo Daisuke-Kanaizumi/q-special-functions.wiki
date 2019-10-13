@@ -67,9 +67,13 @@
 * [Booking.com](https://www.booking.com)
 * [Convertio](https://convertio.co/)
 * [Doodle](https://doodle.com/)
+* [Hotels.com](https://www.hotels.com/)
 * [HTML to PDF](http://html2pdf.com/)
 * [Online Converter](https://www.online-convert.com/)
+* [photobucket](https://photobucket.com/)
+* [pixlr](https://pixlr.com/x/)
 * [Scrapbox](https://scrapbox.io)
+* [sumopaint](https://www.sumopaint.com/home/)
 * [Trivago](https://www.trivago.com/?)
 * [Unsplash](https://unsplash.com/)
 # Social Innovation
