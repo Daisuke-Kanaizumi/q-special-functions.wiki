@@ -24,8 +24,11 @@
 * Korenev, B. G. (2002). Bessel functions and their applications. CRC Press.
 * Bowman, F. (2012). Introduction to Bessel functions. Courier Corporation.
 * Luke, Y. L. (2014). Integrals of Bessel functions. Courier Corporation.
-### Lecture notes about orthogonal polynomials
-* R. Sasaki, Lecture Note: Department of Physics, Kitasato University, November 15,16 2017: Simplest Quantum Mechanics
-* Koekoek, R., & Swarttouw, R. F. (1996). The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. arXiv preprint math/9602214.
-* Chan, C. T., Mironov, A., Morozov, A., & Sleptsov, A. (2018). Orthogonal Polynomials in Mathematical Physics. Reviews in Mathematical Physics, 30(06), 1840005.
+### Literature about orthogonal polynomials
 * Askey, R. (1975). Orthogonal polynomials and special functions. SIAM.
+* Koekoek, R., & Swarttouw, R. F. (1996). The Askey-scheme of hypergeometric orthogonal polynomials and its q-analogue. arXiv preprint math/9602214.
+* Koelink, E., & Van Assche, W. (Eds.). (2003). Orthogonal polynomials and special functions: Leuven 2002. Springer.
+* Walter Gautschi, Orthogonal polynomials: computation and approximation, Oxford University Press, Oxford, 2004.
+* Walter Gautschi, Orthogonal polynomials in MATLAB: exercises and solutions, SIAM, Philadelphia, 2016.
+* R. Sasaki, Lecture Note: Department of Physics, Kitasato University, November 15,16 2017: Simplest Quantum Mechanics.
+* Chan, C. T., Mironov, A., Morozov, A., & Sleptsov, A. (2018). Orthogonal Polynomials in Mathematical Physics. Reviews in Mathematical Physics, 30(06), 1840005.
