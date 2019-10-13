@@ -17,6 +17,14 @@
 * A Survey of the Matrix Exponential Formulae with Some Applications (2016), Baoying Zheng, Lin Zhang, Minhyung Cho, and Junde Wu. J. Math. Study Vol. 49, No. 4, pp. 393-428.
 * Moler, C., & Van Loan, C. (1978). Nineteen dubious ways to compute the exponential of a matrix. SIAM Review, 20(4), 801-836.
 * Moler, C., & Van Loan, C. (2003). Nineteen dubious ways to compute the exponential of a matrix, twenty-five years later. SIAM Review, 45(1), 3-49.
+## Slides
+* [Computation of matrix gamma function](https://nlagrouporg.files.wordpress.com/2019/06/anla19_cardoso.pdf)
+* [Matrix Functions and their Sensitivity](https://www.maths.manchester.ac.uk/~higham/talks/gautschi18.pdf)
+* [The Matrix Logarithm: from Theory to Computation](https://www.maths.manchester.ac.uk/~higham/talks/napier_log14.pdf)
+* [Functions of a Matrix: Theory, Applications and Computation](https://www.maths.manchester.ac.uk/~higham/talks/fun11.pdf)
+* [Challenges in Multivalued Matrix Functions](https://www.maths.manchester.ac.uk/~higham/talks/fun17.pdf)
+* [How and How Not to Compute the Exponential of a Matrix](https://www.maths.manchester.ac.uk/~higham/talks/exp10.pdf)
+* [Charlie Van Loan and the Matrix Exponential](https://www.maths.manchester.ac.uk/~higham/talks/an16_cvl.pdf)
 # Matrix Analysis
 * Horn, R. A., & Johnson, C. R. (2012). Matrix analysis. Cambridge University Press.
 * Bellman, R. (1997). Introduction to matrix analysis. SIAM.Meyer, C. D. (2000). Matrix analysis and applied linear algebra. SIAM.
