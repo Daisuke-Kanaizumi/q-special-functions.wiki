@@ -21,9 +21,11 @@
 * Ioakimidis, N. I. (1987). Quadrature methods for the determination of zeros of transcendental functions-a review. In Numerical Integration (pp. 61-82). Springer, Dordrecht.
 * Gander, W., & Gautschi, W. (2000). Adaptive quadrature—revisited. BIT Numerical Mathematics, 40(1), 84-101.
 * Notaris, S. E. (2016). Gauss–Kronrod quadrature formulae–a survey of fifty years of research. Electron. Trans. Numer. Anal, 45, 371-404.
-## DAE
+## ODE
+* Butcher, J. C. (2000). Numerical methods for ordinary differential equations in the 20th century. Journal of Computational and Applied Mathematics, 125(1-2), 1-29.
+### DAE
 * Marz, R. (1992). Numerical methods for differential algebraic equations. Acta Numerica, 1, 141-198.
-## DDE
+### DDE
 * Zennaro, M. (1995). Delay differential equations: theory and numerics. Theory and numerics of ordinary and partial differential equations, 291-333.
 # Numerical Linear Algebra
 * Varga, R. S. (1976). M-matrix theory and recent results in numerical linear algebra. In Sparse Matrix Computations (pp. 375-387). Academic Press.
