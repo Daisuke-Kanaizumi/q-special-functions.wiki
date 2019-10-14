@@ -29,7 +29,7 @@
 * ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, People's Republic of China
 ## Educational Experience
 * Analytic Mechanics (1 semester)
-* Mathematics of Simulation (1 semester)
+* Mathematics of Simulation (MATLAB class, 1 semester)
 * Math Q&A ＠Waseda (1.5 years)
 * Math & English tutor at an online prep school (2 years)
 # Travel Experience
