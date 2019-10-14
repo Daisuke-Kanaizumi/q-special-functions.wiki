@@ -45,7 +45,7 @@
 ### March
 * [JSIAM Student Presentation Section 2017 at the University of Tokyo](http://wakate.jsiam.org/index.php?%E7%AC%AC2%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
 * JSIAM 2017 at the University of Electro-Communications
-* [International seminar for industrial and applied mathematics](https://www2.jsiam.org/seminar20170310)
+* [International Seminar for Industrial and Applied Mathematics](https://www2.jsiam.org/seminar20170310)
 ### September
 * [RIMS 2017 @ Kyoto University (2017, September)](https://sites.google.com/view/rimsintegrablesystems2017/)
 * JSIAM 2017 Annual Meeting-[Conference Report](https://jom.jsiam.org/?article=G1709B)
@@ -54,6 +54,7 @@
 ### November
 * [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
 * [Lectures on The Riemann-Hilbert method](http://www.f.waseda.jp/martin/conf/2017SGlectures3.html)
+* 第14回早稲田大学数学・応用数理談話会
 * UTNAS #092 By [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 ### December
 * [Wolfram Conference JIKEI](https://www.wolfram.com/events/wolfram-conference-japan/2017/)
