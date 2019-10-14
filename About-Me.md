@@ -132,6 +132,7 @@
 * [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
 * [Naoya Yamanaka](https://nrid.nii.ac.jp/ja/nrid/1000090548877/)
+* Ryo Kobayashi
 * [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
 * [Shinya Miyajima](https://nrid.nii.ac.jp/ja/nrid/1000020367072/)
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
