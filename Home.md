@@ -74,6 +74,7 @@ q-analogs are defined for various mathematical objects (such as special function
 Mathematica is capable to compute [q-Pochhammer symbols](http://reference.wolfram.com/language/ref/QPochhammer.html), [q-gamma function](http://reference.wolfram.com/language/ref/QGamma.html) and the [q-hypergeometric function](http://reference.wolfram.com/language/ref/QHypergeometricPFQ.html) since version 7 (2008). A visualization of the q-Pochhammer symbol by Mathematica can be seen by [here](https://www.wolfram.com/mathematica/newin7/content/NewCategoriesOfSpecialFunctions/VisualizeQPochhammer.html).<br>
 
 ## Computational Methods for the Infinite q-Pochhammer Symbol
+<img src="https://latex.codecogs.com/gif.latex?$$(a;q)_n:=\prod_{k=0}^{n-1}(1-aq^k),&space;\&space;(a;q)_{\infty}:=\lim_{n\to\infty}(a;q)_n.$$"/><br>
 See Sokal (2002) or Gabutti-Allasia (2008) for details of the algorithm.<br>
 * Gabutti, B., & Allasia, G. (2008). Evaluation of q-gamma function and q-analogues by iterative algorithms. Numerical Algorithms, 49(1-4), 159.
 
