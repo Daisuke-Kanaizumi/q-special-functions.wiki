@@ -1,5 +1,9 @@
 # Biography
 * Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) and others @ Department of Pure and Applied Mathematics (2019, March)
+## Related Links
+* [LinkedIn](https://www.linkedin.com/in/daisuke-kanaizumi-70b95015a/)
+* [ResearchGate](https://www.researchgate.net/profile/Daisuke_Kanaizumi)
+* [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
 ## Research Interest
 * Numerical Analysis
 * Validated Numerics
