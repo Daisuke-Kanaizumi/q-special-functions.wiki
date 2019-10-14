@@ -16,7 +16,7 @@
 * Japan Statistical Society Certificate Grade 2 (2015, November)
 * Sudoku Certificate/数独1級 (2019, April)
 ## Awards
-* Seijo H.S. Honor Prize/成城高等学校優等賞 (2010)
+* Seijo H.S. Honor Prize/成城高等学校優等賞 (2011, March)
 ## Foreign Experience
 * VIA ESI (Exploring Social Innovation, VIA Programs) 2014 @ San Francisco, United States
 * ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, People's Republic of China
@@ -27,7 +27,7 @@
 * Math & English tutor at an online prep school (2 years)
 # Travel Experience
 ## 2016
-* [2016 Kanto Dynamical Systems Seminar](http://www.math.keio.ac.jp/~hiroki/seminar2016.html)-Attended for Warwick Tucker's Talk
+* [2016 Kanto Dynamical Systems Seminar](http://www.math.keio.ac.jp/~hiroki/seminar2016.html)-Attended for [Warwick Tucker's](https://scholar.google.com/citations?user=FkRZq_4AAAAJ&hl=sv) Talk
 ## 2017
 * [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
 * [NAS 2017](http://www.nas.sr3.t.u-tokyo.ac.jp/2017/)-Poster Presentation
