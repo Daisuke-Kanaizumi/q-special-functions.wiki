@@ -9,7 +9,7 @@
 * [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
 ## Research Interest
 * Numerical Analysis
-* Validated Numerics
+* [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics)
 * Special Functions (Function of matrices, orthogonal polynomials, and basic/elliptic hypergeometric series)
 * Quantum Calculus (q-Calculus)
 * Complex Analysis
