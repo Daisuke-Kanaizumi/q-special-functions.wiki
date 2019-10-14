@@ -49,6 +49,7 @@
 ### September
 * [RIMS 2017 @ Kyoto University (2017, September)](https://sites.google.com/view/rimsintegrablesystems2017/)
 * JSIAM 2017 Annual Meeting-[Conference Report](https://jom.jsiam.org/?article=G1709B)
+* [2nd Applied Integrable Systems Youth Seminar](https://sites.google.com/site/seminarsyrais/home/seminar02)
 * JST Open Problem Section
 ### November
 * [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
@@ -61,6 +62,7 @@
 * [JSIAM Seminar 2017](http://www.oishi.info.waseda.ac.jp/seminar/jsiam_seminar_2017.html)
 ## 2018
 * [JMUG](http://mathusers.jp/index.php?action=journal_view_main_detail&block_id=37&p_id=147&nc_session=e1b75b92dfc90dd6feaad5ebeb27ef17)
+* [3rd Applied Integrable Systems Youth Seminar](https://sites.google.com/site/seminarsyrais/home/seminar03)
 * [SIAM PP 2018](https://archive.siam.org/meetings/pp18/)-Event Assistant
 * [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
