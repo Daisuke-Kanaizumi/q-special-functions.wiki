@@ -45,6 +45,7 @@
 * [Straits Times](https://www.straitstimes.com/global)
 ## Science
 * [Discovery](https://www.discovery.com/)
+* [MIT Technology Review](https://www.technologyreview.com/)
 * [National Geographic](https://www.nationalgeographic.com/)
 * [Physics Today](https://physicstoday.scitation.org/journal/pto)
 * [Scientific American](https://www.scientificamerican.com/)
