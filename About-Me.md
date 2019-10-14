@@ -61,12 +61,15 @@
 * [CAM 2017](http://mathsoc.jp/section/appliedmath/CAM/2017/index.html)
 * [JSIAM Seminar 2017](http://www.oishi.info.waseda.ac.jp/seminar/jsiam_seminar_2017.html)
 ## 2018
+* [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
+### January
 * [JMUG](http://mathusers.jp/index.php?action=journal_view_main_detail&block_id=37&p_id=147&nc_session=e1b75b92dfc90dd6feaad5ebeb27ef17)
+* [すうりすと](http://suuri.st/)-By Kazushige Endo
+### March
 * [3rd Applied Integrable Systems Youth Seminar](https://sites.google.com/site/seminarsyrais/home/seminar03)
 * [Waseda Research Institute for Science and Engineering Institute for Mathematical Science Kickoff Meeting](http://www.ims.sci.waseda.ac.jp/imgs_events/20180306_Kickoff.pdf)-[Nicholas Higham's Talk](https://www.maths.manchester.ac.uk/~higham/talks/waseda18.pdf)
 * [SIAM PP 2018](https://archive.siam.org/meetings/pp18/)-Event Assistant
 * [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
-* [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
 ## 2019
 * [Prof. Sugihara Memorial at the University of Tokyo](http://www.sr3.t.u-tokyo.ac.jp/matsuo/documents/NAdanwa2019/)
 ### March
@@ -76,6 +79,7 @@
 ### September
 * [JSIAM 2019 Annual Meeting at the University of Tokyo](https://annual2019.jsiam.org/)
 * [IPSJ](http://www.ipsj.or.jp/) 171st HPC section at the National Institute of Informatics
+* UTNAS #116
 # People Who I Know & Met Before (Japan)
 * [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
 * [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
