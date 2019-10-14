@@ -39,6 +39,7 @@
 * [Satoshi Tsujimoto's](https://nrid.nii.ac.jp/nrid/1000060287977/) Intensive Course
 * [Hayato Chiba's](https://nrid.nii.ac.jp/ja/nrid/1000070571793/) Painleve Equations Intensive Course at the University of Tokyo
 * Discrete Painleve Equations Seminar at the University of Tokyo
+* 東京理科大学理工学部数学科談話会 (高安先生の講演)
 ## 2017
 * [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
 * [NAS 2017](http://www.nas.sr3.t.u-tokyo.ac.jp/2017/)-Poster Presentation
@@ -55,7 +56,7 @@
 ### November
 * [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
 * [Lectures on The Riemann-Hilbert method](http://www.f.waseda.jp/martin/conf/2017SGlectures3.html)
-* 第14回早稲田大学数学・応用数理談話会
+* 第14回早稲田大学数学・応用数理談話会 (千葉先生の講演)
 * UTNAS #092 By [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 ### December
 * [Wolfram Conference JIKEI](https://www.wolfram.com/events/wolfram-conference-japan/2017/)
