@@ -65,6 +65,7 @@
 * UTNAS #104 By [Yuji Nakatsukasa](https://scholar.google.com/citations?user=Ao3aPU0AAAAJ&hl=ja)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
 ### January
+* [Rikkyo Mathematical Physics Seminar](https://sites.google.com/a/rikkyo.ac.jp/mathphys/seminar_archive_2017)
 * [JMUG](http://mathusers.jp/index.php?action=journal_view_main_detail&block_id=37&p_id=147&nc_session=e1b75b92dfc90dd6feaad5ebeb27ef17)
 * [すうりすと](http://suuri.st/)-By Kazushige Endo
 ### March
