@@ -54,6 +54,7 @@
 ### November
 * [RIAM 2017](https://sites.google.com/site/riamnonlinearwavemeeting2017/)
 * [Lectures on The Riemann-Hilbert method](http://www.f.waseda.jp/martin/conf/2017SGlectures3.html)
+* UTNAS #092 By [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 ### December
 * [Wolfram Conference JIKEI](https://www.wolfram.com/events/wolfram-conference-japan/2017/)
 * [Differential Geometry and Differential Equations:the influence of Mirror Symmetry and Physics](http://www.f.waseda.jp/martin/conf/2017DGDE.html)
@@ -61,7 +62,7 @@
 * [CAM 2017](http://mathsoc.jp/section/appliedmath/CAM/2017/index.html)
 * [JSIAM Seminar 2017](http://www.oishi.info.waseda.ac.jp/seminar/jsiam_seminar_2017.html)
 ## 2018
-* UTNAS #104 By Yuji Nakatsukasa
+* UTNAS #104 By [Yuji Nakatsukasa](https://scholar.google.com/citations?user=Ao3aPU0AAAAJ&hl=ja)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
 ### January
 * [JMUG](http://mathusers.jp/index.php?action=journal_view_main_detail&block_id=37&p_id=147&nc_session=e1b75b92dfc90dd6feaad5ebeb27ef17)
