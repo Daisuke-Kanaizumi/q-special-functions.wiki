@@ -1,5 +1,6 @@
 This page is about Jackson's 2nd q-Bessel function and the Hahn-Exton q-Bessel function.
 # Definitions
+<img src="https://latex.codecogs.com/gif.latex?$$_r\phi_s(\alpha_1,\cdots,\alpha_r;\beta_1,\cdots,\beta_s;q,z):=\displaystyle\sum_{n=0}^{\infty}\frac{\displaystyle\prod_{i=1}^r(\alpha_i;q)_n&space;\left[(-1)^n&space;q^{\binom{n}{2}}\right]^{1&plus;s-r}z^n}{\displaystyle\prod_{j=1}^s(\beta_j;q)_n&space;(q;q)_n}.$$"/><br>
 <img src="https://latex.codecogs.com/gif.latex?$$J_{\nu}^{(2)}(x;q):=\frac{(q^{\nu&plus;1};q)_\infty}{(q;q)_\infty}\left(\frac{x}{2}\right)^{\nu}&space;\&space;_0\phi_1\left(-;q^{\nu&plus;1},q,-\frac{q^{\nu&plus;1}x^2}{4}\right),&space;\quad&space;x\in\mathbb{C},$$" /><br>
 <img src="https://latex.codecogs.com/gif.latex?$$J_{\nu}^{(3)}(x;q):=\frac{(q^{\nu&plus;1};q)_\infty}{(q;q)_\infty}x^{\nu}&space;\&space;_1\phi_1(0;q^{\nu&plus;1},q,q&space;x^2),&space;\quad&space;x\in\mathbb{C}.$$" />
 # Integral Representations
