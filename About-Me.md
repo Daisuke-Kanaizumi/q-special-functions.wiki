@@ -5,6 +5,7 @@
 * [LinkedIn](https://www.linkedin.com/in/daisuke-kanaizumi-70b95015a/)
 * [Mendeley](https://www.mendeley.com/profiles/daisuke-kanaizumi/)
 * [ResearchGate](https://www.researchgate.net/profile/Daisuke_Kanaizumi)
+* [SlideShare](https://www.slideshare.net/DaisukeKanaizumi)
 * [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
 ## Research Interest
 * Numerical Analysis
