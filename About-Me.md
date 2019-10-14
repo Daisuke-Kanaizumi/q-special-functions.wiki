@@ -115,6 +115,7 @@
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
 * [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
+* [Makoto Mizuguchi](https://nrid.nii.ac.jp/ja/nrid/1000090801241/)
 * [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
 * [Naoya Yamanaka](https://nrid.nii.ac.jp/ja/nrid/1000090548877/)
