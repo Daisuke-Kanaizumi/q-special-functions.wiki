@@ -78,7 +78,7 @@ See Sokal (2002) or Gabutti-Allasia (2008) for details of the algorithm.<br>
 * Gabutti, B., & Allasia, G. (2008). Evaluation of q-gamma function and q-analogues by iterative algorithms. Numerical Algorithms, 49(1-4), 159.
 
 ### Further Reading
-
+<img src="https://latex.codecogs.com/gif.latex?$$\frac{(z;q)_{\infty}}{(z;q)_m}=1&plus;r(z;m),&space;\quad&space;|r(z;m)|\leq\frac{2|z|q^m}{1-q},\quad&space;z\in\mathbb{C},\quad&space;0<q<1,\\$$&space;$$0<\frac{|z|q^m}{1-q}<\frac{1}{2}&space;\quad\mbox{for&space;some}\quad&space;m\in\mathbb{N}$$"/><br>
 * Zhang, R. (2008). Plancherel-Rotach Asymptotics for Certain Basic Hypergeometric Series, Advances in Mathematics 217, 1588-1613.
 * Zhang, R. (2008). On asymptotics of q-Gamma functions. Journal of Mathematical Analysis and Applications, 339(2), 1313-1321. ([arXiv Version](https://www.arxiv-vanity.com/papers/0705.2802/))
 # DE formula
