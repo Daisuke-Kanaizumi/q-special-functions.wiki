@@ -35,8 +35,8 @@
 # Travel Experience
 ## 2016
 * [2016 Kanto Dynamical Systems Seminar](http://www.math.keio.ac.jp/~hiroki/seminar2016.html)-Attended for [Warwick Tucker's](https://scholar.google.com/citations?user=FkRZq_4AAAAJ&hl=sv) Talk
-* Satoshi Tsujimoto's Intensive Course
-* Hayato Chiba's Painleve Equations Intensive Course at the University of Tokyo
+* [Satoshi Tsujimoto's](https://nrid.nii.ac.jp/nrid/1000060287977/) Intensive Course
+* [Hayato Chiba's](https://nrid.nii.ac.jp/ja/nrid/1000070571793/) Painleve Equations Intensive Course at the University of Tokyo
 * Discrete Painleve Equations Seminar at the University of Tokyo
 ## 2017
 * [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
