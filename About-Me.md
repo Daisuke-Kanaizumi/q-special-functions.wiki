@@ -35,6 +35,9 @@
 # Travel Experience
 ## 2016
 * [2016 Kanto Dynamical Systems Seminar](http://www.math.keio.ac.jp/~hiroki/seminar2016.html)-Attended for [Warwick Tucker's](https://scholar.google.com/citations?user=FkRZq_4AAAAJ&hl=sv) Talk
+* Satoshi Tsujimoto's Intensive Course
+* Hayato Chiba's Painleve Equations Intensive Course at the University of Tokyo
+* Discrete Painleve Equations Seminar at the University of Tokyo
 ## 2017
 * [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
 * [NAS 2017](http://www.nas.sr3.t.u-tokyo.ac.jp/2017/)-Poster Presentation
@@ -60,7 +63,7 @@
 * [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
 ## 2019
-* [Prof. Sugihara Memorial](http://www.sr3.t.u-tokyo.ac.jp/matsuo/documents/NAdanwa2019/)
+* [Prof. Sugihara Memorial at the University of Tokyo](http://www.sr3.t.u-tokyo.ac.jp/matsuo/documents/NAdanwa2019/)
 ### March
 * [JSIAM Student Presentation Section 2019 at the University of Tsukuba](http://wakate.jsiam.org/index.php?%E7%AC%AC4%E5%9B%9E%E5%AD%A6%E7%94%9F%E7%A0%94%E7%A9%B6%E7%99%BA%E8%A1%A8%E4%BC%9A)
 * [早稲田大学数学若手異分野交流会](https://sites.google.com/site/wasedawakateibunya/)
