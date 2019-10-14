@@ -1,13 +1,13 @@
 # Online Corpora Tools
-* [Academic Phrasebank](http://www.phrasebank.manchester.ac.uk/)<br>
-* [Acronym Finder](https://www.acronymfinder.com/)<br>
-* [AntConc](http://www.laurenceanthony.net/software.html)<br>
-* [Corpus of Contemporary American English](http://corpus.byu.edu/coca/)<br>
-* [Springer Exemplar](http://www.springerexemplar.com/)<br>
+* [Academic Phrasebank](http://www.phrasebank.manchester.ac.uk/)
+* [Acronym Finder](https://www.acronymfinder.com/)
+* [AntConc](http://www.laurenceanthony.net/software.html)
+* [Corpus of Contemporary American English](http://corpus.byu.edu/coca/)
+* [Springer Exemplar](http://www.springerexemplar.com/)
 # Dictionaries
-* [American Heritage Dictionary](https://www.ahdictionary.com/)<br>
-* [Cambridge Dictionary](https://dictionary.cambridge.org/)<br>
-* [Longman Dictionary of Contemporary English Online](http://www.ldoceonline.com/)<br>
+* [American Heritage Dictionary](https://www.ahdictionary.com/)
+* [Cambridge Dictionary](https://dictionary.cambridge.org/)
+* [Longman Dictionary of Contemporary English Online](http://www.ldoceonline.com/)
 * [Merriam-Webster](https://www.merriam-webster.com/)
 * [Oxford English Dictinoary](http://www.oed.com/)<br>
 # Apps
@@ -23,6 +23,7 @@
 * [The Atlantic](https://www.theatlantic.com/world/)
 * [The Economist](https://www.economist.com/)
 ## USA
+* [CNBC](https://www.cnbc.com/world/?region=world)
 * [CNN](https://edition.cnn.com/)
 * [FOX News](https://www.foxnews.com/)
 * [The New Yorker](https://www.newyorker.com/)
