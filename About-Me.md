@@ -95,7 +95,7 @@
 * [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
 * [Mone Suginouchi](https://8card.net/p/39721196440
 )
-* Reimi Irokawa
+* Reimi Irokawa ([Literatures](http://www.yugen.org/mokujiro/writer.php?id=1699))
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
 * Yoshiki Kaneko
 ## Department of Applied Mathematics
