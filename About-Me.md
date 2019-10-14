@@ -125,6 +125,7 @@
 * [Yoshiyuki Tanida](https://www.linkedin.com/in/%E7%BE%A9%E8%A1%8C-%E8%B0%B7%E7%94%B0-944626185/?originalSubdomain=jp)
 ### Numerical Analysts
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
+* Atsushi Minamihata
 * [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
 * [Makoto Mizuguchi](https://nrid.nii.ac.jp/ja/nrid/1000090801241/)
