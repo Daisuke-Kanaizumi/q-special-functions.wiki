@@ -67,7 +67,7 @@
 * [すうりすと](http://suuri.st/)
 ### September
 * [JSIAM 2019 Annual Meeting at the University of Tokyo](https://annual2019.jsiam.org/)
-* IPSJ 171st HPC section at the National Institute of Informatics
+* [IPSJ](http://www.ipsj.or.jp/) 171st HPC section at the National Institute of Informatics
 # People Who I Know & Met Before (Japan)
 * [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
 * [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
