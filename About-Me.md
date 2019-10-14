@@ -63,6 +63,7 @@
 ## 2018
 * [JMUG](http://mathusers.jp/index.php?action=journal_view_main_detail&block_id=37&p_id=147&nc_session=e1b75b92dfc90dd6feaad5ebeb27ef17)
 * [3rd Applied Integrable Systems Youth Seminar](https://sites.google.com/site/seminarsyrais/home/seminar03)
+* [Waseda Research Institute for Science and Engineering Institute for Mathematical Science Kickoff Meeting](http://www.ims.sci.waseda.ac.jp/imgs_events/20180306_Kickoff.pdf)-[Nicholas Higham's Talk](https://www.maths.manchester.ac.uk/~higham/talks/waseda18.pdf)
 * [SIAM PP 2018](https://archive.siam.org/meetings/pp18/)-Event Assistant
 * [MSJ 2018 Annual Meeting at the University of Tokyo](http://mathsoc.jp/meeting/tokyo18mar/)
 * [SCAN 2018](http://scan2018.oishi.info.waseda.ac.jp/)
