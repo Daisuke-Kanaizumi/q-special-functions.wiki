@@ -77,7 +77,7 @@ Mathematica is capable to compute [q-Pochhammer symbols](http://reference.wolfra
 <img src="https://latex.codecogs.com/gif.latex?$$(a;q)_n:=\prod_{k=0}^{n-1}(1-aq^k),&space;\&space;(a;q)_{\infty}:=\lim_{n\to\infty}(a;q)_n.$$"/><br>
 See Sokal (2002) or Gabutti-Allasia (2008) for details of the algorithm.<br>
 * Gabutti, B., & Allasia, G. (2008). Evaluation of q-gamma function and q-analogues by iterative algorithms. Numerical Algorithms, 49(1-4), 159.
-
+<img src="https://latex.codecogs.com/gif.latex?\begin{align}&space;&(z;q)_\infty-T_{m-1,N}(z)=(z;q)_N\sum_{j=0}^\infty&space;d_{m&plus;j}(zq^N)^{m&plus;j},\nonumber\\&space;&d_k=\frac{qq^2\cdots&space;q^{k-1}(1-q)^k}{(1-q)(1-q^2)\cdots(1-q^k)}\leq&space;q^{k(k-1)/2},\nonumber\\&space;&T_{m,N}(z)=(z;q)_N\sum_{k=0}^m&space;d_k(zq^N)^k,&space;\quad&space;z\in\mathbb{C},\quad&space;0<q<1,\quad&space;N\in\mathbb{N}\quad&space;(\mbox{large&space;enough}).\nonumber&space;\end{align}"/><br>
 ### Further Reading
 <img src="https://latex.codecogs.com/gif.latex?$$\frac{(z;q)_{\infty}}{(z;q)_m}=1&plus;r(z;m),&space;\quad&space;|r(z;m)|\leq\frac{2|z|q^m}{1-q},\quad&space;z\in\mathbb{C},\quad&space;0<q<1,\\$$&space;$$0<\frac{|z|q^m}{1-q}<\frac{1}{2}&space;\quad\mbox{for&space;some}\quad&space;m\in\mathbb{N}$$"/><br>
 * Zhang, R. (2008). Plancherel-Rotach Asymptotics for Certain Basic Hypergeometric Series, Advances in Mathematics 217, 1588-1613.
