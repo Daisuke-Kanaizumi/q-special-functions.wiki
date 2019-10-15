@@ -3,6 +3,7 @@
 <img src="https://latex.codecogs.com/gif.latex?$$(z;q)_n:=\prod_{k=0}^{n-1}(1-zq^k),&space;\quad&space;(z;q)_{\infty}:=\lim_{n\to\infty}(z;q)_n.$$"/><br>
 # Matrix Version
 <img src="https://latex.codecogs.com/gif.latex?$$\Gamma_q(A):=\int_0^{\frac{1}{1-q}}t^{A-I}E_q(-qt)\mathrm{d}_q&space;t$$"/><br>
+* Salem, Ahmed (June 2012). "On a q-gamma and a q-beta matrix functions". Linear and Multilinear Algebra. 60 (6): 683–696.
 # Multiplication Formula
 <img src="https://latex.codecogs.com/gif.latex?\begin{align}&space;&\Gamma_q(nz)\Gamma_r(1/n)\Gamma_r(2/n)\cdots\Gamma_r((n-1)/n)\nonumber\\&space;&=\left(\frac{1-q^n}{1-q}\right)^{nz-1}\Gamma_r(z)\Gamma_r(z&plus;1/n)\cdots\Gamma_r(z&plus;(n-1)/n),&space;\quad&space;r=q^n.\nonumber&space;\end{align}"/><br>
 See Gasper-Rahman (2004, Cambridge University Press)
