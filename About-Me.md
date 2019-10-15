@@ -9,7 +9,7 @@
 * [SlideShare](https://www.slideshare.net/DaisukeKanaizumi)
 * [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
 ## Research Interest
-* Scientific Computing and Numerical Analysis (Numerical Integration, Root-Finding Algorithms, Computer-Assisted Proofs and [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics))
+* Scientific Computing and Numerical Analysis/Algorithms (Computer Arithmetic, Numerical Integration, Root-Finding Algorithms, Computer-Assisted Proofs and [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics))
 * Quantum Calculus (q-Calculus)
 * Special Functions (Functions of matrices, orthogonal polynomials, and basic/elliptic hypergeometric series)
 ## Publications
