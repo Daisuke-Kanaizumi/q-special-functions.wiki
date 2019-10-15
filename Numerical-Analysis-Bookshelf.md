@@ -16,6 +16,7 @@
 # Programming Books
 * Knuth, D. E. (1997). The art of computer programming. Pearson Education.
 * Press, W. H., Teukolsky, S. A., Vetterling, W. T., & Flannery, B. P. (1992). Numerical recipes in C++. The art of scientific computing.
+* [Advanced R](http://adv-r.had.co.nz/Introduction.html)
 ## Texts about Julia
 * Bezanson, J., Edelman, A., Karpinski, S., & Shah, V. B. (2017). Julia: A fresh approach to numerical computing. SIAM Review, 59(1), 65-98.
 * Nagar, S. (2017). Beginning Julia Programming. Apress, Berkeley, CA.
