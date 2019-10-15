@@ -7,6 +7,7 @@
 * [Overleaf](https://www.overleaf.com)
 * [Table Generator](http://www.tablesgenerator.com/latex_tables)
 * [Verbosus](https://www.verbosus.com/)
+* [Windows TeX Installer](https://did2memo.net/2016/04/24/easy-latex-install-windows-10-2016-04/)
 # TeX packages and templates
 * [Beamer の基本的な使い方のサンプル](http://math.shinshu-u.ac.jp/~hanaki/beamer/beamer.html)
 * [beamerposter](https://ctan.org/tex-archive/macros/latex/contrib/beamerposter?lang=en)
