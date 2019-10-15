@@ -12,7 +12,7 @@
 * [Science Direct](http://www.sciencedirect.com/)<br>
 * [SharedIt](http://www.springernature.com/gp/researchers/sharedit?countryChanged=true) (Managed by Springer Nature)<br>
 * [SpringerOpen](https://www.springeropen.com/)
-# Japan
+## Japan
 * [CiNii](http://ci.nii.ac.jp/en)<br>
 * [J-GLOBAL](http://jglobal.jst.go.jp/en/)<br>
 * [J-STAGE](https://www.jstage.jst.go.jp/browse)<br>
