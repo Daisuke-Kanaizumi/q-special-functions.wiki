@@ -1,3 +1,7 @@
+# Open Source
+* [Facebook Open Source](https://opensource.facebook.com/)
+* [Google Open Source](https://opensource.google/)
+* [Open Source at AWS](https://aws.amazon.com/opensource/)
 # Scientific Computing
 * [Boost C++ Libraries](http://www.boost.org/)
 * [Julia](https://julialang.org/)
