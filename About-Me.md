@@ -5,6 +5,7 @@
 * [Google Scholar Citations](https://scholar.google.co.jp/citations?user=wELjodgAAAAJ&hl=ja&authuser=1)
 * [LinkedIn](https://www.linkedin.com/in/daisuke-kanaizumi-70b95015a/)
 * [Mendeley](https://www.mendeley.com/profiles/daisuke-kanaizumi/)
+* [Qiita](https://qiita.com/Daisuke-Kanaizumi)
 * [ResearchGate](https://www.researchgate.net/profile/Daisuke_Kanaizumi)
 * [SlideShare](https://www.slideshare.net/DaisukeKanaizumi)
 * [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
