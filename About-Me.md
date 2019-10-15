@@ -8,12 +8,9 @@
 * [SlideShare](https://www.slideshare.net/DaisukeKanaizumi)
 * [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
 ## Research Interest
-* Numerical Analysis
-* [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics)
-* Special Functions (Function of matrices, orthogonal polynomials, and basic/elliptic hypergeometric series)
+* Numerical Analysis (Numerical Integration, Root-Finding Algorithms, Computer-Assisted Proofs and [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics))
 * Quantum Calculus (q-Calculus)
-* Complex Analysis
-* Numerical Integration
+* Special Functions (Functions of matrices, orthogonal polynomials, and basic/elliptic hypergeometric series)
 ## Publications
 * [RIAM 2017 Report](https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1957507/Article_07.pdf)
 * [Master Thesis](https://github.com/Daisuke-Kanaizumi/q-special-functions/blob/master/documents_slides/master_Kanaizumi.pdf)
