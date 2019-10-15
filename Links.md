@@ -2,7 +2,6 @@
 # Math
 ## Portals
 * [Digital Library of Special Functions](http://dlmf.nist.gov/)<br>
-* [Wolfram Mathworld](http://mathworld.wolfram.com/)<br>
 * [Encyclopedia of Mathematics](https://www.encyclopediaofmath.org/index.php/Main_Page)<br>
 * [EqWorld](http://eqworld.ipmnet.ru/index.htm)<br>
 * [Mathematica Journal](http://www.mathematica-journal.com/)<br>
@@ -14,6 +13,12 @@
 * [Problems in Mathematics](https://yutsumura.com/)<br>
 * [Quantum Calculus](https://www.quantumcalculus.org/)<br>
 * [Republic of Mathematics](http://www.republicofmath.com/)<br>
+* [Wolfram Mathworld](http://mathworld.wolfram.com/)<br>
+### Japan
+* [高校数学の美しい物語](https://mathtrain.jp/)
+* [大学入試 数学電子図書館](https://www.densu.jp/)
+* [特殊関数 グラフィックスライブラリー](http://math-functions-1.watson.jp/)
+* [理系インデックス](http://rikei-index.blue.coocan.jp/)
 ## Wiki
 * [AopS Wiki](http://artofproblemsolving.com/wiki/index.php?title=Main_Page)
 * [GNU Octave Wiki](https://wiki.octave.org/GNU_Octave_Wiki)
