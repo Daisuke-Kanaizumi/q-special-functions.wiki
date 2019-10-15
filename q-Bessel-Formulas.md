@@ -27,3 +27,11 @@ Journal of Mathematical Analysis and Applications, 186, 896-913.
 * Ismail, M. E. H.; Zhang, R. (2018), "q-Bessel Functions and Rogers-Ramanujan Type Identities", Proceedings of the American Mathematical Society, 146 (9): 3633–3646, [arXiv:1508.06861](https://www.arxiv-vanity.com/papers/1508.06861/).
 ## Further Reading
 * Kemp, A. W. (1997). On Modified q-Bessel Functions and Some Statistical Applications. In Advances in Combinatorial Methods and Applications to Probability and Statistics (pp. 451-463). Birkhäuser Boston.
+# Related Hypergeometric Identities
+<img src="https://latex.codecogs.com/gif.latex?$$(w;q)_{\infty}&space;\&space;_0\phi_1(-;w;q,w&space;z)=&space;\&space;_1\phi_1(z;0;q,w).$$"/><br>
+* Koelink, H. (1993). Hansen-Lommel Orthogonality Relations for Jackson's $q$-Bessel Functions. Journal of Mathematical Analysis and Applications, 175, 425-437.
+## Confluent Basic Hypergeometric Series
+<img src="https://latex.codecogs.com/gif.latex?$$(w;q)_{\infty}&space;\quad&space;_1\phi_1(0;w;q,z)=(z;q)_{\infty}&space;\quad&space;_1\phi_1(0;z;q,w)$$"/><br>
+<img src="https://latex.codecogs.com/gif.latex?$$(w;q)_{\infty}&space;\quad&space;_1\phi_1(v;w;q,z)=(z;q)_{\infty}&space;\quad&space;_1\phi_1(vz/w;z;q,w)$$"/><br>
+* Koornwinder, T.,  Swarttouw, R. (1992). On $q$-Analogues of the Fourier and Hankel Transforms. Transactions of the American Mathematical Society, 333, 445-461.<br>
+*  [El-Guindy, A., & Ismail, M. E. (2016). On Certain Generalizations of Rogers-Ramanujan Type Identities. arXiv preprint arXiv:1602.00316.](https://www.arxiv-vanity.com/papers/1602.00316/) Theorem 3.1
