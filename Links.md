@@ -61,6 +61,25 @@
 * [科学計算総合研究所/RICOS](https://www.ricos.co.jp/)
 * [さくらアカデミア](http://www.sakuraacademia.jp/)
 * [とめ研究所](https://www.tome.jp/)
+## Publishers/Societies
+* [AMS/American Mathematical Society](https://www.ams.org/home/page)
+* [CRC Press](https://www.crcpress.com/)
+* [Dover Publications](https://store.doverpublications.com/)
+* [Elsevier](https://www.elsevier.com/)
+* [Pearson](https://www.pearson.com/asia/)
+* [SIAM/Society for Industrial and Applied Mathematics](https://www.siam.org/)
+* [Springer](https://link.springer.com/)
+* [World Scientific](https://www.worldscientific.com/)
+### Japan
+* [朝倉書店](http://www.asakura.co.jp/)
+* [岩波書店](https://www.iwanami.co.jp/)
+* [共立出版](https://www.kyoritsu-pub.co.jp/)
+* [現代数学社](https://www.gensu.co.jp/)
+* [コロナ社](https://www.coronasha.co.jp/np/index.html)
+* [サイエンス社](https://www.saiensu.co.jp/)
+* [数学書房](https://www.sugakushobo.co.jp/index.shtml)
+* [日本評論社](https://www.nippyo.co.jp/)
+* [培風館](http://www.baifukan.co.jp/)
 # Go
 * [Brugo](http://brugo.be/)<br>
 * [Go4Go](https://www.go4go.net/go/)<br>
