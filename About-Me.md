@@ -101,6 +101,7 @@
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
 * [Kanae Akaiwa](https://researchmap.jp/7000015313/)
 * [Kaname Matsue](https://researchmap.jp/7000003451/)
+* [Kinji Kimura](https://nrid.nii.ac.jp/ja/nrid/1000010447899/)
 * [Koya Sakakibara](https://sites.google.com/site/koyasakakibara/home)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
 # People Who I Know & Met Before (United States/EU/PRC/Asia)
