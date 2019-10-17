@@ -42,6 +42,7 @@
 * [Satoshi Tsujimoto's](https://nrid.nii.ac.jp/nrid/1000060287977/) Intensive Course
 * [Hayato Chiba's](https://nrid.nii.ac.jp/ja/nrid/1000070571793/) Painleve Equations Intensive Course at the University of Tokyo
 * Discrete Painleve Equations Seminar at the University of Tokyo
+* [すうりすと](http://suuri.st/)-By Hidetomo Nagai
 * [東京理科大学理工学部数学科談話会](https://wiki.ma.noda.tus.ac.jp/rs/seminar/2016/start) (高安先生の講演)
 ## 2017
 * [Rikkyo MathPhys 2017](https://sites.google.com/a/rikkyo.ac.jp/fmp2017/)
