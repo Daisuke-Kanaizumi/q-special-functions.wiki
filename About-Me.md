@@ -96,6 +96,7 @@
 ## Math
 * [Keisuke Matsuya](https://researchmap.jp/KMatsuya/)
 * [Saburo Kakei](https://researchmap.jp/read0074633/)
+* [Satoshi Tsujimoto](https://nrid.nii.ac.jp/nrid/1000060287977/)
 ## Numerical Analysts
 * [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
