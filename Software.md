@@ -8,6 +8,11 @@
 * [Thunderbird](https://www.thunderbird.net/en-US/)
 ## OSS like CamScanner
 * [Scannie](https://www.scannieapp.com/)
+## OSS like Dropbox
+* [Nextcloud](https://nextcloud.com/)
+* [OnionShare](https://onionshare.org/)
+* [ownCloud](https://owncloud.org/)
+* [Seafile](https://www.seafile.com/en/home/)
 ## OSS like Evernote
 * [Leanote](https://leanote.com/)
 * [Paperwork](https://paperwork.cloud/)
