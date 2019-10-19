@@ -59,6 +59,7 @@
 <cite>Xiang, S., He, G., & Cho, Y. J. (2015). On error bounds of Filon-Clenshaw-Curtis quadrature for highly oscillatory integrals. Advances in Computational Mathematics, 41(3), 573-597.</cite><br>
 <cite>Xiang, S., Cho, Y. J., Wang, H., & Brunner, H. (2011). Clenshaw–Curtis–Filon-type methods for highly oscillatory Bessel transforms and applications. IMA Journal of Numerical Analysis, 31(4), 1281-1314.</cite><br>
 <cite>Kang, S. Y., Koltracht, I., & Rawitscher, G. (2003). Nyström-Clenshaw-Curtis quadrature for integral equations with discontinuous kernels. Mathematics of Computation, 72(242), 729-756.</cite><br>
+
 ### Iterative Methods
 * [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)
 * [Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))
