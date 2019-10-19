@@ -5,6 +5,11 @@
 ## OSS like Microsoft Office
 * [LibreOffice](https://libreoffice.org/)
 * [OpenOffice](http://www.openoffice.org/)
+
+## Open Source Email Clients
+* [Claws Mail](https://www.claws-mail.org/)
+* [KMail](https://kontact.kde.org/components/kmail.html)
+* [Mailspring](https://getmailspring.com/)
 * [Thunderbird](https://www.thunderbird.net/en-US/)
 ## OSS like CamScanner
 * [Scannie](https://www.scannieapp.com/)
