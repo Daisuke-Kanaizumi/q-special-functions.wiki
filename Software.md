@@ -72,5 +72,6 @@ For others, check [here](http://www.cs.utep.edu/interval-comp/).
 * [Verbosus](https://www.verbosus.com/)
 ## TeX packages and templates
 * [beamerposter](https://ctan.org/tex-archive/macros/latex/contrib/beamerposter?lang=en)<br>
-* [LaTeX Templates](http://www.latextemplates.com/)<br>
+* [LaTeX Templates](http://www.latextemplates.com/)
+* [Moeditor](https://moeditor.js.org/)
 * [Go Typesetting](https://senseis.xmp.net/?GoTypesetting)
