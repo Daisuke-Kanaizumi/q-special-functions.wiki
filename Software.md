@@ -6,6 +6,15 @@
 * [LibreOffice](https://libreoffice.org/)
 * [OpenOffice](http://www.openoffice.org/)
 * [Thunderbird](https://www.thunderbird.net/en-US/)
+## OSS like Evernote
+* [Leanote](https://leanote.com/)
+* [Paperwork](https://paperwork.cloud/)
+* [QOwnNotes](https://www.qownnotes.org/)
+* [Simplenote](https://simplenote.com/)
+* [Standard Notes](https://standardnotes.org/)
+* [TagSpaces](https://www.tagspaces.org/)
+* [ThinkComposer](http://www.thinkcomposer.com/)
+* [wikidPad](http://wikidpad.sourceforge.net/)
 ## OSS like Slack
 * [Gitter](https://gitter.im/)
 * [HexChat](https://hexchat.github.io/)
