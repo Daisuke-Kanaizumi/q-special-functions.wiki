@@ -5,6 +5,7 @@
 ## OSS like Microsoft Office
 * [LibreOffice](https://libreoffice.org/)
 * [OpenOffice](http://www.openoffice.org/)
+* [Thunderbird](https://www.thunderbird.net/en-US/)
 ## OSS like Slack
 * [Gitter](https://gitter.im/)
 * [HexChat](https://hexchat.github.io/)
