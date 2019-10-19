@@ -2,6 +2,15 @@
 * [Facebook Open Source](https://opensource.facebook.com/)
 * [Google Open Source](https://opensource.google/)
 * [Open Source at AWS](https://aws.amazon.com/opensource/)
+## OSS like Microsoft Office
+* [LibreOffice](https://libreoffice.org/)
+* [OpenOffice](http://www.openoffice.org/)
+## OSS like Slack
+* [Gitter](https://gitter.im/)
+* [HexChat](https://hexchat.github.io/)
+* [Mattermost](https://www.mattermost.org/)
+* [Rocket.Chat](https://rocket.chat/)
+* [Zulip](https://zulipchat.com/)
 # Scientific Computing
 * [Boost C++ Libraries](http://www.boost.org/)
 * [Julia](https://julialang.org/)
