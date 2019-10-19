@@ -20,6 +20,7 @@
 * Gautschi, W. (1981). A survey of Gauss-Christoffel quadrature formulae. In EB Christoffel (pp. 72-147). Birkhäuser, Basel.
 * Ioakimidis, N. I. (1987). Quadrature methods for the determination of zeros of transcendental functions-a review. In Numerical Integration (pp. 61-82). Springer, Dordrecht.
 * Gander, W., & Gautschi, W. (2000). Adaptive quadrature—revisited. BIT Numerical Mathematics, 40(1), 84-101.
+* Trefethen, L. N. (2008). Is Gauss quadrature better than Clenshaw–Curtis?. SIAM Review, 50(1), 67-87.
 * Notaris, S. E. (2016). Gauss–Kronrod quadrature formulae–a survey of fifty years of research. Electron. Trans. Numer. Anal, 45, 371-404.
 ## ODE
 * Butcher, J. C. (2000). Numerical methods for ordinary differential equations in the 20th century. Journal of Computational and Applied Mathematics, 125(1-2), 1-29.
