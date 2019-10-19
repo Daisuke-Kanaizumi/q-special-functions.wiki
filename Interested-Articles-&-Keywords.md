@@ -37,6 +37,7 @@
 ### Keywords
 * Asymptotics (Watson lemma, Mellin transform, WKB method, Plancherel Rotach Asymptotics)
 * Binary Splitting
+* Clenshaw-Curtis quadrature (Filon-Clenshaw-Curtis, Nystrom-Clenshaw-Curtis etc.)
 * Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)
 * Gauss quadrature (Gauss-Christoffel, Gauss-Lobatto-Legendre-Birkhoff, Gauss-Kronrod, Gauss-Patterson, Gauss-Radau etc.)
 * Schottky-Klein prime function (a function similar to the q-Pochhammer symbol, it appears in computational approaches to Riemann surfaces.)<br>
@@ -45,11 +46,19 @@
 <br>
 <cite>Wang, L. L., & Guo, B. Y. (2009). Interpolation approximations based on Gauss–Lobatto–Legendre–Birkhoff quadrature. Journal of Approximation Theory, 161(1), 142-173.</cite><br>
 <cite>Gautschi, W. (2002, January). Gauss-Radau formulae for Jacobi and Laguerre weight functions. In Computational Science, Mathematics, and Software: Proceedings of the International Symposium on Computational Science in Celebration of the 65th Birthday of John R. Rice, West Lafayette, Indiana, USA, 22-26 May, 1999 (Vol. 1, p. 237). Purdue University Press.</cite><br>
-<cite>Masjed-Jamei, M., Eslahchi, M. R., & Dehghan, M. (2005). On numerical improvement of Gauss–Radau quadrature rules. Applied mathematics and computation, 168(1), 51-64.</cite><br>
+<cite>Masjed-Jamei, M., Eslahchi, M. R., & Dehghan, M. (2005). On numerical improvement of Gauss–Radau quadrature rules. Applied Mathematics and Computation, 168(1), 51-64.</cite><br>
 <cite>Gautschi, W. (1991). On the remainder term for analytic functions of Gauss-Lobatto and Gauss-Radau quadratures. The Rocky Mountain Journal of Mathematics, 209-226.</cite><br>
 <cite>Gautschi, W., & Li, S. (1990). The remainder term for analytic functions of Gauss-Radau and Gauss-Lobatto quadrature rules with multiple end points. Journal of Computational and Applied Mathematics, 33(3), 315-329.</cite><br>
-<cite>Gautschi, W., & Li, S. (1991). Gauss—Radau and Gauss—Lobatto quadratures with double end points. Journal of computational and applied mathematics, 34(3), 343-360.</cite><br>
-
+<cite>Gautschi, W., & Li, S. (1991). Gauss—Radau and Gauss—Lobatto quadratures with double end points. Journal of Computational and Applied Mathematics, 34(3), 343-360.</cite><br>
+<br>
+<b>Clenshaw-Curtis Quadrature References</b>
+<br>
+<cite>Dominguez, V., Graham, I. G., & Smyshlyaev, V. P. (2011). Stability and error estimates for Filon–Clenshaw–Curtis rules for highly oscillatory integrals. IMA Journal of Numerical Analysis, 31(4), 1253-1280.</cite><br>
+<cite>Domínguez, V., Graham, I. G., & Kim, T. (2013). Filon--Clenshaw--Curtis rules for highly oscillatory integrals with algebraic singularities and stationary points. SIAM Journal on Numerical Analysis, 51(3), 1542-1566.</cite><br>
+<cite>Domínguez, V. (2014). Filon–Clenshaw–Curtis rules for a class of highly-oscillatory integrals with logarithmic singularities. Journal of Computational and Applied Mathematics, 261, 299-319.</cite><br>
+<cite>Xiang, S., He, G., & Cho, Y. J. (2015). On error bounds of Filon-Clenshaw-Curtis quadrature for highly oscillatory integrals. Advances in Computational Mathematics, 41(3), 573-597.</cite><br>
+<cite>Xiang, S., Cho, Y. J., Wang, H., & Brunner, H. (2011). Clenshaw–Curtis–Filon-type methods for highly oscillatory Bessel transforms and applications. IMA Journal of Numerical Analysis, 31(4), 1281-1314.</cite><br>
+<cite>Kang, S. Y., Koltracht, I., & Rawitscher, G. (2003). Nyström-Clenshaw-Curtis quadrature for integral equations with discontinuous kernels. Mathematics of Computation, 72(242), 729-756.</cite><br>
 ### Iterative Methods
 * [Aitken's Process and Steffensen's Acceleration Method](http://mathfaculty.fullerton.edu/mathews/n2003/AitkenSteffensenMod.html)
 * [Interval Newton Method](http://www2.math.uni-wuppertal.de/~xsc/xsc/node12.html) (An introduction can also be viewed at [Slideshare](https://www.slideshare.net/JohannesKananen/interval-newton-method))
