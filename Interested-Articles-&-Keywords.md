@@ -35,12 +35,13 @@
 * [New rigorous numerical integration in Arb](http://fredrikj.net/blog/2017/11/new-rigorous-numerical-integration-in-arb/)
 * [Programming for Computation](http://hplgit.github.io/prog4comp/doc/pub/._p4c-bootstrap-Python001.html#___sec0)<br>
 ### Keywords
-* Asymptotics (Watson lemma, Mellin transform, WKB method, Plancherel Rotach Asymptotics)
+* Asymptotics (Watson lemma, Mellin transform, WKB method, Plancherel-Rotach Asymptotics)
 * Binary Splitting
 * Clenshaw-Curtis quadrature (Filon-Clenshaw-Curtis, Nystrom-Clenshaw-Curtis etc.)
 * Coincidence Theorems (Brouwer, Ky Fan, Nielsen, Reich,...)
 * Gauss quadrature (Gauss-Christoffel, Gauss-Lobatto-Legendre-Birkhoff, Gauss-Kronrod, Gauss-Patterson, Gauss-Radau etc.)
-* Schottky-Klein prime function (a function similar to the q-Pochhammer symbol, it appears in computational approaches to Riemann surfaces.)<br>
+* Hypergeometric series (basic/elliptic/hyperbolic, GKZ, Heckman-Opdam etc.)
+* Zeta functions (Dedekind, Epstein, Hasse-Weil, Hurwitz, Ihara, Riemann, Selberg etc.)<br>
 <br>
 <b>Gauss Quadrature References</b>
 <br>
