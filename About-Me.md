@@ -95,6 +95,7 @@
 * [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
 * [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
 ## Math
+* [Hiroshi Miki](https://nrid.nii.ac.jp/nrid/1000040707387/)
 * [Keisuke Matsuya](https://researchmap.jp/KMatsuya/)
 * [Saburo Kakei](https://researchmap.jp/read0074633/)
 * [Satoshi Tsujimoto](https://nrid.nii.ac.jp/nrid/1000060287977/)
