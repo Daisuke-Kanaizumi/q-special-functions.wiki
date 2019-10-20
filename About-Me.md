@@ -108,6 +108,7 @@
 * [Koya Sakakibara](https://sites.google.com/site/koyasakakibara/home)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
 * [Yuki Chiba](http://ychiba.sakura.ne.jp/index.html)
+* [Yuto Miyatake](https://nrid.nii.ac.jp/ja/nrid/1000060757384/)
 # People Who I Know & Met Before (United States/EU/PRC/Asia)
 * [Hariz Zain](https://scholar.google.com/citations?user=2hjp1TcAAAAJ&hl=en)
 * [Joey Zhouyuan Li](https://scholar.google.com/citations?user=6e3OuW8AAAAJ&hl=en)
