@@ -120,7 +120,9 @@
 * [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
 * [Polim Chan](https://www.researchgate.net/profile/Polim_Chan)
 * [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
-* [Yi Zhang](https://www.linkedin.com/in/yizhang425/) from VIA Programs
+## VIA Programs
+* [Melissa Golden](https://www.linkedin.com/in/melissa-golden-20164851)
+* [Yi Zhang](https://www.linkedin.com/in/yizhang425/)
 # People Who I Know & Met Before (Waseda Faculty/Alumni)
 * [Akiko Fujiwara](https://www.waseda.jp/inst/weekly/attention/2018/05/08/43298/)
 * [Naoki Iijima](https://research-er.jp/researchers/view/829624)
