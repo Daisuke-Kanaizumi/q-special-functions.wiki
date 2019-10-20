@@ -93,9 +93,11 @@
 * UTNAS #116
 # People Who I Know & Met Before (Japan)
 * [Hikaru Ura](https://www.agos.co.jp/reason/success_voice/2015_ug_h_u.html)
-* [Yoshitaka Miura](https://note.mu/shokei612)
 * [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
 * [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
+## VIA
+* [Kazutoh Ishida](https://www.linkedin.com/in/kazutoh-ishida-57289617)
+* [Yoshitaka Miura](https://note.mu/shokei612)
 ## Math
 * [Hiroshi Miki](https://nrid.nii.ac.jp/nrid/1000040707387/)
 * [Keisuke Matsuya](https://researchmap.jp/KMatsuya/)
