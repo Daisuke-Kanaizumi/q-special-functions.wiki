@@ -101,6 +101,7 @@
 ## Numerical Analysts
 * [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
+* [Issei Oikawa](https://researchmap.jp/7000001779/)
 * [Kanae Akaiwa](https://researchmap.jp/7000015313/)
 * [Kaname Matsue](https://researchmap.jp/7000003451/)
 * [Kinji Kimura](https://nrid.nii.ac.jp/ja/nrid/1000010447899/)
