@@ -160,7 +160,7 @@
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
 * [Makoto Mizuguchi](https://nrid.nii.ac.jp/ja/nrid/1000090801241/)
 * [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
-* [Mitsuhiro Nakao](https://researchmap.jp/read0172417)
+* [Mitsuhiro Nakao](https://researchmap.jp/read0172417) ([HTML](http://mathsoc.jp/office/prize/haruaki/nakao2012aki.html), [PDF](https://www.jstage.jst.go.jp/article/sugaku/65/2/65_0652200/_pdf/-char/ja))
 * [Naoya Yamanaka](https://nrid.nii.ac.jp/ja/nrid/1000090548877/)
 * Ryo Kobayashi
 * [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
