@@ -119,6 +119,7 @@
 * [Ge Hangli](https://scholar.google.co.jp/citations?hl=ja&user=8lFqJGMAAAAJ)
 * [Hariz Zain](https://scholar.google.com/citations?user=2hjp1TcAAAAJ&hl=en)
 * [Joey Zhouyuan Li](https://scholar.google.com/citations?user=6e3OuW8AAAAJ&hl=en)
+* [Kiho Park](https://medium.com/@dp.kihopark)
 * [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
 * [Polim Chan](https://www.researchgate.net/profile/Polim_Chan)
 * [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
