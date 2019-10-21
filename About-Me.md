@@ -101,6 +101,7 @@
 ## VIA
 * [Kazutoh Ishida](https://www.linkedin.com/in/kazutoh-ishida-57289617)
 * [Natsuki Hidaka](http://www.todaishimbun.org/author/ntskhdk/)
+* [Yoshiaki Tokuyama](https://www.linkedin.com/in/tokuyama-yoshiaki)
 * [Yoshitaka Miura](https://note.mu/shokei612)
 ## Math
 * [Hiroshi Miki](https://nrid.nii.ac.jp/nrid/1000040707387/)
