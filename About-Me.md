@@ -1,11 +1,12 @@
 # Biography
-* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) and others @ Department of Pure and Applied Mathematics (2019, March)
+* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) and others @ Department of Pure and Applied Mathematics (2019, March)
 ## Related Links
 * [Backup Page (Google Site)](https://sites.google.com/site/dkswebsiteandarchive/home)
 * [GitLab](https://gitlab.com/Daisuke-Kanaizumi)
 * [Google Scholar Citations](https://scholar.google.co.jp/citations?user=wELjodgAAAAJ&hl=ja&authuser=1)
 * [LinkedIn](https://www.linkedin.com/in/daisuke-kanaizumi-70b95015a/)
 * [Mendeley](https://www.mendeley.com/profiles/daisuke-kanaizumi/)
+* [ORCID](https://orcid.org/0000-0002-9534-3289)
 * [Qiita](https://qiita.com/Daisuke-Kanaizumi)
 * [ResearchGate](https://www.researchgate.net/profile/Daisuke_Kanaizumi)
 * [SlideShare](https://www.slideshare.net/DaisukeKanaizumi)
@@ -16,7 +17,7 @@
 * Special Functions (Functions of matrices, orthogonal polynomials, and basic/elliptic hypergeometric series)
 ## Publications
 * [RIAM 2017 Report](https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1957507/Article_07.pdf)
-* [Master Thesis](https://github.com/Daisuke-Kanaizumi/q-special-functions/blob/master/documents_slides/master_Kanaizumi.pdf)
+* [Master Thesis](https://github.com/Daisuke-Kanaizumi/q-special-functions/blob/master/documents_slides/2019/master_Kanaizumi.pdf)
 ## Licenses
 * Test in Practical English Proficiency Grade 2 (2005, July)
 * TOEFL ITP 587 & TOEIC 925 (2015, December)
