@@ -145,6 +145,7 @@
 )
 * Reimi Irokawa ([Literatures](http://www.yugen.org/mokujiro/writer.php?id=1699))
 * [Ryosuke Urakawa](https://researchmap.jp/7000022191/)
+* [Takuya Tsuchiya](https://researchmap.jp/7000001690)
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
 * Yoshiki Kaneko
 ## Department of Applied Mathematics
