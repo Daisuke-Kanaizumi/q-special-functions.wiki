@@ -118,6 +118,7 @@
 * [Kinji Kimura](https://nrid.nii.ac.jp/ja/nrid/1000010447899/)
 * [Koya Sakakibara](https://sites.google.com/site/koyasakakibara/home)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
+* [Tomoki Uda](https://researchmap.jp/t_uda)
 * [Yuki Chiba](http://ychiba.sakura.ne.jp/index.html)
 * [Yuto Miyatake](https://nrid.nii.ac.jp/ja/nrid/1000060757384/)
 # People Who I Know & Met Before (United States/EU/PRC/Asia)
@@ -143,6 +144,7 @@
 * [Mone Suginouchi](https://8card.net/p/39721196440
 )
 * Reimi Irokawa ([Literatures](http://www.yugen.org/mokujiro/writer.php?id=1699))
+* [Ryosuke Urakawa](https://researchmap.jp/7000022191/)
 * [Tomoya Nakamura](https://researchmap.jp/7000020899/)
 * Yoshiki Kaneko
 ## Department of Applied Mathematics
