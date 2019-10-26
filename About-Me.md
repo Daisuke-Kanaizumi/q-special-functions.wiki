@@ -140,10 +140,12 @@
 ## Department of Physics/Applied Physics
 * [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
 * [Yuya Yonezu](https://scholar.google.com/citations?user=UKA3cYgAAAAJ&hl=ja)
+## Department of Materials Science
+* [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
+* Kazushige Endo
 ## Department of Mathematics
 * [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
-* [Mone Suginouchi](https://8card.net/p/39721196440
-)
+* [Mone Suginouchi](https://8card.net/p/39721196440)
 * Reimi Irokawa ([Literatures](http://www.yugen.org/mokujiro/writer.php?id=1699))
 * [Ryosuke Urakawa](https://researchmap.jp/7000022191/)
 * [Takuya Tsuchiya](https://researchmap.jp/7000001690)
@@ -152,9 +154,6 @@
 ## Department of Applied Mathematics
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
 * Zheng Chong
-### Cellular Automata
-* [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
-* Kazushige Endo
 ### Statistical Analysts
 * Mitsuki Kobayashi
 * [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
