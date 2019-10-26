@@ -150,6 +150,7 @@
 * Yoshiki Kaneko
 ## Department of Applied Mathematics
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
+* Zheng Chong
 ### Cellular Automata
 * [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
 * Kazushige Endo
