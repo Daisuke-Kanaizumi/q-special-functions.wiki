@@ -1,5 +1,5 @@
 # Biography
-* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) and others @ Department of Pure and Applied Mathematics & Department of Materials Science (2019, March)
+* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) and others @ Department of Pure and Applied Mathematics & [Department of Materials Science](http://www.dms.sci.waseda.ac.jp/index-e.html) (2019, March)
 ## Related Links
 * [Backup Page (Google Site)](https://sites.google.com/site/dkswebsiteandarchive/home)
 * [GitLab](https://gitlab.com/Daisuke-Kanaizumi)
