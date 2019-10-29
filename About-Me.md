@@ -104,6 +104,7 @@
 * [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
 ## VIA
 * [Kazutoh Ishida](https://www.linkedin.com/in/kazutoh-ishida-57289617)
+* [Manatsu Hirashima](https://misscolle.com/kyushu2015/profile/6)
 * [Natsuki Hidaka](http://www.todaishimbun.org/author/ntskhdk/)
 * [Yoshiaki Tokuyama](https://www.linkedin.com/in/tokuyama-yoshiaki)
 * [Yoshitaka Miura](https://note.mu/shokei612)
