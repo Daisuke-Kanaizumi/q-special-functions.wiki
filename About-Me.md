@@ -98,6 +98,7 @@
 * [Women in Mathematics: A Gallery of Portraits @ EU Delegation in Japan](https://eeas.europa.eu/delegations/japan_en/67129/Women%20of%20Mathematics:%20A%20Gallery%20of%20Portraits) 
 * [MSJ Multi-Disciplinary Exchange Section 2019](https://mathsoc.jp/administration/career/kouryukai2019.html)
 # People Who I Know & Met Before (Japan)
+* [Gasin](http://gasin.hatenadiary.jp/)
 * [Hikaru Ura](https://www.agos.co.jp/reason/success_voice/2015_ug_h_u.html)
 * [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
 * [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
