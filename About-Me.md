@@ -129,6 +129,7 @@
 * [Koya Sakakibara](https://sites.google.com/site/koyasakakibara/home)
 * [Takiko Sasaki](https://nrid.nii.ac.jp/nrid/1000030780150/)
 * [Tomoki Uda](https://researchmap.jp/t_uda)
+* Toru Nakanishi
 * [Yuki Chiba](http://ychiba.sakura.ne.jp/index.html)
 * [Yuto Miyatake](https://nrid.nii.ac.jp/ja/nrid/1000060757384/)
 # People Who I Know & Met Before (United States/EU/PRC/Asia)
