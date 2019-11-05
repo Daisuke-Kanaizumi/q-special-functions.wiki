@@ -28,7 +28,7 @@
 * Seijo H.S. Honor Prize/成城高等学校優等賞 (2011, March)
 ## Foreign Experiences
 * VIA ESI (Exploring Social Innovation, [VIA Programs](https://viaprograms.org/)) 2014 @ San Francisco, United States
-* ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, People's Republic of China
+* ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, Tianjin, Chengdu and Inner Mongolia (People's Republic of China)
 ## Volunteer Experiences
 * General Affairs and Public Relations at [VIA Next Innovators](https://sites.google.com/a/viaprograms.org/via-next-innovators-homepage/english-version)
 * Alumni Ambassador at [VIA Programs](https://viaprograms.org/) (November 2017-November 2018)
