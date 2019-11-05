@@ -30,7 +30,7 @@
 * VIA ESI (Exploring Social Innovation, [VIA Programs](https://viaprograms.org/)) 2014 @ San Francisco, United States
 * ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, Tianjin, Chengdu and Inner Mongolia (People's Republic of China)
 ## Volunteer Experiences
-* General Affairs and Public Relations at [VIA Next Innovators](https://sites.google.com/a/viaprograms.org/via-next-innovators-homepage/english-version)
+* General Affairs and Public Relations at [VIA Next Innovators](https://sites.google.com/a/viaprograms.org/via-next-innovators-homepage/english-version) (August 2015-March 2020)
 * Alumni Ambassador at [VIA Programs](https://viaprograms.org/) (November 2017-November 2018)
 ## Educational Experiences
 * Analytic Mechanics (1 semester)
