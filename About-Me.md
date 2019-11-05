@@ -26,15 +26,18 @@
 * Sudoku Certificate/数独1級 (2019, April)
 ## Awards
 * Seijo H.S. Honor Prize/成城高等学校優等賞 (2011, March)
-## Foreign Experience
-* VIA ESI (Exploring Social Innovation, VIA Programs) 2014 @ San Francisco, United States
+## Foreign Experiences
+* VIA ESI (Exploring Social Innovation, [VIA Programs](https://viaprograms.org/)) 2014 @ San Francisco, United States
 * ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, People's Republic of China
-## Educational Experience
+## Volunteer Experiences
+* General Affairs and Public Relations at [VIA Next Innovators](https://sites.google.com/a/viaprograms.org/via-next-innovators-homepage/english-version)
+* Alumni Ambassador at [VIA Programs](https://viaprograms.org/) (November 2017-November 2018)
+## Educational Experiences
 * Analytic Mechanics (1 semester)
 * Mathematics of Simulation (MATLAB class, 1 semester)
 * Math Q&A ＠Waseda (1.5 years)
 * Math & English tutor at an online prep school (2 years)
-## Membership
+## Memberships
 * Waseda Go Club (October 2013-March 2019)
 * [IPSJ](http://www.ipsj.or.jp/) (April 2014-March 2016)
 * [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) @ Department of Pure and Applied Mathematics & [Department of Materials Science](http://www.dms.sci.waseda.ac.jp/index-e.html) (April 2016-March 2019)
