@@ -1,4 +1,5 @@
 # Biography
+* Went to Hualalai Academy (Currently known as [Makua Lani Christian Academy](https://makualani.com/) and [Kuleana Education Academy](https://kuleanaeducation.weebly.com/))
 * Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) and others @ Department of Pure and Applied Mathematics & [Department of Materials Science](http://www.dms.sci.waseda.ac.jp/index-e.html) (2019, March)
 ## Related Links
 * [Backup Page (Google Site)](https://sites.google.com/site/dkswebsiteandarchive/home)
