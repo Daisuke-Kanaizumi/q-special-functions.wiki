@@ -43,6 +43,7 @@
 * [IPSJ](http://www.ipsj.or.jp/) (April 2014-March 2016)
 * [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) @ Department of Pure and Applied Mathematics & [Department of Materials Science](http://www.dms.sci.waseda.ac.jp/index-e.html) (April 2016-March 2019)
 * [Japan Society for Industrial and Applied Mathematics](https://www2.jsiam.org/en/) (Since October 2017)
+* [Japan Sudoku Association](https://sudokujapan.com/english/) (Since November 2019)
 # Travel Experience
 ## Frequently Visited Places
 * [Department of Mathematical Engineering and Information Physics, University of Tokyo](https://www.keisu.t.u-tokyo.ac.jp/en/index/)
