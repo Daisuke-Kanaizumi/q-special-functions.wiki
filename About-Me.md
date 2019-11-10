@@ -36,7 +36,7 @@
 ## Educational Experiences
 * Analytic Mechanics (1 semester)
 * Mathematics of Simulation (MATLAB class, 1 semester)
-* Math Q&A ＠Waseda (1.5 years)
+* Math Q&A ＠Waseda (1.5 years, October 2017-January 2019)
 * Math & English tutor at an online prep school (2 years)
 ## Memberships
 * Waseda Go Club (October 2013-March 2019)
