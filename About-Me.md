@@ -49,8 +49,8 @@
 * [Department of Mathematical Engineering and Information Physics, University of Tokyo](https://www.keisu.t.u-tokyo.ac.jp/en/index/)
 * [Graduate School of Mathematical Sciences, University of Tokyo](https://www.ms.u-tokyo.ac.jp/index.html)
 ## 2014
-* [Stanford University](https://www.stanford.edu/)
-* [Tsinghua University](https://www.tsinghua.edu.cn/publish/thu2018en/index.html)
+* [Stanford University](https://www.stanford.edu/) (United States)
+* [Tsinghua University](https://www.tsinghua.edu.cn/publish/thu2018en/index.html) (People's Republic of China)
 ## 2016
 * Orientation (Department of Applied Mathematics, Waseda University)
 * [2016 Kanto Dynamical Systems Seminar](http://www.math.keio.ac.jp/~hiroki/seminar2016.html)-Attended for [Warwick Tucker's](https://scholar.google.com/citations?user=FkRZq_4AAAAJ&hl=sv) Talk at the University of Tokyo
