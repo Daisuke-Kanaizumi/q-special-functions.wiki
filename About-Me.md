@@ -173,7 +173,6 @@
 * Yoshiki Kaneko
 ## Department of Applied Mathematics
 * [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
-* Zheng Chong
 ### Statistical Analysts
 * Mitsuki Kobayashi
 * [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
