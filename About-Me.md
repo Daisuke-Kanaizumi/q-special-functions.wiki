@@ -3,17 +3,10 @@
 * Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) and others @ Department of Pure and Applied Mathematics & [Department of Materials Science](http://www.dms.sci.waseda.ac.jp/index-e.html) (2019, March)
 ## Related Links
 * [Backup Page (Google Site)](https://sites.google.com/site/dkswebsiteandarchive/home)
-* [academia.edu](https://waseda.academia.edu/DaisukeKanaizumi)
-* [Gitea](https://try.gitea.io/Daisuke-Kanaizumi)
-* [GitLab](https://gitlab.com/Daisuke-Kanaizumi)
-* [Google Scholar Citations](https://scholar.google.co.jp/citations?user=wELjodgAAAAJ&hl=ja&authuser=1)
+* [Gitea](https://try.gitea.io/Daisuke-Kanaizumi), [GitLab](https://gitlab.com/Daisuke-Kanaizumi)
 * [LinkedIn](https://www.linkedin.com/in/daisuke-kanaizumi-70b95015a/)
-* [Mendeley](https://www.mendeley.com/profiles/daisuke-kanaizumi/)
-* [ORCID](https://orcid.org/0000-0002-9534-3289)
 * [Qiita](https://qiita.com/Daisuke-Kanaizumi)
-* [ResearchGate](https://www.researchgate.net/profile/Daisuke_Kanaizumi)
-* [SlideShare](https://www.slideshare.net/DaisukeKanaizumi)
-* [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
+* [SlideShare](https://www.slideshare.net/DaisukeKanaizumi), [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
 ## Research Interest
 * Scientific Computing and Numerical Analysis/Algorithms (Computer Arithmetic, Numerical Integration, Numerical Linear Algebra, Root-Finding Algorithms, Computer-Assisted Proofs and [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics))
 * Quantum Calculus (q-Calculus)
@@ -118,16 +111,10 @@
 * [Yusuke Fuke](http://yufuke.main.jp/) ([Google Scholar](https://scholar.google.co.jp/citations?user=50TB5pEAAAAJ&hl=ja))
 * [Yutaro Yamaguchi](https://researchmap.jp/ygussany/)
 ## VIA
-* [Kazutoh Ishida](https://www.linkedin.com/in/kazutoh-ishida-57289617)
 * [Manatsu Hirashima](https://misscolle.com/kyushu2015/profile/6)
 * [Natsuki Hidaka](http://www.todaishimbun.org/author/ntskhdk/)
 * [Yoshiaki Tokuyama](https://www.linkedin.com/in/tokuyama-yoshiaki)
 * [Yoshitaka Miura](https://note.mu/shokei612)
-## Math
-* [Hiroshi Miki](https://nrid.nii.ac.jp/nrid/1000040707387/)
-* [Keisuke Matsuya](https://researchmap.jp/KMatsuya/)
-* [Saburo Kakei](https://researchmap.jp/read0074633/)
-* [Satoshi Tsujimoto](https://nrid.nii.ac.jp/nrid/1000060287977/)
 ## Numerical Analysts
 * [Ai Ishikawa](http://www.na.scitec.kobe-u.ac.jp/~a-ishikawa/)
 * [Akiko Fukuda](https://researchmap.jp/afukuda)
@@ -147,7 +134,6 @@
 * [Hariz Zain](https://scholar.google.com/citations?user=2hjp1TcAAAAJ&hl=en)
 * [Joey Zhouyuan Li](https://scholar.google.com/citations?user=6e3OuW8AAAAJ&hl=en)
 * [Kiho Park](https://medium.com/@dp.kihopark)
-* [Peter D. Miller](https://scholar.google.com/citations?user=4McodZkAAAAJ&hl=en) @ University of Michigan
 * [Polim Chan](https://www.researchgate.net/profile/Polim_Chan)
 * [Siegfried M. Rump](https://www.researchgate.net/profile/Siegfried_Rump)-developer of [INTLAB](http://www.ti3.tu-harburg.de/rump/intlab/)
 ## VIA Programs
@@ -157,37 +143,14 @@
 # People Who I Know & Met Before (Waseda Faculty/Alumni)
 * [Akiko Fujiwara](https://www.waseda.jp/inst/weekly/attention/2018/05/08/43298/)
 * [Naoki Iijima](https://research-er.jp/researchers/view/829624)
-## Department of Physics/Applied Physics
-* [Naoaki Bekki](https://www.researchgate.net/profile/Naoaki_Bekki)
-* [Yuya Yonezu](https://scholar.google.com/citations?user=UKA3cYgAAAAJ&hl=ja)
-## Department of Materials Science
-* [Daisuke Takahashi](http://hakotama.jp/laboratory/index.html.ja)
-* Kazushige Endo
-## Department of Mathematics
-* [Keiichi Watanabe](https://sites.google.com/site/wasedakwatanabe/)
-* [Mone Suginouchi](https://8card.net/p/39721196440)
-* Reimi Irokawa ([Literatures](http://www.yugen.org/mokujiro/writer.php?id=1699))
-* [Ryosuke Urakawa](https://researchmap.jp/7000022191/)
-* [Takuya Tsuchiya](https://researchmap.jp/7000001690)
-* [Tomoya Nakamura](https://researchmap.jp/7000020899/)
-* Yoshiki Kaneko
-## Department of Applied Mathematics
-* [Hirofumi Sasaki](https://research-er.jp/researchers/view/828487)
-### Statistical Analysts
-* Mitsuki Kobayashi
-* [Yasutaka Shimizu](https://waseda-apmath.wixsite.com/shimizu-lab)
-* [Yoshiyuki Tanida](https://www.linkedin.com/in/%E7%BE%A9%E8%A1%8C-%E8%B0%B7%E7%94%B0-944626185/?originalSubdomain=jp)
 ### Numerical Analysts
 * [Akitoshi Takayasu](https://researchmap.jp/7000004944/)
-* Atsushi Minamihata
 * [Kazuaki Tanaka](https://sites.google.com/site/kazuakitanaka0203/home)
 * [Kouta Sekine](https://271.jp/index.php)-developer of [VCP](https://verified.computation.jp/) 
 * [Makoto Mizuguchi](https://nrid.nii.ac.jp/ja/nrid/1000090801241/)
 * [Masahide Kashiwagi](http://verifiedby.me/)-developer of [kv](http://verifiedby.me/kv/)
 * [Mitsuhiro Nakao](https://researchmap.jp/read0172417) ([HTML](http://mathsoc.jp/office/prize/haruaki/nakao2012aki.html), [PDF](https://www.jstage.jst.go.jp/article/sugaku/65/2/65_0652200/_pdf/-char/ja))
 * [Naoya Yamanaka](https://nrid.nii.ac.jp/ja/nrid/1000090548877/)
-* Ryo Kobayashi
-* [Shinichi Oishi](https://www.researchgate.net/profile/Shinichi_Oishi)
 * [Shinya Miyajima](https://nrid.nii.ac.jp/ja/nrid/1000020367072/)
 * [Shinya Uchiumi](https://researchmap.jp/7000019672/)
 * [Yusuke Morikura](http://y-m.jp/)
