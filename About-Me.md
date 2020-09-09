@@ -22,10 +22,10 @@ Scientific Computing and Numerical Analysis/Algorithms (Computer Arithmetic, Num
 ## Foreign Experiences
 * VIA ESI (Exploring Social Innovation, [VIA Programs](https://viaprograms.org/)) 2014 @ San Francisco, United States
 * ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, Tianjin, Chengdu and Inner Mongolia (People's Republic of China)
-## Volunteer Experiences/Freiwillige
-* General Affairs and Public Relations at [VIA Next Innovators](https://sites.google.com/a/viaprograms.org/via-next-innovators-homepage/english-version) (August 2015-March 2020)
+## Non-profit Experiences/Freiwillige
+* General Affairs and Public Relations at [VIA Next Innovators](https://sites.google.com/a/viaprograms.org/via-next-innovators-homepage/english-version) (since August 2015)
 * Alumni Ambassador at [VIA Programs](https://viaprograms.org/) (November 2017-November 2018)
-* [MIRACT](https://sites.google.com/view/miract/home)
+* [MIRACT](https://sites.google.com/view/miract/home) (since March 2020)
 ## Educational Experiences
 * MATLAB class, 1 semester
 * Math Q&A ＠Waseda (1.5 years, October 2017-January 2019)
