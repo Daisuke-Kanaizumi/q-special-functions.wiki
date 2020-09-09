@@ -1,16 +1,14 @@
 # Biography/Biographie
 * Went to Hualalai Academy (Currently known as [Makua Lani Christian Academy](https://makualani.com/) and [Kuleana Education Academy](https://kuleanaeducation.weebly.com/))
-* Obtained Master of Engineering at the Graduate School of Waseda University, Supervised by [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) and others @ Department of Pure and Applied Mathematics & [Department of Materials Science](http://www.dms.sci.waseda.ac.jp/index-e.html) (2019, March)
+* Obtained Master of Engineering at the Graduate School of Waseda Univ. (2019, March)
 ## Related Links
-* [Backup Page (Google Site)](https://sites.google.com/site/dkswebsiteandarchive/home)
 * [Gitea](https://try.gitea.io/Daisuke-Kanaizumi), [GitLab](https://gitlab.com/Daisuke-Kanaizumi)
 * [LinkedIn](https://www.linkedin.com/in/daisuke-kanaizumi-70b95015a/)
 * [Qiita](https://qiita.com/Daisuke-Kanaizumi)
 * [SlideShare](https://www.slideshare.net/DaisukeKanaizumi), [SpeakerDeck](https://speakerdeck.com/daisukekanaizumi)
-## Research Interest
-* Scientific Computing and Numerical Analysis/Algorithms (Computer Arithmetic, Numerical Integration, Numerical Linear Algebra, Root-Finding Algorithms, Computer-Assisted Proofs and [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics))
-* Quantum Calculus (q-Calculus)
-* Special Functions (Functions of matrices, orthogonal polynomials, and basic/elliptic hypergeometric series)
+## Technical Interest
+Scientific Computing and Numerical Analysis/Algorithms (Computer Arithmetic, Numerical Integration, Numerical Linear Algebra, Root-Finding Algorithms, Computer-Assisted Proofs and [Validated Numerics](https://en.m.wikipedia.org/wiki/Validated_numerics))
+
 ## Publications/Veröffentlichungen
 * [RIAM 2017 Report](https://catalog.lib.kyushu-u.ac.jp/opac_download_md/1957507/Article_07.pdf)
 * [Master Thesis](https://github.com/Daisuke-Kanaizumi/q-special-functions/blob/master/documents_slides/2019/master_Kanaizumi.pdf)
@@ -20,23 +18,21 @@
 * Japan Statistical Society Certificate Grade 2 (2015, November)
 * Sudoku Certificate/数独1級 (2019, April)
 ## Awards/Auszeichnungen
-* Seijo H.S. Honor Prize/成城高等学校優等賞 (2011, March)
+* Seijo H.S. Honor Prize/成城高校優等賞 (2011, March)
 ## Foreign Experiences
 * VIA ESI (Exploring Social Innovation, [VIA Programs](https://viaprograms.org/)) 2014 @ San Francisco, United States
 * ASEP (Asian Student Environment Platform, IEON Environmental Foundation) 2014 @ Beijing, Tianjin, Chengdu and Inner Mongolia (People's Republic of China)
 ## Volunteer Experiences/Freiwillige
 * General Affairs and Public Relations at [VIA Next Innovators](https://sites.google.com/a/viaprograms.org/via-next-innovators-homepage/english-version) (August 2015-March 2020)
 * Alumni Ambassador at [VIA Programs](https://viaprograms.org/) (November 2017-November 2018)
+* [MIRACT](https://sites.google.com/view/miract/home)
 ## Educational Experiences
-* Analytic Mechanics (1 semester)
-* Mathematics of Simulation (MATLAB class, 1 semester)
+* MATLAB class, 1 semester
 * Math Q&A ＠Waseda (1.5 years, October 2017-January 2019)
 * Math & English tutor at an online prep school (2 years)
 ## Memberships/Mitgliedschaften
-* Waseda Go Club (October 2013-March 2019)
+* [Waseda Go Club](https://senseis.xmp.net/?WasedaUniversityGoClub) (October 2013-March 2019)
 * [IPSJ](http://www.ipsj.or.jp/) (April 2014-March 2016)
-* [Waseda Soliton Lab](https://kmaruno.wixsite.com/marunolab) (Nonlinear Wave & Applied Integrable System Group) @ Department of Pure and Applied Mathematics & [Department of Materials Science](http://www.dms.sci.waseda.ac.jp/index-e.html) (April 2016-March 2019)
-* [Japan Society for Industrial and Applied Mathematics](https://www2.jsiam.org/en/) (Since October 2017)
 * [Japan Sudoku Association](https://sudokujapan.com/english/) (Since November 2019)
 # Travel Experience
 ## Frequently Visited Places
@@ -46,7 +42,6 @@
 * [Stanford University](https://www.stanford.edu/) (United States)
 * [Tsinghua University (清华大学)](https://www.tsinghua.edu.cn/publish/thu2018en/index.html) (People's Republic of China)
 ## 2016
-* Orientation (Department of Applied Mathematics, Waseda University)
 * [2016 Kanto Dynamical Systems Seminar](http://www.math.keio.ac.jp/~hiroki/seminar2016.html)-Attended for [Warwick Tucker's](https://scholar.google.com/citations?user=FkRZq_4AAAAJ&hl=sv) Talk at the University of Tokyo
 * [Satoshi Tsujimoto's](https://nrid.nii.ac.jp/nrid/1000060287977/) Intensive Course
 * [Hayato Chiba's](https://nrid.nii.ac.jp/ja/nrid/1000070571793/) Painleve Equations Intensive Course at the University of Tokyo
